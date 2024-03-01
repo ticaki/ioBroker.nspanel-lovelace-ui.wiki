@@ -442,6 +442,26 @@ Ersetzen, wenn Template steht
         },
 ```
 
+## general - button iconLeftSize
+```typescript
+        {
+            role: 'text.list',
+            type: 'button',
+            template: 'button.iconLeftSize',
+            dpInit: '',
+        },
+```
+
+## general - button iconRightSize
+```typescript
+        {
+            role: 'text.list',
+            type: 'button',
+            template: 'button.iconRightSize',
+            dpInit: '',
+        },
+```
+
 ## general - window isOpen
 
 ## general - window isClose
