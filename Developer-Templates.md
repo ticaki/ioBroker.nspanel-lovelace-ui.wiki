@@ -563,7 +563,7 @@ const pageMediaSpotifyPremium: pages.PageBaseConfig = {
 ---
 
 # Popup
-## popupTimer
+## popupTimer - Countdown
 
 ```typeScript
         {
