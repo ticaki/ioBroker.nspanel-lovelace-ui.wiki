@@ -10,16 +10,50 @@
 ## Screensaver - Changing Sunset/Sunrise in one Icon
 
 ```typeScript
+// Bottom 7 - Sonnenaufgang - Sonnenuntergang im Wechsel
 {
     template: 'text.accuweather.sunriseset',
     dpInit: '/^accuweather\.0.Daily.+/',
     modeScr: 'bottom',
 },
 ```
+```typeScript
+        // Bottom 7 - Sonnenaufgang - Sonnenuntergang im Wechsel
+        {
+            template: 'text.accuweather.sunriseset',
+            dpInit: '/^accuweather\.0.Daily.+/',
+            modeScr: 'bottom',
+            data: {
+                icon: {
+                    true: {
+                        value: undefined,
+                        color: {
+                            type: 'const',
+                            constVal: Color.MSYellow,
+                        },
+                    },
+                    false: {
+                        value: undefined,
+                        color: {
+                            type: 'const',
+                            constVal: Color.MSYellow,
+                        },
+                    },
+                },
+                text: {
+                    true: {
+                        type: 'const',
+                        constVal: 'Sonne',
+                    },
+                    false: undefined,
+                },
+            },
+        },
+```
 
 ## Screensaver - accuweather.0. Forecast
 
-
+Optional with other iconColor/text
 ```typeScript
         // Bottom 1 - accuWeather.0. Forecast Day 1
         {
