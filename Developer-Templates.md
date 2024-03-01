@@ -9,6 +9,7 @@
 * [deConz - Ikea Fyrtur](#deconz---ikea-fyrtur)  
 * [deConz - Battery Load (%)](#deconz---battery-load)
 
+
 [cardEntities](#cardentities)
 * [Waste Calendar](#waste-calendar)
 
@@ -403,6 +404,31 @@ Ersetzen, wenn Template steht
             },
         },
 ```
+
+## deConz- window isOpen
+
+```typeScript
+        // deConz - Fenstersensor - sensor.open
+        {
+            type: 'text',
+            dpInit: 'deconz.0.Sensors.3',
+            template: 'text.window.isOpen',
+            data: {
+                icon: {
+                    true: {
+                        color: { type: 'const', constVal: Color.MSRed },
+                    },
+                    false: {
+                        color: { type: 'const', constVal: Color.MSGreen },
+                    },
+                },
+            },
+        },
+```
+
+## general - window isOpen
+## general - window isClose
+
 
 # cardEntities
 
