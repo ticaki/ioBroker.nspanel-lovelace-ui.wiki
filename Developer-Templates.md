@@ -271,7 +271,8 @@ Ersetzen, wenn Template steht
 ```
 
 # Entities
-## IKEA Fyrtur
+
+## deConz - IKEA Fyrtur
 
 ```typescript
         // Ikea Fyrtur Rollo - Template
@@ -366,6 +367,32 @@ Ersetzen, wenn Template steht
                     dp: '.stop',
                     mode: 'auto',
                     role: ['button'],
+                },
+            },
+        },
+```
+
+deConz - Battery Load
+```typeScript
+        {
+            type: 'text',
+            dpInit: 'deconz.0.Sensors.3',
+            template: 'text.battery',
+            // Optional
+            data: {
+                icon: {
+                    true: {
+                        color: {
+                            type: 'const',
+                            constVal: Color.MSGreen,
+                        },
+                    },
+                    false: {
+                        color: {
+                            type: 'const',
+                            constVal: Color.MSRed,
+                        },
+                    },
                 },
             },
         },
