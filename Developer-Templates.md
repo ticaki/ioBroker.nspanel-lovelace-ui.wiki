@@ -6,11 +6,16 @@
 * [Screensaver - daswetter.0. Bottom Icons](#screensaver---daswetter0-forecast)  
   
 [Entities](#entities)  
+* [bydhvs](#bydhvs)
 * [deConz - Ikea Fyrtur](#deconz---ikea-fyrtur)  
 * [deConz - Battery Load (%)](#deconz---battery-load)
 * [deconz - window isopen](#deconz--window-isopen)
+* [general - button iconLetSize](#general---button-iconleftsize)
+* [general - button iconRightSize](#general---button-iconrightsize)
+* [generic - Shutter](#generic---shutter)
 * [shelly - rgbw2](#shelly---rgbw2)
 * [shelly - shutter - 2PM](#shelly---shutter---2pm)
+* [zigbee2mqtt - battery Load](#zigbee2mqtt---battery-load)
 * [zigbee2mqtt - temperature](#zigbee2mqtt---temperature)
 
 [cardEntities](#cardentities)
