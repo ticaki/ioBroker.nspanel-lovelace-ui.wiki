@@ -5,7 +5,7 @@
 
 
 # Screensaver
-## Screensaver Changing Sunset/Sunrise in one Icon
+## Screensaver - Changing Sunset/Sunrise in one Icon
 
 ```typeScript
 {
@@ -15,7 +15,7 @@
 },
 ```
 
-## Screensaver accuweather.0. Forecast
+## Screensaver - accuweather.0. Forecast
 
 
 ```typeScript
@@ -55,7 +55,7 @@
         },
 ```
 
-## Screensaver daswetter.0. Forecast
+## Screensaver - daswetter.0. Forecast
 
 Ersetzen, wenn Template steht
 ```typeScript
