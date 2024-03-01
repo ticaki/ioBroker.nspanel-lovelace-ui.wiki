@@ -427,8 +427,39 @@ Ersetzen, wenn Template steht
 ```
 
 ## general - window isOpen
+
 ## general - window isClose
 
+## generic - Shutter
+
+## shelly - rgbw2
+
+```typescript
+        {
+            role: 'rgbSingle',
+            type: 'light',
+            dpInit: 'shelly.0.SHCB-1#3494546EE3C9#1',
+            template: 'light.shelly.rgbw2',
+        },
+```
+
+## shelly - shutter - 2PM
+```typescript
+        {
+            type: 'shutter',
+            dpInit: '0_userdata.0.shelly.0.SHSW-25#C45BBE5FC53F#1',
+            template: 'shutter.shelly.2PM',
+        },
+```
+
+## zigbee2mqtt - temperature
+```typescript
+        {
+            type: 'text',
+            dpInit: 'zigbee2mqtt.0.0x00158d00041fdbcb',
+            template: 'text.temperature',
+        },
+```
 
 # cardEntities
 
