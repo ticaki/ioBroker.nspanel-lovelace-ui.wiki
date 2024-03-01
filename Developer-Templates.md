@@ -9,6 +9,8 @@
 * [deConz - Ikea Fyrtur](#deconz---ikea-fyrtur)  
 * [deConz - Battery Load (%)](#deconz---battery-load)
 
+[cardMedia](#cardmedia) 
+* [spotify-premium.0. - Template](#spotify-premium0---template)
 
 # Screensaver
 ## Screensaver - Changing Sunset/Sunrise in one Icon
