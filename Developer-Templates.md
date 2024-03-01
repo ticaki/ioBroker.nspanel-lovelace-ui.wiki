@@ -9,6 +9,9 @@
 * [deConz - Ikea Fyrtur](#deconz---ikea-fyrtur)  
 * [deConz - Battery Load (%)](#deconz---battery-load)
 
+[cardEntities](#cardentities)
+* [Waste Calendar](#waste-calendar)
+
 [cardMedia](#cardmedia) 
 * [spotify-premium.0. - Template](#spotify-premium0---template)
 
