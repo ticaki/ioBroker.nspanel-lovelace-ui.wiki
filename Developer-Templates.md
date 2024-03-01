@@ -7,7 +7,7 @@
   
 [Entities](#entities)  
 * [deConz - Ikea Fyrtur](#deconz---ikea-fyrtur)  
-* 
+* [deConz - Battery Load (%)](#deconz---battery-load)
 
 
 # Screensaver
