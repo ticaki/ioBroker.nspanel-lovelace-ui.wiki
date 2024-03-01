@@ -1,1 +1,8 @@
 Welcome to the ioBroker.nspanel-lovelace-ui wiki!
+
+# Adapter-Wiki
+
+## Sonoff NSPanel Lovelace UI - Next Level
+
+![Nextion_Editor_RS79NVwR5m](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/224cd687-2950-45a7-82e2-36cd68dd2209)
+
