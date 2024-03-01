@@ -398,3 +398,17 @@ Ersetzen, wenn Template steht
             },
         },
 ```
+
+# cardMedia
+
+## spotify-premium.0. - Template
+
+```typeScript
+const pageMediaSpotifyPremium: pages.PageBaseConfig = {
+    template: 'media.spotify-premium',
+    dpInit: 'spotify-premium.0',
+    alwaysOn: 'always',
+    uniqueID: 'media3',
+    card: 'cardMedia',
+};
+```
