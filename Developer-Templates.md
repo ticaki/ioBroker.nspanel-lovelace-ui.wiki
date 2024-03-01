@@ -48,7 +48,7 @@ Optional with other iconColor/text
                 text: {
                     true: {
                         type: 'const',
-                        constVal: 'Sonne',
+                        constVal: 'sunsetToken',
                     },
                     false: undefined,
                 },
