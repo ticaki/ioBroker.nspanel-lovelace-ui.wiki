@@ -403,11 +403,10 @@ Ersetzen, wenn Template steht
 
 # cardEntities
 
-## wasteCalendar
+## Waste Calendar
 
 ```typeScript
 const pageAbfall: pages.PageBaseConfig = {
-    //type: 'sonstiges',
     card: 'cardEntities',
     dpInit: '0_userdata.0.Abfallkalender',
     uniqueID: 'abfall1',
