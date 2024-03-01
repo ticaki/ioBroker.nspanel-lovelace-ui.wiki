@@ -1,6 +1,6 @@
 Welcome to the ioBroker.nspanel-lovelace-ui wiki!
 
-# Adapter-Wiki
+# ioBroker-Adapter-Wiki
 
 ## Sonoff NSPanel Lovelace UI - Next Level
 
