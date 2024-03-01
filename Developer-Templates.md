@@ -6,7 +6,7 @@
 * [Screensaver - daswetter.0. Bottom Icons](#screensaver---daswetter0-forecast)  
   
 [Entities](#entities)  
-* [Ikea Fyrtur](#ikea-fyrtur)  
+* [Ikea Fyrtur](#deconz---ikea-fyrtur)  
 
 
 # Screensaver
