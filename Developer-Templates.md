@@ -25,7 +25,7 @@
 * [spotify-premium.0. - Template](#spotify-premium0---template)
 
 [Popup](#popup)  
-* [popupTimer - Countdown](#popuptimer)  
+* [popupTimer - Countdown](#popuptimer---countdown)  
 
 ---
 
