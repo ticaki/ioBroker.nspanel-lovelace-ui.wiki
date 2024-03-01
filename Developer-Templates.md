@@ -6,7 +6,7 @@
 * [Screensaver - daswetter.0. Bottom Icons](#screensaver---daswetter0-forecast)  
   
 [Entities](#entities)  
-* [bydhvs](#bydhvs)
+* [BYD HVS Solarspeicher](#bydhvs)
 * [deConz - Ikea Fyrtur](#deconz---ikea-fyrtur)  
 * [deConz - Battery Load (%)](#deconz---battery-load)
 * [deconz - window isopen](#deconz--window-isopen)
