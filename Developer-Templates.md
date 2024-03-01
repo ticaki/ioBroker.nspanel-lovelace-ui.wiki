@@ -9,12 +9,17 @@
 * [deConz - Ikea Fyrtur](#deconz---ikea-fyrtur)  
 * [deConz - Battery Load (%)](#deconz---battery-load)
 * [deconz - window isopen](#deconz--window-isopen)
+* [shelly - rgbw2](#shelly---rgbw2)
+* [shelly - shutter - 2PM](#shelly---shutter---2pm)
+* [zigbee2mqtt - temperature](#zigbee2mqtt---temperature)
 
 [cardEntities](#cardentities)
 * [Waste Calendar](#waste-calendar)
 
 [cardMedia](#cardmedia) 
 * [spotify-premium.0. - Template](#spotify-premium0---template)
+
+---
 
 # Screensaver
 ## Screensaver - Changing Sunset/Sunrise in one Icon
@@ -277,7 +282,18 @@ Ersetzen, wenn Template steht
         },
 ```
 
+---
+
 # Entities
+
+## bydhvs
+
+```typescript
+        {
+            dpInit: 'bydhvs',
+            template: 'text.battery.bydhvs',
+        },
+```
 
 ## deConz - IKEA Fyrtur
 
@@ -432,6 +448,22 @@ Ersetzen, wenn Template steht
 
 ## generic - Shutter
 
+```typescript
+        {
+            template: 'generic.shutter',
+            dpInit: '0_userdata.0.shutter_test',
+            data: {
+                icon: {
+                    true: {
+                        value: { type: 'const', constVal: 'window-open' },
+                        color: { type: 'const', constVal: 'aqua', role: 'level.color.name' },
+                    },
+                    false: null,
+                },
+            },
+        },
+```
+
 ## shelly - rgbw2
 
 ```typescript
@@ -461,6 +493,8 @@ Ersetzen, wenn Template steht
         },
 ```
 
+---
+
 # cardEntities
 
 ## Waste Calendar
@@ -473,6 +507,8 @@ const pageAbfall: pages.PageBaseConfig = {
     template: 'entities.waste-calendar',
 };
 ```
+
+---
 
 # cardMedia
 
@@ -487,3 +523,5 @@ const pageMediaSpotifyPremium: pages.PageBaseConfig = {
     card: 'cardMedia',
 };
 ```
+
+---
