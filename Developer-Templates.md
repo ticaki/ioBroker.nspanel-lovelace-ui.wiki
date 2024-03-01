@@ -504,6 +504,15 @@ Ersetzen, wenn Template steht
         },
 ```
 
+## zigbee2mqtt - battery Load
+```typescript
+        {
+            type: 'text',
+            dpInit: 'zigbee2mqtt.0.0x00158d00041fdbcb',
+            template: 'text.temperature',
+        },
+```
+
 ## zigbee2mqtt - temperature
 ```typescript
         {
