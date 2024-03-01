@@ -5,11 +5,20 @@
 
 
 # Screensaver
+## Screensaver Changing Sunset/Sunrise in One Icon
+
+```typeScript
+{
+    template: 'text.accuweather.sunriseset',
+    dpInit: '/^accuweather\.0.Daily.+/',
+    modeScr: 'bottom',
+},
+```
 
 ## Screensaver accuweather.0. Forecast
 
 
-
+```typeScript
         // Bottom 1 - accuWeather.0. Forecast Day 1
         {
             template: 'text.accuweather.bot2values',
@@ -44,11 +53,12 @@
             dpInit: '/^accuweather\\.0.+?d5$/',
             modeScr: 'bottom',
         },
+```
 
 ## Screensaver daswetter.0. Forecast
 
 Ersetzen, wenn Template steht
-
+```typeScript
         // Bottom 6 - daswetter.0. Forecast Day 6
         {
             role: '2values',
@@ -219,3 +229,4 @@ Ersetzen, wenn Template steht
                 },
             },
         },
+```
