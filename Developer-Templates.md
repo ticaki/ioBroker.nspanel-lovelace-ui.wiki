@@ -17,6 +17,7 @@
     modeScr: 'bottom',
 },
 ```
+Optional with other iconColor/text
 ```typeScript
         // Bottom 7 - Sonnenaufgang - Sonnenuntergang im Wechsel
         {
@@ -53,7 +54,6 @@
 
 ## Screensaver - accuweather.0. Forecast
 
-Optional with other iconColor/text
 ```typeScript
         // Bottom 1 - accuWeather.0. Forecast Day 1
         {
