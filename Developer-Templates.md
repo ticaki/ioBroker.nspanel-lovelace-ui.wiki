@@ -559,3 +559,36 @@ const pageMediaSpotifyPremium: pages.PageBaseConfig = {
 ```
 
 ---
+
+# Popup
+## popupTimer
+
+```typeScript
+        {
+            role: 'timer',
+            type: 'timer',
+            dpInit: '',
+            data: {
+                icon: {
+                    true: {
+                        value: {type: 'const', constVal: 'timer'},
+                        color: {type: 'const', constVal: Color.MSRed},
+                    },
+                    false: {
+                        value: undefined,
+                        color: {type: 'const', constVal: Color.MSGreen},
+                    },
+                },
+                entity1: {
+                    value: {
+                        type: 'const',
+                        constVal: true,
+                    },
+                },
+                headline: {type: 'const', constVal: 'Timer'},
+                setValue1: {type: 'state', dp: '0_userdata.0.example_state'},
+            },
+        },
+```
+
+---
