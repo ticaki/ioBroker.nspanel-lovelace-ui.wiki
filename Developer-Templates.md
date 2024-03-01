@@ -401,6 +401,20 @@ Ersetzen, wenn Template steht
         },
 ```
 
+# cardEntities
+
+## wasteCalendar
+
+```typeScript
+const pageAbfall: pages.PageBaseConfig = {
+    //type: 'sonstiges',
+    card: 'cardEntities',
+    dpInit: '0_userdata.0.Abfallkalender',
+    uniqueID: 'abfall1',
+    template: 'entities.waste-calendar',
+};
+```
+
 # cardMedia
 
 ## spotify-premium.0. - Template
