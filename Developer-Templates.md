@@ -24,8 +24,9 @@
 [cardMedia](#cardmedia) 
 * [spotify-premium.0. - Template](#spotify-premium0---template)
 
-[Popup](#popup)
-[popupTimer - Countdown](#popuptimer)
+[Popup](#popup)  
+* [popupTimer - Countdown](#popuptimer)  
+
 ---
 
 # Screensaver
