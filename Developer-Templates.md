@@ -5,7 +5,7 @@
 
 
 # Screensaver
-## Screensaver Changing Sunset/Sunrise in One Icon
+## Screensaver Changing Sunset/Sunrise in one Icon
 
 ```typeScript
 {
