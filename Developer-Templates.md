@@ -5,6 +5,8 @@
 * [Screensaver - accuweather.0. Bottom Icons](#screensaver---accuweather0-forecast)
 * [Screensaver - daswetter.0. Bottom Icons](#screensaver---daswetter0-forecast)
 
+[Entities](#entiies)
+
 
 # Screensaver
 ## Screensaver - Changing Sunset/Sunrise in one Icon
@@ -262,6 +264,107 @@ Ersetzen, wenn Template steht
                                 }`,
                     },
                     false: undefined,
+                },
+            },
+        },
+```
+
+# Entities
+## IKEA Fyrtur
+
+```typescript
+        // Ikea Fyrtur Rollo - Template
+        {
+            role: '',
+            type: 'shutter',
+            dpInit: 'deconz.0.Lights.37',
+            data: {
+                icon: {
+                    true: {
+                        value: { 
+                            type: 'const', 
+                            constVal: 'window-shutter-open' 
+                        },
+                        color: { 
+                            type: 'const', 
+                            constVal: Color.Green 
+                        },
+                    },
+                    false: {
+                        value: { 
+                            type: 'const', 
+                            constVal: 'window-shutter' 
+                        },
+                        color: { 
+                            type: 'const', 
+                            constVal: Color.HMIOff 
+                        },
+                    },
+                    scale: undefined,
+                    maxBri: undefined,
+                    minBri: undefined,
+                },
+                // 1. slider
+                entity1: {
+                    // button
+                    value: { 
+                        mode: 'auto', 
+                        role: 'level.value', 
+                        type: 'triggered', 
+                        dp: '.lift' 
+                    },
+                    decimal: undefined,
+                    factor: undefined,
+                    unit: undefined,
+                    minScale: { 
+                        type: 'const', 
+                        constVal: 1 
+                    },
+                    maxScale: { 
+                        type: 'const', 
+                        constVal: 78 
+                    },
+                },
+                // 2. slider
+                entity2: undefined,
+                text: {
+                    true: {
+                        type: 'const',
+                        constVal: 'Büro',
+                    },
+                    false: undefined,
+                },
+                headline: {
+                    type: 'const',
+                    constVal: 'IKEA Fyrtur',
+                },
+                text1: {
+                    true: {
+                        type: 'const',
+                        constVal: 'Rollo Position',
+                    },
+                    false: undefined,
+                },
+                text2: undefined,
+                up: { 
+                    mode: 'auto', 
+                    role: 'level.value', 
+                    type: 'triggered', 
+                    dp: '.lift' , 
+                    write: 'return 1'
+                },
+                down: { 
+                    mode: 'auto', 
+                    role: 'level.value', 
+                    type: 'triggered', 
+                    dp: '.lift' , 
+                    write: 'return 78'
+                },
+                stop: {
+                    type: 'state',
+                    dp: '.stop',
+                    mode: 'auto',
+                    role: ['button'],
                 },
             },
         },
