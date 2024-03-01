@@ -5,7 +5,7 @@
 * [Screensaver - accuweather.0. Bottom Icons](#screensaver---accuweather0-forecast)
 * [Screensaver - daswetter.0. Bottom Icons](#screensaver---daswetter0-forecast)
 
-[Entities](#entiies)
+[Entities](#entities)
 
 
 # Screensaver
