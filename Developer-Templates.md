@@ -6,7 +6,7 @@
 * [Screensaver - daswetter.0. Bottom Icons](#screensaver---daswetter0-forecast)  
   
 [Entities](#entities)  
-* [Ikea Fyrtur](#deconz---ikea-fyrtur)  
+* [deConz - Ikea Fyrtur](#deconz---ikea-fyrtur)  
 
 
 # Screensaver
@@ -372,7 +372,7 @@ Ersetzen, wenn Template steht
         },
 ```
 
-deConz - Battery Load
+## deConz - Battery Load
 ```typeScript
         {
             type: 'text',
