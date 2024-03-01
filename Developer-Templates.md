@@ -8,7 +8,7 @@
 [Entities](#entities)  
 * [deConz - Ikea Fyrtur](#deconz---ikea-fyrtur)  
 * [deConz - Battery Load (%)](#deconz---battery-load)
-
+* [deconz - window isopen](#deconz--window-isopen)
 
 [cardEntities](#cardentities)
 * [Waste Calendar](#waste-calendar)
