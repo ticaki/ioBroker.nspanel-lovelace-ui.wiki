@@ -38,15 +38,6 @@
 ## Screensaver - Changing Sunset/Sunrise in one Icon
 
 ```typeScript
-// Bottom 7 - Sonnenaufgang - Sonnenuntergang im Wechsel
-{
-    template: 'text.accuweather.sunriseset',
-    dpInit: '/^accuweather\.0.Daily.+/',
-    modeScr: 'bottom',
-},
-```
-Optional with other iconColor/text
-```typeScript
         // Bottom 7 - Sonnenaufgang - Sonnenuntergang im Wechsel
         {
             template: 'text.accuweather.sunriseset',
@@ -72,9 +63,12 @@ Optional with other iconColor/text
                 text: {
                     true: {
                         type: 'const',
+                        constVal: 'sunriseToken',
+                    },
+                    false: {
+                        type: 'const',
                         constVal: 'sunsetToken',
                     },
-                    false: undefined,
                 },
             },
         },
