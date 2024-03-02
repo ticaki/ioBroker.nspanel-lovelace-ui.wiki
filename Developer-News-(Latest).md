@@ -1,3 +1,11 @@
+# Content
+
+[Latest Changes](#latest-changes)  
+* [Konfiguration - Enums](#konfiguration---enums)
+* [Platzhalter - dbInit](#platzhalter---dbinit)
+
+---
+
 # Latest Changes
 
 ## Konfiguration - Enums
