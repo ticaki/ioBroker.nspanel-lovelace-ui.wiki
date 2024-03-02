@@ -9,7 +9,7 @@
 # Latest Changes
 
 ## Konfiguration - Enums
-02.03.2024
+**02.03.2024**
 
 - Enums für Page und PageItems hinzugefügt `optional`: `string` oder `string[]``
 - `enum.rooms` und `enum.functions` verfügbar die Strings müssen auch so anfangen.
@@ -24,7 +24,7 @@
 
 
 ## Platzhalter - dbInit
-02.03.2024
+**02.03.2024**
 
 - dbInit ist in Templates verfügbar überall optional
 - Platzhalter für dbInit hinzugefügt.
