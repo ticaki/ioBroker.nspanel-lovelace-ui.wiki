@@ -1,6 +1,7 @@
 # Content
 
 [Latest Changes](#latest-changes)  
+* [Zugriff auf Paneldatenpunkte](#zugriff-auf-paneldatenpunkte)
 * [Anlegen von Popups](#anlegen-von-popups)
 * [Konfiguration - Enums](#konfiguration---enums)
 * [Platzhalter - dbInit](#platzhalter---dbinit)
@@ -9,13 +10,17 @@
 
 # Latest Changes
 
+## Zugriff auf Paneldatenpunkte
+**03.03.2024**
+- Um Zugriff auf Datenpunkte unabhängig von der Adapterinstanze und Panel zu erhalten muß folgender Platzhalter verwendet werden. `${this.namespace}` dieser wird dan ausgelöst in z.B. `nspanel-lovelace-ui.0.panels.C0_49_EF_FA_4C_6C`
+
 ## Anlegen von Popups
 **03.03.2024**
 
 Gibts zwar schon ein paar Tage länger, aber um Fragen vor zu beugen eine kurze Erklärung wie das funktioniert.
 - Popups werden ausschließlich über entity1 getriggert - alle anderen trigger werden überschrieben.
 - Popups dürfen nicht in der Navigation enthalten sein.
-- Zeilenumbrüche immer mit `\n`angeben, die werden automatisch um das `\r` ergänzt.
+- Zeilenumbrüche immer mit `\n` angeben, die werden automatisch um das `\r` ergänzt.
 - Popups die sich überschneiden, sollten beim Schließen alle vorhergehenden Popups anzeigen und auf der Ursprungsseite landen.
 - **Wichtig** eine Page ist ein Popup auch wenn das mehrfach aktiviert ist, überschreibt es sich nur selber und ein verlassen geht zur letzten anderen Seite.
 - wie man ein Popup erstellt sieht man hier. Die uniqueID /// ist für internes vorgesehen, diese Popups sollen in const/notification.ts drin sein.
