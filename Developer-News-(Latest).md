@@ -48,6 +48,7 @@ const popupWelcome: PageBaseConfig = {
             // optionalValue: { type: 'const', constVal: { dieserKeyStehtImText: { text: 'das ist ein placeholder' } } },
             //setValue1: { type: 'const', constVal: true }, // alleine ist es ein switch
             //setValue2: { type: 'const', constVal: true }, // mit setValue2 wird 1, bei yes und 2 bei no auf true gesetzt
+            closingBehaviour: { type: 'const', constVal: 'both' }, // 'both' | 'yes' | 'no' | 'none'
         },
     },
     pageItems: [],
