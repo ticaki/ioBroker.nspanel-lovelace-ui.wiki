@@ -23,7 +23,6 @@ const popupWelcome: PageBaseConfig = {
     dpInit: '',
     alwaysOn: 'none',
     uniqueID: '///WelcomePopup',
-    useColor: false,
     config: {
         card: 'popupNotify',
         data: {
