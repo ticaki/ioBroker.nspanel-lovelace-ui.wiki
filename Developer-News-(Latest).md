@@ -12,7 +12,7 @@
 
 ## Zugriff auf Paneldatenpunkte
 **03.03.2024**
-- Um Zugriff auf Datenpunkte unabhängig von der Adapterinstanze und Panel zu erhalten muß folgender Platzhalter verwendet werden. `${this.namespace}` dieser wird dann aufgelöst in z.B. `nspanel-lovelace-ui.0.panels.C0_49_EF_FA_4C_6C`
+- Um Zugriff auf Datenpunkte unabhängig von der Adapterinstanze und Panel zu erhalten muß folgender Platzhalter verwendet werden. `${this.namespace}` dieser wird dann ausgelöst in z.B. `nspanel-lovelace-ui.0.panels.C0_49_EF_FA_4C_6C`
 
 ## Anlegen von Popups
 **03.03.2024**
