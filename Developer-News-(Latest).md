@@ -15,7 +15,7 @@ Gibts zwar schon ein paar Tage länger, aber um Fragen vor zu beugen eine kurze 
 - Popups werden ausschließlich über entity1 getriggert - alle anderen trigger werden überschrieben.
 - Popups dürfen nicht in der Navigation enthalten sein.
 - Popups die sich überschneiden, sollten beim Schließen alle vorhergehenden Popups anzeigen und auf der Ursprungsseite landen.
-- wie man ein Popup erstellt sieht man hier. Das verwendet zwar interne States, könnte aber genauso gut auch extern sein:
+- wie man ein Popup erstellt sieht man hier. Die uniqueID /// ist für internes vorgesehen, diese Popups sollen in const/notification.ts drin sein.
 
 ```typescript
 const popupWelcome: PageBaseConfig = {
