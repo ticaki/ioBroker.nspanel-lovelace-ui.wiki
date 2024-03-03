@@ -1,12 +1,52 @@
 # Content
 
 [Latest Changes](#latest-changes)  
+* [Anlegen von Popups](#anlegen-von-popups)
 * [Konfiguration - Enums](#konfiguration---enums)
 * [Platzhalter - dbInit](#platzhalter---dbinit)
 
 ---
 
 # Latest Changes
+
+## Anlegen von Popups
+**03.03.2024**
+Gibts zwar schon ein paar Tage länger, aber um Fragen vor zu beugen eine kurze Erklärung wie das funktioniert.
+- Popups werden ausschließlich über entity1 getriggert - alle anderen trigger werden überschrieben.
+- Popups dürfen nicht in der Navigation enthalten sein.
+- Popups die sich überschneiden, sollten beim Schließen alle vorhergehenden Popups anzeigen und auf der Ursprungsseite landen.
+- wie man ein Popup erstellt sieht man hier. Das verwendet zwar interne States, könnte aber genauso gut auch extern sein:
+
+```typescript
+const popupWelcome: PageBaseConfig = {
+    card: 'popupNotify',
+    dpInit: '',
+    alwaysOn: 'none',
+    uniqueID: '///WelcomePopup',
+    useColor: false,
+    config: {
+        card: 'popupNotify',
+        data: {
+            entity1: { value: { type: 'triggered', dp: '0_userdata.0.example_state' } },
+            headline: { type: 'const', constVal: 'welcomeHToken' },
+            colorHeadline: { true: { color: { type: 'const', constVal: Color.Green } } },
+            buttonLeft: { type: 'const', constVal: '' },
+            colorButtonLeft: { true: { color: { type: 'const', constVal: Color.White } } },
+            buttonRight: { type: 'const', constVal: '' },
+            colorButtonRight: { true: { color: { type: 'const', constVal: Color.White } } },
+            text: { type: 'const', constVal: 'welcomeTToken' }, // text: { type: 'const', constVal: 'Text Test ${pl}' },
+            colorText: { true: { color: { type: 'const', constVal: Color.White } } },
+            timeout: { type: 'const', constVal: 3 },
+            // {placeholder: {text: '' oder dp: ''}} im Text muss dann ${dieserKeyStehtImText} stehen
+            // optionalValue: { type: 'const', constVal: { dieserKeyStehtImText: { text: 'das ist ein placeholder' } } },
+            //setValue1: { type: 'const', constVal: true }, // alleine ist es ein switch
+            //setValue2: { type: 'const', constVal: true }, // mit setValue2 wird 1, bei yes und 2 bei no auf true gesetzt
+        },
+    },
+    pageItems: [],
+    items: undefined,
+};
+```
 
 ## Konfiguration - Enums
 **02.03.2024**
