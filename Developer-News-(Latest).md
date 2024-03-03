@@ -11,10 +11,12 @@
 
 ## Anlegen von Popups
 **03.03.2024**
+
 Gibts zwar schon ein paar Tage länger, aber um Fragen vor zu beugen eine kurze Erklärung wie das funktioniert.
 - Popups werden ausschließlich über entity1 getriggert - alle anderen trigger werden überschrieben.
 - Popups dürfen nicht in der Navigation enthalten sein.
 - Popups die sich überschneiden, sollten beim Schließen alle vorhergehenden Popups anzeigen und auf der Ursprungsseite landen.
+- **Wichtig** eine Vorlage ist ein Popup auch wenn das mehrfach aktiviert ist, überschreibt es sich nur selber und ein verlassen geht zur letzten anderen Seite.
 - wie man ein Popup erstellt sieht man hier. Die uniqueID /// ist für internes vorgesehen, diese Popups sollen in const/notification.ts drin sein.
 
 ```typescript
