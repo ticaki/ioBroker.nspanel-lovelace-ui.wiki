@@ -2,7 +2,7 @@
 <img src="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/5cc6a801-6d9e-4f77-bb9d-413a140a361e" width="75%" height="75%">
 
 <h1>
-   <a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki">Home</a>
+   <a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki">Adapter-Home</a>
 </h1>
 
 
