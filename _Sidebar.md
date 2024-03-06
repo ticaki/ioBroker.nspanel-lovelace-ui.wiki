@@ -36,7 +36,6 @@
    </ul>
 </details>
 
-<details open>
    <summary>
       <h3>Developer-Board</h3>
    </summary>
@@ -44,7 +43,7 @@
       <li><a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/Developer-News-(Latest)">Developer News</a></li>
       <li><a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/Developer-Templates">Developer Templates</a></li>
    </ul>
-</details>
+
 
 <img src="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/ae62f7fc-9c99-4495-a078-28557bd0935d" width="98%" height="98%">
 
