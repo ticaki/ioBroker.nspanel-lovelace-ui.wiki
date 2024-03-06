@@ -8,7 +8,9 @@
 
    <h4>TFT-Release</h4>
    <h1><img src="https://img.shields.io/github/release/joBr99/nspanel-lovelace-ui.svg"></h1>
-   <h1><img src="https://www.npmjs.com/package/iobroker.nspanel-lovelace-ui"></h1>
+   <h4>NPM</h4>
+   <h1><img src="https://img.shields.io/npm/v/iobroker.nspanel-lovelace-ui.svg"></h1>
+
 
    <h3>Basisinstallation</h3>
    <ul>
