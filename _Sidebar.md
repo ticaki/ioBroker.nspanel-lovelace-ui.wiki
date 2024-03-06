@@ -6,7 +6,7 @@
 </h1>
 
 
-   <h3>TFT-Release</h3>
+   <h4>TFT-Release</h4>
    <h1><img src="https://img.shields.io/github/release/joBr99/nspanel-lovelace-ui.svg"></h1>
 
 
