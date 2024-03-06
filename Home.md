@@ -5,7 +5,10 @@
 
 ## Sonoff NSPanel Lovelace UI - Next Level
 
-![Nextion_Editor_RS79NVwR5m](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/224cd687-2950-45a7-82e2-36cd68dd2209)
+<img src="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/dfb187fd-3a6f-41cb-9da6-26569e186e9b" width="40%" height="40%">
+
+![Nextion_Editor_8o4JPvLLyV](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/dfb187fd-3a6f-41cb-9da6-26569e186e9b)
+
 
 
 
