@@ -6,43 +6,22 @@
 </h1>
 <h1><img src="https://img.shields.io/github/release/joBr99/nspanel-lovelace-ui.svg"></h1>
 
-<details open>
-   <summary>
-      <h3>
-         <picture>
-            <source media="(prefers-color-scheme: dark)" srcset="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/a2745ac7-6bed-4acb-b52e-c34f6f65cfa8">
-            <img align="left" alt="i" src="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/691c8db6-e3b0-45e7-9c63-f3c2a3993a6a"> 
-         </picture> 
-         <a href="ioBroker---Basisinstallation">Basisinstallation</a>
-      </h3>
-   </summary>
+   <h3>Basisinstallation</h3>
    <ul>
-		<li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Nextion-Editor">NSPanel Emulator</a></li>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Nextion-Editor">NSPanel Emulator</a></li>
    </ul>
-</details>
 
-<details open>
-   <summary>
-      <h3>
-         <picture>
-             <source media="(prefers-color-scheme: dark)" srcset="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/0b5651a7-3fc2-4f83-8dc9-b58b57e7b940">
-             <img align="left" alt="i" src="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/6a57a176-ac5d-47e6-babf-2ec86db1c53d"> 
-         </picture>h&auml;ufig gestellte Fragen
-      </h3>
-   </summary>
+   <h3>h&auml;ufig gestellte Fragen</h3>
    <ul>
-		<li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Tasmota-FAQ">Tasmota</a></li>
-		<li><a href="">Feature Request</a></li>
+      <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Tasmota-FAQ">Tasmota</a></li>
+      <li><a href="">Feature Request</a></li>
    </ul>
-</details>
 
-<Developer-Board open>
    <h3>Developer-Board</h3>
    <ul>
       <li><a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/Developer-News-(Latest)">Developer News</a></li>
       <li><a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/Developer-Templates">Developer Templates</a></li>
    </ul>
-</Developer-Board>
 
 <img src="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/ae62f7fc-9c99-4495-a078-28557bd0935d" width="98%" height="98%">
 
