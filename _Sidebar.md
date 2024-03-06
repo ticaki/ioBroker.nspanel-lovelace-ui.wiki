@@ -47,7 +47,8 @@
    </summary>
    <ul>
 
-      <li><a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/Developer-News-(Latest)">Developer News (Latest)</a></li>
+      <li><a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/Developer-News-(Latest)">Developer News</a></li>
+      <li><a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/Developer-News-(Latest)">Developer Templates</a></li>
    </ul>
 </details>
 
