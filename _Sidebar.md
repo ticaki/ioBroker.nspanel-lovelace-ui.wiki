@@ -5,10 +5,10 @@
    <a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki">Home</a>
 </h1>
 
-<h1>
-   <p>TFT-Release</p>
-   <img src="https://img.shields.io/github/release/joBr99/nspanel-lovelace-ui.svg">
-</h1>
+
+   <h3>TFT-Release</h3>
+   <h1><img src="https://img.shields.io/github/release/joBr99/nspanel-lovelace-ui.svg"></h1>
+
 
    <h3>Basisinstallation</h3>
    <ul>
