@@ -36,41 +36,7 @@
    </ul>
 </details>
 
-<details>
-   <summary>
-      <h3>
-         <picture>
-             <source media="(prefers-color-scheme: dark)" srcset="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/8020e839-36d3-45fe-87af-235088d069b1">
-             <img align="left" width="24" alt="i" src="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/f8a810e3-552a-46bf-b8ef-eea0bbcfd71d"> 
-         </picture>
-         Youtube
-      </h3>
-   </summary>
-	<ul>
-		<li><a href="https://www.youtube.com/@haus_automation" target="_blank">haus-automatisierung.com</a></li>
-			<ul>
-				<li><a href="https://www.youtube.com/watch?v=T2Tk9uQdvO0" target="_blank">Sonoff NSPanel - Technische Details - Bestes DIY-Produkt?</a>
-				<li><a href="https://www.youtube.com/watch?v=uqPz08ZpFW8&t=382s" target="_blank">Sonoff NSPanel - Tasmota flashen + ioBroker-Integration</a>
-			</ul>
-	</ul>
-</details>
-
 <details open>
-   <summary>
-       <h3>
-         <picture>
-             <source media="(prefers-color-scheme: dark)" srcset="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/3bcd710e-f126-4521-848e-c81ca29813cb">
-             <img align="left" alt="i" src="https://github.com/joBr99/nspanel-lovelace-ui/assets/102996011/f5457a7b-864d-4ebb-a0a0-941e2117b791"> 
-         </picture>
-         <a href="https://github.com/joBr99/nspanel-lovelace-ui/tree/main/ioBroker">Aktuelle Skript Versionen</a>
-      </h3>
-   </summary>
-   <ul>
-      <li><a href="https://raw.githubusercontent.com/joBr99/nspanel-lovelace-ui/main/tasmota/autoexec.be">autoexec.be</a></li>
-   </ul>
-</details>
-
-<details>
    <summary>
       <h3>
          <picture>
