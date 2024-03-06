@@ -17,7 +17,7 @@
       <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Nextion-Editor">NSPanel Emulator</a></li>
    </ul>
 
-   <h3>h&auml;ufig gestellte Fragen</h3>
+   <h3>FAQ</h3>
    <ul>
       <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Tasmota-FAQ">Tasmota</a></li>
       <li><a href="https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/issues">Feature Request</a></li>
