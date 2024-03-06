@@ -11,9 +11,15 @@
 
    <h3><img src="https://img.shields.io/npm/v/iobroker.nspanel-lovelace-ui.svg"></h3>
 
+   <h3>Einleitung</h3>
+   <ul>
+      <li><a href="">Funktionsübersicht</a></li>
+   </ul>
 
    <h3>Basisinstallation</h3>
    <ul>
+      <li><a href="">NSPanel flashen</a></li>
+      <li><a href="">Adapterinstallation</a></li>
       <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Nextion-Editor">NSPanel Emulator</a></li>
    </ul>
 
