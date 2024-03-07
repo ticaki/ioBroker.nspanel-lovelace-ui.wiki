@@ -13,12 +13,12 @@
 
 ## Einfügen des Servicemenüs
 **07.03.2024**
-Das Servicemenü wird folgender Methode in die Navigation integriert:
+Das Servicemenü wird mit folgender Methode in die Navigation integriert:
 ```typescript
             {
-                name: 'pagename', //main ist die erste Seite
+                name: 'pagename', 
                 page: 'page',
-                left: { single: '///service' }, // Die 4 bezieht sich auf den name: 4
+                left: { single: '///service' }, // das ///service ist das ziel für die Navigation
                 right: { single: 'einZiel', double: 'main' },
             },
 ```
