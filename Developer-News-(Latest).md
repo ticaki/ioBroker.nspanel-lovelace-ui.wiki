@@ -22,7 +22,7 @@ Das Servicemenü wird mit folgender Methode in die Navigation integriert:
                 right: { single: 'einZiel', double: 'main' },
             },
 ```
-- Es muß als linkes Ziel einmal ///service ausgewählt werden und oder als rechts ziel. Dann wird das Menü dort eingefügt.
+- Es muß als linkes Ziel einmal ///service ausgewählt werden und oder als rechtes Ziel. Dann wird das Menü dort eingefügt.
 - die erste Seite ist eine cardUnlock mit keiner Pin. Eine Pin dazu kann im Admin eingegeben werden
 
 
