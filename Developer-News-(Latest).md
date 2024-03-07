@@ -1,6 +1,7 @@
 # Content
 
 [Latest Changes](#latest-changes)  
+* [Einfügen des Servicemenüs](#einfügen-des-servicemenüs)
 * [Zugriff auf Paneldatenpunkte](#zugriff-auf-paneldatenpunkte)
 * [Anlegen von Popups](#anlegen-von-popups)
 * [Konfiguration - Enums](#konfiguration---enums)
@@ -9,6 +10,21 @@
 ---
 
 # Latest Changes
+
+## Einfügen des Servicemenüs
+**07.03.2024**
+Das Servicemenü wird folgender Methode in die Navigation integriert:
+```typescript
+            {
+                name: 'pagename', //main ist die erste Seite
+                page: 'page',
+                left: { single: '///service' }, // Die 4 bezieht sich auf den name: 4
+                right: { single: 'einZiel', double: 'main' },
+            },
+```
+- Es muß als linkes Ziel einmal ///service ausgewählt werden und oder als rechts ziel. Dann wird das Menü dort eingefügt.
+- die erste Seite ist eine cardUnlock mit keiner Pin. Eine Pin dazu kann im Admin eingegeben werden
+
 
 ## Zugriff auf Paneldatenpunkte
 **03.03.2024**
