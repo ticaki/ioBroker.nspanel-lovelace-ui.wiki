@@ -12,7 +12,7 @@ Anschlussbelegung für den FTDI-Adapter
 
 ![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/22e56bf6-b35d-4d11-9054-d1e2593954a5)
 
-
+Du musst das NSPanel nicht komplett zerlegen, um es zu flashen. Es reicht auch vorsichtig eine Check-Karte oder eine eine Visitenkarte unter die 5 Pins der Platine zu schieben, um einen Kurzschluss mit der Metallfolie unterhalb der Platine am Gehäuse zu vermeiden.
 ![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/810b67e0-0d01-4210-8059-5a712d2a49ac)
 
 Achte darauf, dass der GPIO0 mit Ground während des gesamten Flashvorgangs verbunden wird.
