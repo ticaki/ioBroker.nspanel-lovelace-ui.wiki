@@ -1,6 +1,18 @@
 
+Die Touch-Platte hat nur zwei Schrauben, mit denen die Kunststoffabdeckung befestigt ist. Beim Entfernen kommt eine gut beschriftete Platine mit der Aufschrift „E32-MSW-NX“ und „NSPanel-EU“ zum Vorschein.
+
+Der Blick fällt sofort auf die unteren 5 Pin-Löcher, die wir alle gerne sehen: 3V3, RX, TX, GND und IO0. Einfacher Zugang zum Flashen! Wenn du dort dauerhaft eine Stiftleisten anlöten möchtest, achte darauf, die andere Seite mit Isolierband zu schützen, um einen Kurzschluss auf der Metallschirmabschirmung zu verhindern. Grundsätzlich ist ein Anlöten einer Stiftleiste nicht erforderlich.
+
+Anschlussbelegung für den FTDI-Adapter
+
+![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/22e56bf6-b35d-4d11-9054-d1e2593954a5)
+
 
 ![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/810b67e0-0d01-4210-8059-5a712d2a49ac)
 
-
+Achte darauf, dass der GPIO0 mit Ground während des gesamten Flashvorgangs verbunden wird.
 ![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/8dcc0832-3663-4f26-b1a2-3b4613cec36d)
+
+
+![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/729f2d33-a46e-48d8-b38f-480f994bf24a)
+
