@@ -6,9 +6,9 @@
 * Ein klein wenig Mut, denn wir übernehmen für Schäden durch diese Anleitung keine Haftung ;-)
 
 > [!IMPORTANT]  
-> Achtung! 
-> * Dieser Vorgang kann nicht rückgängig gemacht werden!
-> * Es gibt **"keine"** bekannte Anleitung zurück zur Original-Firmware
+> **Achtung!**  
+> * Dieser Vorgang kann nicht rückgängig gemacht werden!  
+> * Es gibt **"keine"** bekannte Anleitung zurück zur Original-Firmware  
 
 ***
 
