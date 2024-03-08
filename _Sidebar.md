@@ -18,7 +18,7 @@
 
    <h3>Basisinstallation</h3>
    <ul>
-      <li><a href="">NSPanel flashen</a></li>
+      <li><a href="NSPanel-flashen">NSPanel flashen</a></li>
       <li><a href="">Adapterinstallation</a></li>
       <li><a href="https://github.com/joBr99/nspanel-lovelace-ui/wiki/NSPanel-Nextion-Editor">NSPanel Emulator</a></li>
    </ul>
