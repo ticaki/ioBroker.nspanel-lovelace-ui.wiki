@@ -5,6 +5,10 @@ Benötigt wird:
 * 5 Jumper/Dupont Kabel Female/Female trennbar
 * Ein klein wenig Mut, denn wir übernehmen für Schäden durch diese Anleitung keine Haftung ;-)
 
+Folge zum Flashen entweder diesem Video https://www.youtube.com/watch?v=uqPz08ZpFW8 ...
+
+... oder gehe nach der nachfolgenden Beschreibung vor:
+
 Die Touch-Platte hat nur zwei Schrauben, mit denen die Kunststoffabdeckung befestigt ist. Beim Entfernen kommt eine gut beschriftete Platine mit der Aufschrift „E32-MSW-NX“ und „NSPanel-EU“ zum Vorschein.
 
 Der Blick fällt sofort auf die unteren 5 Pin-Löcher, die wir alle gerne sehen: 3V3, RX, TX, GND und IO0. Einfacher Zugang zum Flashen! Wenn du dort dauerhaft eine Stiftleisten anlöten möchtest, achte darauf, die andere Seite mit Isolierband zu schützen, um einen Kurzschluss auf der Metallschirmabschirmung zu verhindern. Grundsätzlich ist ein Anlöten einer Stiftleiste nicht erforderlich.
