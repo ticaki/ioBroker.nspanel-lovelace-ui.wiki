@@ -3,6 +3,7 @@ Benötigt wird:
 * Sonoff NSPanel
 * 5 Pins einer Pinleiste mit 2,54mm Pinabstand (Pitch)
 * 5 Jumper/Dupont Kabel Female/Female trennbar
+* Ein klein wenig Mut, denn wir übernehmen für Schäden durch diese Anleitung keine Haftung ;-)
 
 Die Touch-Platte hat nur zwei Schrauben, mit denen die Kunststoffabdeckung befestigt ist. Beim Entfernen kommt eine gut beschriftete Platine mit der Aufschrift „E32-MSW-NX“ und „NSPanel-EU“ zum Vorschein.
 
