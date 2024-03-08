@@ -24,3 +24,4 @@ Achte darauf, dass der GPIO0 mit Ground während des gesamten Flashvorgangs verb
 Nimm den Webinstaller - geht am schnellsten - https://tasmota.github.io/install/
 ![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/87420a15-9080-416a-93d2-643febad9c23)
 
+Folge der Anleitung des Tasmota-Webinstallers - nach etwa 5 Minuten ist dein NSPanel bereit für den Live-Betrieb.
