@@ -18,6 +18,8 @@ Anschlussbelegung für den FTDI-Adapter
 Achte darauf, dass der GPIO0 mit Ground während des gesamten Flashvorgangs verbunden wird.
 ![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/8dcc0832-3663-4f26-b1a2-3b4613cec36d)
 
-
 ![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/729f2d33-a46e-48d8-b38f-480f994bf24a)
+
+Nimm den Webinstaller - geht am schnellsten - https://tasmota.github.io/install/
+![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/87420a15-9080-416a-93d2-643febad9c23)
 
