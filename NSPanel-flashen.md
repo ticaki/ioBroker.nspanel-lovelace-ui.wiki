@@ -1,13 +1,13 @@
-Benötigt wird:
+**Benötigt wird:**
 * FTDI-Adapter
 * Sonoff NSPanel
 * 5 Pins einer Pinleiste mit 2,54mm Pinabstand (Pitch)
 * 5 Jumper/Dupont Kabel Female/Female trennbar
 * Ein klein wenig Mut, denn wir übernehmen für Schäden durch diese Anleitung keine Haftung ;-)
 
-Folge zum Flashen entweder diesem Video https://www.youtube.com/watch?v=uqPz08ZpFW8 ...
+**Folge zum Flashen entweder diesem Video** https://www.youtube.com/watch?v=uqPz08ZpFW8 ...
 
-... oder gehe nach der nachfolgenden Beschreibung vor:
+... **oder gehe nach der nachfolgenden Beschreibung vor**:
 
 Die Touch-Platte hat nur zwei Schrauben, mit denen die Kunststoffabdeckung befestigt ist. Beim Entfernen kommt eine gut beschriftete Platine mit der Aufschrift „E32-MSW-NX“ und „NSPanel-EU“ zum Vorschein.
 
@@ -20,7 +20,7 @@ Anschlussbelegung für den FTDI-Adapter
 Du musst das NSPanel nicht komplett zerlegen, um es zu flashen. Es reicht auch vorsichtig eine Check-Karte oder eine eine Visitenkarte unter die 5 Pins der Platine zu schieben, um einen Kurzschluss mit der Metallfolie unterhalb der Platine am Gehäuse zu vermeiden.
 ![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/810b67e0-0d01-4210-8059-5a712d2a49ac)
 
-Achte darauf, dass der GPIO0 mit Ground während des gesamten Flashvorgangs verbunden wird.
+**Achte darauf, dass der GPIO0 mit Ground während des gesamten Flashvorgangs verbunden wird.**
 ![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/8dcc0832-3663-4f26-b1a2-3b4613cec36d)
 
 ![image](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/assets/102996011/729f2d33-a46e-48d8-b38f-480f994bf24a)
