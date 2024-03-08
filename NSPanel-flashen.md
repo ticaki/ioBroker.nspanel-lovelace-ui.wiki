@@ -8,7 +8,7 @@
 > [!IMPORTANT]  
 > Achtung! 
 > * Dieser Vorgang kann nicht rückgängig gemacht werden!
-> * Es gibt keine bekannte Anleitung zurück zur Original-Firmware
+> * Es gibt **"keine"** bekannte Anleitung zurück zur Original-Firmware
 
 ***
 
