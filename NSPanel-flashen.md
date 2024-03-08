@@ -5,6 +5,14 @@
 * 5 Jumper/Dupont Kabel Female/Female trennbar
 * Ein klein wenig Mut, denn wir übernehmen für Schäden durch diese Anleitung keine Haftung ;-)
 
+> [!IMPORTANT]  
+> Achtung! 
+> * Dieser Vorgang kann nicht rückgängig gemacht werden!
+> * Es gibt keine bekannte Anleitung zurück zur Original-Firmware
+
+***
+
+
 **Folge zum Flashen entweder diesem Video** https://www.youtube.com/watch?v=uqPz08ZpFW8 ...
 
 ... **oder gehe nach der nachfolgenden Beschreibung vor**:
