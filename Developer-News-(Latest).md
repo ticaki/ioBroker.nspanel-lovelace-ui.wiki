@@ -21,7 +21,7 @@ Die Navigation bietet 2 Seiten, jeweils mit 2 Klickmöglichkeiten und 3 Icons. L
 - single only: Darstellung als Pfeil in die jeweilige Richtung in weiß
 - double only: Darstellung als parent(Pfeil nach oben) links oder home rechts in weiß
 - single und double definiert: Darstellung als outline Pfeil nach links oben oder rechts oben.
-Nur wenn beiden definiert sind gibt es eine Doppelklick.
+Nur wenn beide definiert sind gibt es eine Doppelklick.
 
 Zusätzlich nochmal die Blätterfunktion:
 - Entities: links ein blauer Pfeil nach oben, rechts ein blauer Pfeil nach unten bis zum jeweiligen Ende der Blätter funktion dann folgt die darstellung wie oben beschrieben.
