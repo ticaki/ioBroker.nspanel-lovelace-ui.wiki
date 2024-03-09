@@ -17,7 +17,18 @@
 Übersetzungen von Tokens in Worte muß für en hier https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/blob/e72aa58d709fa21abe2428097da61ea4a693a447/admin/i18n/en/translations.json#L44 eingetragen werden. Links ist das Token (key) rechts die gemeinte Bedeutung. Das sollte für en und de von hand erfolgen damit keine dummen übersetzungfehler vom Skript erzeugt werden.
 
 
-Im Admin gibts dazu eine neue Option die unbekannte Tokens jede Minute ins Log schreibt. Unbekannte Tokens sind alles was nicht in der Übersetzung steht aber durch die Übersetzungsfunktion läuft. Bitte keine Tokens eintragen die von euch als Beschreibung hinzugefügt sind und unter persönliche Optionen fällt.
+Das sind sowohl Texte die im Adminmenü, in der Objektübersicht als common.name sowie im Panel angezeigt werden
+
+
+Im Admin gibts dazu eine neue Option die unbekannte Tokens jede Minute ins Log schreibt. Unbekannte Tokens sind alles was nicht in der Übersetzung steht aber durch die Übersetzungsfunktion läuft. Bitte keine Tokens eintragen die von euch als Beschreibung hinzugefügt sind und unter persönliche Optionen fällt. Das gilt natürlich auch für Werte, die dort erscheinen.
+
+Beispiel: 
+```json
+{"0":"","StateObjects.isOnline":"","StateObjects.panel":"","Wohnzimmer":"","StateObjects.cmd":"","StateObjects.alarm":"","StateObjects.buttons":"","StateObjects.buttons.left":"","StateObjects.buttons.right":"","StateObjects.dimStandby":"","StateObjects.dimActive":"","StateObjects.detachRight":"","StateObjects.detachLeft":"","StateObjects.cardAlarm":"","StateObjects.status":"","StateObjects.screensaverTimeout":"","StateObjects.mainNavigationPoint":"","StateObjects.screenSaver":"","Information":"","Tasmota":"","StateObjects.firmwareversion":"","StateObjects.onlineVersion":"","net":"","Hostname":"","IPAddress":"","Gateway":"","Subnetmask":"","DNSServer1":"","DNSServer2":"","Mac":"","StateObjects.power1":"","StateObjects.power2":"","IP6Global":"","IP6Local":"","Ethernet":"","Webserver":"","HTTP_API":"","WifiConfig":"","WifiPower":"","StateObjects.uptime":"","sts":"","Time":"","Uptime":"","UptimeSec":"","Heap":"","SleepMode":"","Sleep":"","LoadAvg":"","MqttCount":"","Berry":"","HeapUsed":"","Objects":"","POWER1":"","POWER2":"","Wifi":"","AP":"","SSId":"","BSSId":"","Channel":"","Mode":"","RSSI":"","Signal":"","LinkCount":"","Downtime":"","StateObjects.nspanel":"","StateObjects.displayVersion":"","StateObjects.model":"","StateObjects.bigIconLeft":"","StateObjects.bigIconRight":"","StateObjects.currentPage":"","StateObjects.navigateToPage":"","Samstag, 9. März 2024":"","12:33":"","Number":"","all connected":"","Stopped":"","entities1":"","3.4°C":"","4.6m/s":"","Wind":"","7.0m/s":"","Böen":"","ONO°":"","Windr.":"","Do":"","Fr":"","Sa":"","So":"","Mo":"","Sonne":"","Feuchte":"","UV":"","Wasserstand":"","10%":"","12:34":"","12:35":""}
+```
+
+`12:34`ist die Uhrzeit, da dort auch ein text stehen kann, läuft das ebenso durch die übersetzung. `DNSServer1` ist der ersten DNS Eintrag im Tasmota und findet man in der Objektdatenbank. `Mo/DI...` kommt vom Accuweather.
+
 
 ## Einfügen des Servicemenüs
 **07.03.2024**
