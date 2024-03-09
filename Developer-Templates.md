@@ -558,7 +558,7 @@ const pageAbfall: pages.PageBaseConfig = {
 ```typeScript
 const pageDeparture: pages.PageBaseConfig = {
     card: 'cardEntities',
-    dpInit: 'fahrplan.0.timetableDeparture0',
+    dpInit: 'fahrplan.0.DepartureTimetable0',
     uniqueID: 'Abfahrt ',
     template: 'entities.departure-timetable',
 };
