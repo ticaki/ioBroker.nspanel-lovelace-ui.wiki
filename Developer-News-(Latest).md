@@ -23,6 +23,10 @@ Die Navigation bietet 2 Seiten, jeweils mit 2 Klickmöglichkeiten und 3 Icons. L
 - single und double definiert: Darstellung als outline Pfeil nach links oben oder rechts oben.
 Nur wenn beiden definiert sind gibt es eine Doppelklick.
 
+Zusätzlich nochmal die Blätterfunktion:
+- Entities: links ein blauer Pfeil nach oben, rechts ein blauer Pfeil nach unten bis zum jeweiligen Ende der Blätter funktion dann folgt die darstellung wie oben beschrieben.
+- Grids: ein blauer Pfeil nach links oder rechts (scrolltype page), bei Zeilenweisen blättern ist die Darstellung wie Entities.
+
 
 ## Doppelklicks (Bestätigung)
 **09.03.2024**
