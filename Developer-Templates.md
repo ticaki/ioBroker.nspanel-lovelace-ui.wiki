@@ -551,7 +551,18 @@ const pageAbfall: pages.PageBaseConfig = {
     template: 'entities.waste-calendar',
 };
 ```
+## fahrplan.0. - Template  
+  
+### timetableDeparture  
 
+```typeScript
+const pageDeparture: pages.PageBaseConfig = {
+    card: 'cardEntities',
+    dpInit: 'fahrplan.0.timetableDeparture0',
+    uniqueID: 'Abfahrt ',
+    template: 'entities.departure-timetable',
+};
+```
 ---
 
 # cardMedia
