@@ -1,6 +1,8 @@
 # Content
 
-[Latest Changes](#latest-changes)  
+[Latest Changes](#latest-changes) 
+* [Doppelklicks](#doppelklicks-(bestätigung)) 
+* [Doppelklicks](#doppelklicks) 
 * [Verwendung von Themenfarben](#verwendung-von-Themenfarben)
 * [Bearbeiten von Übersetzungen](#bearbeiten-von-übersetzungen)
 * [Einfügen des Servicemenüs](#einfügen-des-servicemenüs)
@@ -12,6 +14,18 @@
 ---
 
 # Latest Changes
+## Doppelklicks (Bestätigung)
+**09.03.2024**
+
+Im Pageitem type `button` gibt es mit gesetztem Datenpunkt `confirm: {type: 'const', constVal: 'sure?`}` die Option nach dem ersten Klick noch einen 2. abzuwarten bevor die Aktion ausgelöst wird, siehe Tasmota Restart.
+
+## Doppelklicks
+**09.03.2024**
+
+Doppelklicks in der Navigation
+- in der normalen Navigation werden diese mit der Eigenschaft double konfiguriert. Wenn in der Navigation nur ein double vor kommt ist es ein single wird aber als parent/Home dargestellt.
+- in der Seiten/Zeilenblätterfunktion löst ein Doppelklick einen Navigationsklick in die entsprechende Richtung aus, so als wenn schon durchgeblättert hätte.
+
 
 ## Verwendung von Themenfarben
 **09.03.2024**
