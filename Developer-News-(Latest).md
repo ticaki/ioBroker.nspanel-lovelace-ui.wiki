@@ -1,6 +1,7 @@
 # Content
 
 [Latest Changes](#latest-changes)  
+* [Bearbeiten von Übersetzungen](#bearbeiten-von-übersetzungen)
 * [Einfügen des Servicemenüs](#einfügen-des-servicemenüs)
 * [Zugriff auf Paneldatenpunkte](#zugriff-auf-paneldatenpunkte)
 * [Anlegen von Popups](#anlegen-von-popups)
@@ -10,6 +11,13 @@
 ---
 
 # Latest Changes
+
+## Bearbeiten von Übersetzungen
+**09.03.2024**
+Übersetzungen von Tokens in Worte muß für en hier https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/blob/e72aa58d709fa21abe2428097da61ea4a693a447/admin/i18n/en/translations.json#L44 eingetragen werden. Links ist das Token (key) rechts die gemeinte Bedeutung. Das sollte für en und de von hand erfolgen damit keine dummen übersetzungfehler vom Skript erzeugt werden.
+
+
+Im Admin gibts dazu eine neue Option die unbekannte Tokens jede Minute ins Log schreibt. Unbekannte Tokens sind alles was nicht in der Übersetzung steht aber durch die Übersetzungsfunktion läuft. Bitte keine Tokens eintragen die von euch als Beschreibung hinzugefügt sind und unter persönliche Optionen fällt.
 
 ## Einfügen des Servicemenüs
 **07.03.2024**
