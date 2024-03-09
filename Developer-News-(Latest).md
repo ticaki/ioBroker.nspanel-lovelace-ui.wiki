@@ -1,7 +1,7 @@
 # Content
 
 [Latest Changes](#latest-changes)  
-* [Verwendung von Themenfarben] (#verwendung-von-themenfarben)
+* [Verwendung von Themenfarben](#verwendung-von-Themenfarben)
 * [Bearbeiten von Übersetzungen](#bearbeiten-von-übersetzungen)
 * [Einfügen des Servicemenüs](#einfügen-des-servicemenüs)
 * [Zugriff auf Paneldatenpunkte](#zugriff-auf-paneldatenpunkte)
