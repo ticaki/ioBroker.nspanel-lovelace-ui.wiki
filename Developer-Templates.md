@@ -20,7 +20,7 @@
 
 [cardEntities](#cardentities)
 * [Waste Calendar](#waste-calendar)
-* [fahrplan.0. - Template](#fahrplan——-template)  
+* [fahrplan.0. - Template](#fahrplan0---template)  
 
 [cardMedia](#cardmedia) 
 * [spotify-premium.0. - Template](#spotify-premium0---template)
