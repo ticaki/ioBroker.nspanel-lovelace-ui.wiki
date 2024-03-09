@@ -24,6 +24,9 @@
 [cardMedia](#cardmedia) 
 * [spotify-premium.0. - Template](#spotify-premium0---template)
 
+[cardThermo](#cardthermo) 
+* [hmip.0. - Template](#hmip.0.---Template)
+
 [Popup](#popup)  
 * [popupTimer - Countdown](#popuptimer---countdown)  
 
@@ -564,6 +567,39 @@ const pageMediaSpotifyPremium: pages.PageBaseConfig = {
 };
 ```
 
+---
+
+# cardThermo
+
+## hmip.0. - Template
+Um das Templates zu nutzen, muss in den Objekten vom HmIP Adapter unter `devices` dem Device der Raum zugewiesen werden. Das Template unterstützt nur ein Device, es muss auch beachtet werden, ob Wandthermostat oder Ventil genutzt wird. 
+Unter `groups` muss das Device gesucht werden, welches alle States enhält. Diesem ist der selbe Raum zuzuweisen.  
+Es reicht die Zweisung auf oberster Ebene durchzuführen (Device).
+
+### Wandthermostat
+
+```typeScript
+const pageThermoThermostat: pages.PageBaseConfig = {
+    card: 'cardThermo',
+    template: 'thermo.hmip.wallthermostat',
+    alwaysOn: 'always',
+    uniqueID: 'thermo1',
+    enums: ['enum.rooms.living_room'],
+    dpInit: '',
+};
+```
+### Ventil
+
+```typeScript
+const pageThermoThermostat: pages.PageBaseConfig = {
+    card: 'cardThermo',
+    template: 'thermo.hmip.valve',
+    alwaysOn: 'always',
+    uniqueID: 'thermo',
+    enums: ['enum.rooms.office'],
+    dpInit: '',
+};
+```
 ---
 
 # Popup
