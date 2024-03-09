@@ -44,6 +44,8 @@ export interface ColorThemenInterface {
     option2: RGB;
     option3: RGB;
     option4: RGB;
+    open: RGB;
+    close: RGB
 }
 ```
 
