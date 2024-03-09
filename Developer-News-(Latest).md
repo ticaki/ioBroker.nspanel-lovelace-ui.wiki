@@ -17,14 +17,20 @@
 **09.03.2024**
 Es gibt folgende Themenkonstanten die man aktuell verwenden kann:
 ```typescript
-    static good: RGB | string 
-    static bad: RGB | string 
-    static true: RGB | string 
-    static false: RGB | string
-    static activated: RGB | string 
-    static deactivated: RGB | string 
-    static attention: RGB | string 
-    static info: RGB | string
+export interface ColorThemenInterface {
+    good: RGB;
+    bad: RGB;
+    true: RGB;
+    false: RGB;
+    activated: RGB;
+    deactivated: RGB;
+    attention: RGB;
+    info: RGB;
+    option1: RGB;
+    option2: RGB;
+    option3: RGB;
+    option4: RGB;
+}
 ```
 
 Beispiel:
