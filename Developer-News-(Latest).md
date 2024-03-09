@@ -1,6 +1,7 @@
 # Content
 
 [Latest Changes](#latest-changes)  
+* [Verwendung von Themenfarben] (#verwendung-von-themenfarben)
 * [Bearbeiten von Übersetzungen](#bearbeiten-von-übersetzungen)
 * [Einfügen des Servicemenüs](#einfügen-des-servicemenüs)
 * [Zugriff auf Paneldatenpunkte](#zugriff-auf-paneldatenpunkte)
@@ -11,6 +12,36 @@
 ---
 
 # Latest Changes
+
+## Verwendung von Themenfarben
+**09.03.2024**
+Es gibt folgende Themenkonstanten die man aktuell verwenden kann:
+```typescript
+    static good: RGB | string 
+    static bad: RGB | string 
+    static true: RGB | string 
+    static false: RGB | string
+    static activated: RGB | string 
+    static deactivated: RGB | string 
+    static attention: RGB | string 
+    static info: RGB | string
+```
+
+Beispiel:
+```typescript
+                true: {
+                    value: { type: 'const', constVal: 'checkbox-intermediate' },
+                    color: { type: 'const', constVal: Color.bad },
+                    text: { value: { type: 'internal', dp: '///AdapterNoConnection' } },
+                },
+
+                false: {
+                    value: { type: 'const', constVal: 'checkbox-marked-outline' },
+                    color: { type: 'const', constVal: Color.good },
+                    text: { value: { type: 'internal', dp: '///AdapterNoConnection' } },
+                },    
+```
+
 
 ## Bearbeiten von Übersetzungen
 **09.03.2024**
