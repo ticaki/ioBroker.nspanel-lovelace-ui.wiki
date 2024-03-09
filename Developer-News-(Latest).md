@@ -1,7 +1,7 @@
 # Content
 
 [Latest Changes](#latest-changes) 
-* [Doppelklicks](#doppelklicks-(bestätigung)) 
+* [Doppelklicks (Bestätigung)](#doppelklicks-(bestätigung)) 
 * [Doppelklicks](#doppelklicks) 
 * [Verwendung von Themenfarben](#verwendung-von-Themenfarben)
 * [Bearbeiten von Übersetzungen](#bearbeiten-von-übersetzungen)
