@@ -31,7 +31,7 @@ Zusätzlich nochmal die Blätterfunktion:
 ## Doppelklicks (Bestätigung)
 **09.03.2024**
 
-Im Pageitem type `button` gibt es mit gesetztem Datenpunkt `confirm: {type: 'const', constVal: 'sure?`}` die Option nach dem ersten Klick noch einen 2. abzuwarten bevor die Aktion ausgelöst wird, siehe Tasmota Restart.
+Im Pageitem type `button` gibt es mit gesetztem Datenpunkt `confirm: {type: 'const', constVal: 'sure?`}` die Option nach dem ersten Klick den Text aus confirm anzeigen zu lassen und noch einen 2. abzuwarten, bevor die Aktion ausgelöst wird, siehe Tasmota Restart.
 
 ## Doppelklicks
 **09.03.2024**
