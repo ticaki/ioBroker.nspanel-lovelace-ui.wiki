@@ -20,7 +20,7 @@
 
 [cardEntities](#cardentities)
 * [Waste Calendar](#waste-calendar)
-* [fahrplan.0. - Template](#fahrplan0---template)  
+* [Fahrplan Adapter - Template](#Fahrplan-Adapter---template)  
 
 [cardMedia](#cardmedia) 
 * [spotify-premium.0. - Template](#spotify-premium0---template)
@@ -541,7 +541,7 @@ Ersetzen, wenn Template steht
 
 # cardEntities
 
-## Waste Calendar
+## Waste Calendar. 
 
 ```typeScript
 const pageAbfall: pages.PageBaseConfig = {
@@ -551,9 +551,11 @@ const pageAbfall: pages.PageBaseConfig = {
     template: 'entities.waste-calendar',
 };
 ```
-## fahrplan.0. - Template  
+  
+## Fahrplan Adapter - Template  
   
 ### timetableDeparture  
+Mit dem Template können bis zu 10 Abfahrten auf einer Page angezeigt werden. Die Abfahrten lassen sich seitenweise durchblättern.  
 
 ```typeScript
 const pageDeparture: pages.PageBaseConfig = {
@@ -561,6 +563,17 @@ const pageDeparture: pages.PageBaseConfig = {
     dpInit: 'fahrplan.0.DepartureTimetable0',
     uniqueID: 'Abfahrt ',
     template: 'entities.departure-timetable',
+};
+```
+
+### Routen
+
+```typescript
+const pageDeparture: pages.PageBaseConfig = {
+    card: 'cardEntities',
+    dpInit: 'fahrplan.0.0',
+    uniqueID: 'Abfahrt ',
+    template: 'entities.departure-routes',
 };
 ```
 ---
