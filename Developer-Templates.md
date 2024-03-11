@@ -554,7 +554,7 @@ const pageAbfall: pages.PageBaseConfig = {
   
 ## Fahrplan Adapter - Template  
   
-### timetableDeparture  
+### Anzeigetafel Abfahrten  
 Mit dem Template können bis zu 10 Abfahrten auf einer Page angezeigt werden. Die Abfahrten lassen sich seitenweise durchblättern.  
 
 ```typeScript
