@@ -15,7 +15,26 @@
 - [NSPanel flashen](NSPanel-flashen)  
 - [Adapterinstallation](Adapter-Installation)  
 - [NSPanel Emulator](NSPanel-Nextion-Editor)  
+
+**Adapter Admin**
+- [General]()  
+- [NSPanelsetting]()  
+- [Maintain]()  
+- [Navigation Overview]()  
+- [Developer]()  
   
+**Konfiguratiosscript**
+- [Einleitung]()
+- [Grundlagen Seitenerstellung]()  
+- [PageItems erstellen]()  
+  
+**Standard Pages**  
+- [Einleitung]()  
+- [Page QR]()  
+- [Page Power]()  
+- [Page Chart]()
+- [Page Alarm]()  
+
 **FAQ**  
 
 **Finde uns**  
