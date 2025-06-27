@@ -12,9 +12,9 @@
 - [Funktionsübersicht]()  
   
 **Basisinstallation**  
-- [NSPanel flashen](NSPanel-flashen.md)  
-- [Adapterinstallation](Adapter-Installation.md)  
-- [NSPanel Emulator](NSPanel-Nextion-Editor.md)  
+- [NSPanel flashen](NSPanel-flashen)  
+- [Adapterinstallation](Adapter-Installation)  
+- [NSPanel Emulator](NSPanel-Nextion-Editor)  
   
 **FAQ**  
 
