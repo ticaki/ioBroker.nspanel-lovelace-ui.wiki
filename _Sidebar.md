@@ -1,6 +1,6 @@
 ![Panel eu_us mit logo](<Pictures/Panel eu_us mit logo.png>)  
 ![SOnOFFLogo](Pictures/SOnOffLogo.png)   
-# [Adapter - Home](Home.md)  
+# [Adapter - Home](Home)  
 ## TFT Relaese  
 [![tftrelase](https://img.shields.io/github/release/joBr99/nspanel-lovelace-ui.svg)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/tree/main/HMI)  
 -  
