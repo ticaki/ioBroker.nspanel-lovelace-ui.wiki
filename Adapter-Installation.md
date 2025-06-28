@@ -40,7 +40,7 @@ In der Seite Maintain das Panel auswählen und über den Button `Script` die akt
 
 z.B. 
 ```
-const main: PageType = {
+const main: ScriptConfig.pageGrid = {
     'type': 'cardGrid',
     uniqueName:'main',
     'heading': 'Wohnzimmer',
