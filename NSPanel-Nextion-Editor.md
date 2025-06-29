@@ -35,7 +35,19 @@ Nachdem nun der ESP wieder erreichbar ist, prüft man in den Einstellungen unter
 
 <img src="Pictures/emulator/tasmotaConfig.png" alt= "esp32" width="25%" heigth= "25%">   
 
-Anschließend installiert man den Berry-Treiber und konfiguriert MQTT (nach der Anleitung hier im Wiki: https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker---Basisinstallation#3-berry-treiber-installieren).  
+Anschließend könnt Ihr Tasmota und MQTT über den Admin des Adapter einstellen. Da zu volgt ihr der Anleitung bis zu dem Punkt, wo ihr den Button für NSPanel Initzialisierung drückt. [Link zur Anleitung](Adapter-Installation.md#grundeinstellung)  
+
+Wenn das Panel in der Liste angezeigt wird, muss der Berry Treiber von Hand installiert werden. Dazu wechselt ihr wieder auf euren ESP32 Chip und geht auf "Werkzeuge -> Dateisystem verwalten"  
+
+<img src="Pictures/emulator/dateisystem.png" alt= "esp32" width="25%" heigth= "25%">  
+
+Sollte jetzt wie im Bild zusehen ist, schon eine autoexec.be enthalten sein löscht diese mit dem Flammen Symbol.  
+mit dem Button "Neue Datei erstellen" gelangt ihr in den Editor und legt eine neue autexec.be an.
+
+<img src="Pictures/emulator/neueDatei.png" alt= "esp32" width="50%" heigth= "25%"> 
+  
+Dateiname ist autoexec.be und darunter koiert ihr diesen Code hier. Speichern, rebooten, fertig  
+
 
 ## Berry-Driver für Emulation  
 
@@ -192,17 +204,7 @@ end
 tasmota.add_cmd('CustomSend', send_cmd2)
 ```  
 
-Nachdem die autoexec.be erstellt wurde, den ESP32 einmal rebooten und nun MQTT einrichten. Ich habe hierbei anstelle der Nummerierung der NSPanels DEV geschrieben, also NSPanel_DEV als client und topic.
-
-> **Den Schritt 5 der Anleitung (TFT-Flashen mit FlashNextion...) benötigt man nicht, da der ESP32 nicht mit einem Nextion-Display ausgestattet ist. Ab hier geht es dann mit Schritt 6 der normalen Anleitung weiter.**
-
-Ich habe bei mir, um das ganze voneinander zu trennen, eine zweite JavaScript Instanz im ioBroker installiert. In diese zweite Instanz habe ich bei mir das NSPanel.TS Skript hinterlegt (Mit DEV im Dateinamen, damit man es sofort als DEV-Skript erkennt). In dem DEV-Skript müssen nun noch die folgenden Änderungen vorgenommen werden:
-
-`const NSPanel_Path = '0_userdata.0.NSPanel.1.';` muss genändert werden. Ich habe bei mir die 1 durch DEV ersetzt. Weiterhin im Codeblock `export const config: Config` die folgenden Werte korrekt eintragen:
-
-_panelRecvTopic_, _panelSendTopic_, _mrIcon1ScreensaverEntity_, _mrIcon2ScreensaverEntity_ (bei den beiden letzten entweder 'none' als Entity eintragen oder die POWER1 und POWER2 Endpunkte des echten NSPanels.
-
-Das Skript nun speichern aber noch nicht ausführen.
+Nachdem die autoexec.be erstellt wurde, den ESP32 einmal rebooten.
 
 ## Installation des Nextion Editor
 
@@ -214,9 +216,6 @@ sowie die HMI-Datei hier aus dem Repository (liegt im Verzeichnis HMI). Nachdem 
 <img src="Pictures/emulator/netionEditorPort.png" alt= "esp32" width="75%" heigth= "75%">    
 
 Nun kann das DEV-Skript im ioBroker ausgeführt werden. Hat man alles richtig gemacht, erscheint nach kurzer Zeit die erste Seite im Nextion Editor.
-
-Abschließend sollte man der noch den Kontrast für das DEV-Panel erhöhen:
-Dazu im ioBroker den DP 0_userdata.0.NSPanel.DEV.NSPanel_Dimmode_brightnessDay auf 80 stellen (und ggf auch die brightnessNight). Ansonsten ist der Screensaver im Editor zu dunkel.
 
 Nun hab Ihr ein vollständig klickbares, emuliertes NSPanel, in welchem Ihr eure neuen Seiten ohne Zugriff auf Euer echtes Panel bequem entwerfen und vertesten könnt. Wenn man dann mit seinen Änderungen zufrieden ist, kann man die Änderungen vom Skript nun in das Produktionsskript eintragen!
 

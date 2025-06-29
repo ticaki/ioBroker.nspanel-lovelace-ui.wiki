@@ -1,18 +1,19 @@
-Ablauf:
-- Adapter über Expertenmodus und Github/NPM (Katze) installieren
-- Im Admin Mqtt einstellen und speichern
+## Grundeinstellung (MQTT)
+- Im Tab General muss der MQTT eingestellen und die Pin für die Serviceseiten vergeben werden  
+
   - Bei der Nutzung des internen MQTT Server, ist es möglich, über den Button die Daten automatisch ausfüllen zu lassen. Diese Funktion sucht auch einen freien Port, damit es nicht zu Problemen  mit anderen Adapter kommt. (z.B. Shelly, Sonoff) 
   <img alt= "Startbild" src="Pictures/Installation/Installation_Start.png" width="100%" height="100%"/>
-  - nach dem Speichern kann auf der Seite `Panels` die MQTT-Daten an das Panel gesendet werden 
+  - nach dem Speichern kann auf der Seite `Panel Einstellungen` die MQTT-Daten an das Panel gesendet werden 
   und damit werden die Tasmota-Einstellungen richtig gesetzt.  
 
-- Im Admin unter `Panels`  
+## Panel Einstellungen  
   
-  <img alt= "Panel Schritt 1" src="Pictures/Installation/Installation_Panels_1.png" width="100%" height="100%"/>
-- die IP-Adresse, nach Möglichkeit eine feste IP im Router einstellen
-- einen Namen für das Panel vergeben
-- den Mqtt-Topic unter dem das Panel lauscht
-- den Panel-Typ [EU, US-P, US-L]
+  <img alt= "Panel Schritt 1" src="Pictures/Installation/Installation_Panels_1.png" width="100%" height="100%"/>  
+  
+- die IP-Adresse, nach Möglichkeit eine feste IP im Router einstellen  
+- einen Namen für das Panel vergeben  
+- den Mqtt-Topic unter dem das Panel lauscht  
+- den Panel-Typ [EU, US-P, US-L]  
 - Zeitzone auswählen  
 
 zum Schluss auf den Button "NSPanel-Initialisierung" klicken  
