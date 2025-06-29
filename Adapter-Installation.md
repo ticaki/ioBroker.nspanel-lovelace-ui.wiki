@@ -1,10 +1,9 @@
 ## Grundeinstellung (MQTT)
-- Im Tab General muss der MQTT eingestellen und die Pin für die Serviceseiten vergeben werden  
+Im Tab `General` muss der MQTT eingestellt und die Pin für die Serviceseiten vergeben werden.  
 
-  - Bei der Nutzung des internen MQTT Server, ist es möglich, über den Button die Daten automatisch ausfüllen zu lassen. Diese Funktion sucht auch einen freien Port, damit es nicht zu Problemen  mit anderen Adapter kommt. (z.B. Shelly, Sonoff) 
+  - Bei der Nutzung des internen MQTT Server, ist es möglich, über den Button die Daten automatisch ausfüllen zu lassen. Diese Funktion sucht auch einen freien Port, damit es nicht zu Problemen  mit anderen Adapter kommt. (z.B. Shelly, Sonoff)  
   <img alt= "Startbild" src="Pictures/Installation/Installation_Start.png" width="100%" height="100%"/>
-  - nach dem Speichern kann auf der Seite `Panel Einstellungen` die MQTT-Daten an das Panel gesendet werden 
-  und damit werden die Tasmota-Einstellungen richtig gesetzt.  
+  - nach dem Speichern kann auf der Seite `Panel Einstellungen` gewechselt werden. 
 
 ## Panel Einstellungen  
   
@@ -16,21 +15,22 @@
 - den Panel-Typ [EU, US-P, US-L]  
 - Zeitzone auswählen  
 
-zum Schluss auf den Button "NSPanel-Initialisierung" klicken  
-  
-Nach der Initialisierung wird das Panel in der Liste automatisch eingetragen  
+zum Schluss auf den Button `NSPanel-Initialisierung` klicken.  
+Es werden die MQTT-Daten und Tasmota-Einstellungen an das Panel gesendet und damit alle einstellungen richtig gesetzt.  
+Nach der Initialisierung wird das Panel in die Liste automatisch eingetragen.  
 
 <img alt= "Panel Schritt 21" src="Pictures/Installation/Installation_Panels_2.png" width="100%" height="100%"/>  
   
-mit den Tasmota-Tools kann der Berry Treiber und die TFT-Firmware installiert werden. Dazu wird die IP/ Panel im Feld `IP des Panel` ausgewäht. Zusätlich besteht die Möglichkeit Tasmota neu zu starten und in die WebUI von Tasmota zu springen. (neues Fenster / Popup) 
+Mit den Tasmota-Tools kann der Berry Treiber und die TFT-Firmware installiert werden. Dazu wird die IP/ Panel im Feld `IP des Panel` ausgewäht. Zusätlich besteht die Möglichkeit Tasmota neu zu starten und in die WebUI von Tasmota zu springen. (neues Fenster / Popup) 
 <img alt= "Panel Schritt 3" src="Pictures/Installation/Installation_Panels_3.png" width="100%" height="100%"/>
-Speichern und schliessen
+
+Im Anschuss die Einstellungen Speichern und den Admin einmal schliessen. Danach kann mit der [Maintain Seite](#maintain) weiter gemacht werden.
 
 ## Maintain  
 
 <img alt= "Panel Schritt 4" src="Pictures/Installation/Installation_Panels_4.png" width="100%" height="100%"/>  
 
-In der Seite `Maintain` das Panel auswählen und über den Button `Script` die aktuelle Version des Konfig-Scriptes anlegen. Es wird im JavaScript-Adapter in einem Ordner mit dem Namen der Adapter Instanz gespeichert. Der Dateiname gleicht dem Panelnamen.  
+In der Seite `Maintain` das Panel auswählen und über den Button `Script` die aktuelle Version des Konfig-Scriptes anlegen. Es wird im JavaScript-Adapter in einem Ordner mit dem Namen der Adapter Instanz gespeichert. Der Dateiname gleicht dem Panelnamen. Die anderen Einstellungen werden im Kapitel [**Adapter Admin** / Maintain]() erläutert.  
 
 <img alt= "Panel Schritt 5" src="Pictures/Installation/Installation_Panels_5.png" width="50%" height="100%"/>
 
@@ -38,7 +38,7 @@ In der Seite `Maintain` das Panel auswählen und über den Button `Script` die a
 
 [Beispiel Konfigurationsskript](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/blob/main/script/example_sendTo_script_iobroker.ts)
   
-Weitere Erläuterungen zu diesem Script erhaltet ihr hier. [**Konfiguratiosscript** Einleitung](ScriptConfig)  
+Weitere Erläuterungen zu diesem Script erhaltet ihr hier. [**Konfiguratiosscript** / Einleitung](ScriptConfig)  
 
 Bei Fragen fragen - Discord, Frum, hier, Telegram, Teams alles vorhanden :)
 
