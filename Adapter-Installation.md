@@ -38,6 +38,8 @@ In der Seite `Maintain` das Panel auswählen und über den Button `Script` die a
 
 [Beispiel Konfigurationsskript](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/blob/main/script/example_sendTo_script_iobroker.ts)
   
+Weitere Erläuterungen zu diesem Script erhaltet ihr hier. [**Konfiguratiosscript** Einleitung](ScriptConfig)  
+
 Bei Fragen fragen - Discord, Frum, hier, Telegram, Teams alles vorhanden :)
 
 
