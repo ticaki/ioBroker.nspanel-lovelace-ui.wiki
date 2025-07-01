@@ -20,7 +20,9 @@
 
 [cardEntities](#cardentities)
 * [Waste Calendar](#waste-calendar)
-* [Fahrplan Adapter - Template](#Fahrplan-Adapter---template)  
+  
+[cardSchedules](#cardschedules)  
+* [Fahrplan Adapter - Template](#fahrplan-adapter---template)  
 
 [cardMedia](#cardmedia) 
 * [spotify-premium.0. - Template](#spotify-premium0---template)
@@ -81,7 +83,8 @@
             },
         },
 ```
-
+[back](#content)  
+  
 ## Screensaver - accuweather.0. Forecast
 
 ```typeScript
@@ -120,7 +123,8 @@
             modeScr: 'bottom',
         },
 ```
-
+[back](#content)  
+  
 ## Screensaver - daswetter.0. Forecast
 
 Ersetzen, wenn Template steht
@@ -296,7 +300,8 @@ Ersetzen, wenn Template steht
             },
         },
 ```
-
+[back](#content)  
+  
 ---
 
 # Entities
@@ -309,7 +314,8 @@ Ersetzen, wenn Template steht
             template: 'text.battery.bydhvs',
         },
 ```
-
+[back](#content)  
+  
 ## deConz - IKEA Fyrtur
 
 ```typescript
@@ -409,7 +415,8 @@ Ersetzen, wenn Template steht
             },
         },
 ```
-
+[back](#content)  
+  
 ## deConz - Battery Load
 ```typeScript
         {
@@ -435,7 +442,8 @@ Ersetzen, wenn Template steht
             },
         },
 ```
-
+[back](#content)  
+  
 ## deConz- window isOpen
 
 ```typeScript
@@ -456,7 +464,8 @@ Ersetzen, wenn Template steht
             },
         },
 ```
-
+[back](#content)  
+  
 ## general - button iconLeftSize
 ```typescript
         {
@@ -466,7 +475,8 @@ Ersetzen, wenn Template steht
             dpInit: '',
         },
 ```
-
+[back](#content)  
+  
 ## general - button iconRightSize
 ```typescript
         {
@@ -475,8 +485,9 @@ Ersetzen, wenn Template steht
             template: 'button.iconRightSize',
             dpInit: '',
         },
-```
-
+```  
+[back](#content)  
+  
 ## general - window isOpen
 
 ## general - window isClose
@@ -497,8 +508,9 @@ Ersetzen, wenn Template steht
                 },
             },
         },
-```
-
+```  
+[back](#content)  
+  
 ## shelly - rgbw2
 
 ```typescript
@@ -508,8 +520,9 @@ Ersetzen, wenn Template steht
             dpInit: 'shelly.0.SHCB-1#3494546EE3C9#1',
             template: 'light.shelly.rgbw2',
         },
-```
-
+```  
+[back](#content)  
+  
 ## shelly - shutter - 2PM
 ```typescript
         {
@@ -517,8 +530,9 @@ Ersetzen, wenn Template steht
             dpInit: '0_userdata.0.shelly.0.SHSW-25#C45BBE5FC53F#1',
             template: 'shutter.shelly.2PM',
         },
-```
-
+```  
+[back](#content)  
+  
 ## zigbee2mqtt - battery Load
 ```typescript
         {
@@ -526,8 +540,9 @@ Ersetzen, wenn Template steht
             dpInit: 'zigbee2mqtt.0.0x00158d00041fdbcb',
             template: 'text.temperature',
         },
-```
-
+```  
+[back](#content)  
+  
 ## zigbee2mqtt - temperature
 ```typescript
         {
@@ -536,7 +551,8 @@ Ersetzen, wenn Template steht
             template: 'text.temperature',
         },
 ```
-
+[back](#content)  
+  
 ---
 
 # cardEntities
@@ -550,8 +566,12 @@ const pageAbfall: pages.PageBaseConfig = {
     uniqueID: 'abfall1',
     template: 'entities.waste-calendar',
 };
-```
+```  
+[back](#content)  
   
+---  
+# cardSchedules  
+    
 ## Fahrplan Adapter - Template  
   
 ### Anzeigetafel Abfahrten  
@@ -565,7 +585,8 @@ const pageDeparture: pages.PageBaseConfig = {
     template: 'entities.departure-timetable',
 };
 ```
-
+[back](#content)  
+  
 ### Routen
 
 ```typescript
@@ -575,7 +596,9 @@ const pageDeparture: pages.PageBaseConfig = {
     uniqueID: 'Abfahrt ',
     template: 'entities.departure-routes',
 };
-```
+```  
+[back](#content)  
+  
 ---
 
 # cardMedia
@@ -591,7 +614,8 @@ const pageMediaSpotifyPremium: pages.PageBaseConfig = {
     card: 'cardMedia',
 };
 ```
-
+[back](#content)  
+  
 ---
 
 # cardThermo
@@ -612,7 +636,9 @@ const pageThermoThermostat: pages.PageBaseConfig = {
     enums: ['enum.rooms.living_room'],
     dpInit: '',
 };
-```
+```  
+[back](#content)  
+  
 ### Ventil
 
 ```typeScript
@@ -624,7 +650,9 @@ const pageThermoThermostat: pages.PageBaseConfig = {
     enums: ['enum.rooms.office'],
     dpInit: '',
 };
-```
+```  
+[back](#content)  
+  
 ---
 
 # Popup
@@ -657,5 +685,5 @@ const pageThermoThermostat: pages.PageBaseConfig = {
             },
         },
 ```
-
-
+[back](#content)  
+  
