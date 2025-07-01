@@ -117,3 +117,25 @@ Wenn alles eingestellt ist, Skript starten und auf die Rückmeldung warten, das 
 
 Dabei bedeutet die Phrase: `not implemented yet!` das wir es noch nicht eingebaut haben und `not supported` das wir das auch nicht werden ;)
 
+## Hardwarebutton Config  
+
+```
+    /**
+     * Represents the configuration for a button function.
+     * This type can be one of the following modes:
+     * - 'page': Navigates to a specified page.
+     * - 'switch': Toggles the state of a datapoint.
+     * - 'button': Triggers a button datapoint with a true value.
+     * - null: Represents no configuration.
+     */
+        buttonLeft: ConfigButtonFunction;
+        /**
+     * Represents the configuration for a button function.
+     * This type can be one of the following modes:
+     * - 'page': Navigates to a specified page.
+     * - 'switch': Toggles the state of a datapoint.
+     * - 'button': Triggers a button datapoint with a true value.
+     * - null: Represents no configuration.
+     */
+        buttonRight: ConfigButtonFunction;
+```
