@@ -50,8 +50,8 @@ Die Konfiguration der Seiten gleich fast der wie im Panel-Script. Es gibt ein pa
 - `next`, `prev`, `home`, `parent` müssen Strings sein, die auf einen der `uniqueName` verweist.
 - Seiten die in `pages` eingetragen werden, werden im Kreis miteinander verlinkt, alle anderen Seiten die verwendet werden sollen müssen in `subPages` aufgeführt sein. 
 - `useValue` wird nicht mehr verwendet.  
-- Die erste Zeile hat sich auch etwas geändert. Aus `let main: Pagetype ={` wird `const main: ScriptConfig.PageGrid = {` Die Page hinter `ScriptConfig gleicht dem type `cardxxx`. Hier im Beispiel PageGrid = cardGrid.  
-- `button1` und `button2` ***haben eine neue Konfiguration*** mehr dazu hier
+- Die erste Zeile hat sich auch etwas geändert. Aus `let main: Pagetype ={` wird `const main: ScriptConfig.PageGrid = {` Die Page hinter `ScriptConfig` gleicht dem type `cardxxx`. Hier im Beispiel PageGrid = cardGrid.  
+- `button1` und `button2` ***haben eine neue Konfiguration*** mehr dazu [hier](#hardwarebutton-config)
 
 
 Hier ein Beispiel für eine Hauptseite   
@@ -81,7 +81,7 @@ Hier eine Subpage
         ]
     };
 ```  
-Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm. Sie haben eine einfache Config, da sie in der WebUI des Adapter konfiguriert werden. Der `uniqueName` muss dabei dem in der Adapter-config entsprechen. Bei der PageChart muss zum `uniqueName` auch der card`type` passen.  
+Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm. Sie haben eine einfache Config, da sie in der WebUI des Adapter konfiguriert werden. Der `uniqueName` muss dabei dem in der Adapter-config entsprechen. Bei der PageChart muss zum `uniqueName` auch der card`type` passen.  Mehr zu diesen Thema in den [speziellen Wiki Seiten.]()
 ```
     const wlandaten: ScriptConfig.PageQR = {
         uniqueName: 'wlandaten',
@@ -106,11 +106,12 @@ Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm
 
 ## PageItems    
 Die PageItems gleichen die vom Script, wobei der Adapter vieles aus den Objekten Channel und State auslesen kann. Deshalb reicht beim Adapter nur der Parameter `id` aus, um das pageItem zu erstellen. Vorausgesetzt der Channel und die States darunter sind richtig eingestellt, was die Rollen betrift bzw. min/max oder der Type (number/string/usw.).  
-Für ein pageItem, was als Navigation genutzt werden soll, muss zusätzlich die Parameter `navigate: true` sowie `targetPage: 'wohin'` angegeben werden.
+Für ein pageItem, was als Navigation genutzt werden soll, muss zusätzlich die Parameter `navigate: true` sowie `targetPage: 'wohin'` angegeben werden.  
+  
 ```
-        { id: 'alias.0.NSPanel.1.usr.Fenster.Obergeschoss.Wohnzimmer.room', onColor: MSRed, offColor: MSGreen},
+        { id: 'alias.0.NSPanel.1.usr.Fenster.Obergeschoss.Wohnzimmer.room'},
         
-        { navigate: true, icon:'home', name:'Haus', targetPage: 'MenuGrid', onColor: White},
+        { navigate: true, icon:'home', name:'Haus', targetPage: 'MenuGrid'},
 ```
 
 Wenn alles eingestellt ist, Skript starten und auf die Rückmeldung warten, das Skript beendet sich selbst.
@@ -118,6 +119,10 @@ Wenn alles eingestellt ist, Skript starten und auf die Rückmeldung warten, das 
 Dabei bedeutet die Phrase: `not implemented yet!` das wir es noch nicht eingebaut haben und `not supported` das wir das auch nicht werden ;)
 
 ## Hardwarebutton Config  
+Es gibt vier Modis für die Button. 
+- page -> navigiert zu einer Seite
+- switch -> toggelt einen Datenpunkt zwischen true/false
+- button -> setzt ein Button-Datenpunkt kurz auf true
 
 ```
     /**
