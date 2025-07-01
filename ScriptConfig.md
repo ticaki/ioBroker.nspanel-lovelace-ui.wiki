@@ -81,7 +81,7 @@ Hier eine Subpage
         ]
     };
 ```  
-Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm. Sie haben eine einfache Config, da sie in der WebUI des Adapter konfiguriert werden. Der `uniqueName` muss dabei dem in der Adapter-config entsprechen. Bei der PageChart muss zum `uniqueName` auch der cardtype passen.  
+Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm. Sie haben eine einfache Config, da sie in der WebUI des Adapter konfiguriert werden. Der `uniqueName` muss dabei dem in der Adapter-config entsprechen. Bei der PageChart muss zum `uniqueName` auch der card`type` passen.  
 ```
     const wlandaten: ScriptConfig.PageQR = {
         uniqueName: 'wlandaten',
