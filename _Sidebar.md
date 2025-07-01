@@ -35,8 +35,9 @@
 - [Page Chart]()
 - [Page Alarm]()  
   
-**Templates**  
+**Developer**  
 - [Developer Templates](Developer-Templates)  
+- [Developer News (Latest)](Developer-News-(Latest))
   
 **FAQ**  
 
