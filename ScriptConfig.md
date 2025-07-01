@@ -138,4 +138,32 @@ Dabei bedeutet die Phrase: `not implemented yet!` das wir es noch nicht eingebau
      * - null: Represents no configuration.
      */
         buttonRight: ConfigButtonFunction;
+```  
+---
+
+Wir haben die Möglichkeit eingefügt, die Bildschirmschonerroation über States zu aktiviern.  
+`0=off`, `min=3s`, `max=3600s`   
+Damit können aktuell überall mehr Items hinzufügt werden und diese dann im Intwrvall rotiert lassen. 
+
+---
+
+Der Adapter reagiert in **0_userdata.0** und **alias.0** auf jede Änderung (`ack=true` oder `ack=false`) eines abonnierten Datenpunktes. Ansonsten gilt nachfolgendes:
+- Auserhalb vom Adapter namespace(`nspanel-lovelace-ui.0`) reagiert dieser Adapter auf `ack=true` und setzt Datenpunkte mit `ack=false`
+- Innerhalb des Adapter namespace reagiert dieser Adapter auf `ack=false` und setzt Datenpunkte mit `ack=true`
+
+Beim Farbscalieren `colorScale` gibt es diese unteren Zusatzoptionen
+```(typescrpit)
+/**
+* The color mix mode. Default is 'mixed'.
+* ‘mixed’: the target colour is achieved by scaling between the two RGB colours.
+* 'cie': the target colour is achieved by mixing according to the CIE colour table. 
+* 'hue': the target colour is calculated by scaling via colour, saturation and brightness.
+*/
+mode?: 'mixed' | 'hue' | 'cie';
+/**
+* The logarithm scaling to max, min or leave undefined for linear scaling.
+*/
+log10?: 'max' | 'min';
 ```
+
+---
