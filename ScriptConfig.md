@@ -81,6 +81,28 @@ Hier eine Subpage
         ]
     };
 ```  
+Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm. Sie haben eine einfache Config, da sie in der WebUI des Adapter konfiguriert werden. Der `uniqueName` muss dabei dem in der Adapter-config entsprechen. Bei der PageChart muss zum `uniqueName` auch der cardtype passen.  
+```
+    const wlandaten: ScriptConfig.PageQR = {
+        uniqueName: 'wlandaten',
+        type: 'cardQR'
+    };
+
+    const stromChart: ScriptConfig.PageChart = {
+        uniqueName: 'strom',
+        type: 'cardChart'
+    };
+
+    const temperatur: ScriptConfig.PageChart = {
+        uniqueName: 'temperatur',
+        type: 'cardLChart'
+    };
+
+    const powerGrid: ScriptConfig.PagePower ={
+        uniqueName: 'powerpage',
+        type: 'cardPower'
+    };
+```  
 
 ## PageItems    
 Die PageItems gleichen die vom Script, wobei der Adapter vieles aus den Objekten Channel und State auslesen kann. Deshalb reicht beim Adapter nur der Parameter `id` aus, um das pageItem zu erstellen. Vorausgesetzt der Channel und die States darunter sind richtig eingestellt, was die Rollen betrift bzw. min/max oder der Type (number/string/usw.).  
