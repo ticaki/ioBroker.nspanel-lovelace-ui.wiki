@@ -38,6 +38,7 @@
 **Developer**  
 - [Developer Templates](Developer-Templates)  
 - [Developer News (Latest)](Developer-News-(Latest))
+- [Developer Readme](Developer-Readme)
   
 **FAQ**  
 
