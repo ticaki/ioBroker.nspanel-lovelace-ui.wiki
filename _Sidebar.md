@@ -34,7 +34,10 @@
 - [Page Power]()  
 - [Page Chart]()
 - [Page Alarm]()  
-
+  
+**Templates**  
+- [Developer Templates](Developer-Templates)  
+  
 **FAQ**  
 
 **Finde uns**  
