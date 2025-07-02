@@ -150,9 +150,7 @@ Hier Beispiele mit dem linken Button, der rechte Button heißt `buttonRight`.
   
 Beim Screensaver lassen sich mehere Layouts auswählen. Diese werden über die Serviceseiten aktiviert. Im Scrit, was vom Adapter automatisch angelegt wird, sind schon diverse Einträge für alle Layouts hinterlegt. Diese müssen nur etwas angepasst werden, gleichen aber im Großen und Ganzem dem Script. Weitere Details zum Screensaver in einem eigenen Kapitel.  
 
-Wir haben die Möglichkeit eingefügt, die Bildschirmschonerroation über States zu aktiviern.  
-`0=off`, `min=3s`, `max=3600s`   
-Damit können aktuell überall mehr Items hinzufügt werden und diese dann im Intwrvall rotiert lassen. 
+ 
 
 ---
 
