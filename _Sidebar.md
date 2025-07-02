@@ -17,11 +17,11 @@
 - [NSPanel Emulator](NSPanel-Nextion-Editor)  
 
 **Adapter Admin**
-- [General]()  
-- [NSPanelsetting]()  
-- [Maintain]()  
-- [Navigation Overview]()  
-- [Developer]()  
+- [General](General)  
+- [NSPanelsetting](NSPanelsetting)  
+- [Maintain](Maintain)  
+- [Navigation Overview](Navigation)  
+- [Developer](Developer)  
   
 **Konfiguratiosscript**
 - [Einleitung](ScriptConfig)
@@ -33,11 +33,11 @@
 - [Einleitung](Screensaver.md#einleitung)  
 
 **Standard Pages**  
-- [Einleitung]()  
-- [Page QR]()  
-- [Page Power]()  
-- [Page Chart]()
-- [Page Alarm]()  
+- [Einleitung](Pages)  
+- [Page QR](PageQR)  
+- [Page Power](PagePower)  
+- [Page Chart](PageChart)
+- [Page Alarm](PageAlarm)  
   
 **Developer**  
 - [Developer Templates](Developer-Templates)  
