@@ -148,11 +148,17 @@ Hier Beispiele mit dem linken Button, der rechte Button heißt `buttonRight`.
 ---
 ## Screensaver  
   
-Beim Screensaver lassen sich mehere Layouts auswählen. Diese werden über die Serviceseiten aktiviert. Im Scrit, was vom Adapter automatisch angelegt wird, sind schon diverse Einträge für alle Layouts hinterlegt. Diese müssen nur etwas angepasst werden, gleichen aber im Großen und Ganzem dem Script. Weitere Details zum Screensaver in einem eigenen Kapitel.  
-
- 
+Beim Screensaver lassen sich mehere Layouts auswählen. Diese werden über die Serviceseiten aktiviert. Im Script, was vom Adapter automatisch angelegt wird, sind schon diverse Einträge für alle Layouts hinterlegt. Diese müssen nur etwas angepasst werden, gleichen aber im Großen und Ganzem dem Script. Weitere Details zum Screensaver in einem [eigenen Kapitel.](Screensaver) 
 
 ---
+
+## Templates  
+  
+Templates sind ein Feature vom Adapter was die Config der Seiten oder pageItems vereinfachen soll. Dieses Feture steckt noch in den Kinderschuhen, wobei es schon kleine Erfolge gibt. Welche Templates es gibt seht ihr [hier](Developer-Templates). Im Laufe der Adapterentwicklung können diese aber nicht mehr funktionieren und müssen angepasst werden.  
+  
+---
+  
+**AB HIER NUR ABLAGE**  
 
 Der Adapter reagiert in **0_userdata.0** und **alias.0** auf jede Änderung (`ack=true` oder `ack=false`) eines abonnierten Datenpunktes. Ansonsten gilt nachfolgendes:
 - Auserhalb vom Adapter namespace(`nspanel-lovelace-ui.0`) reagiert dieser Adapter auf `ack=true` und setzt Datenpunkte mit `ack=false`
