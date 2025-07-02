@@ -30,7 +30,7 @@ Im Anschuss die Einstellungen Speichern und den Admin einmal schliessen. Danach 
 
 <img alt= "Panel Schritt 4" src="Pictures/Installation/Installation_Panels_4.png" width="100%" height="100%"/>  
 
-In der Seite `Maintain` das Panel auswählen und über den Button `Script` die aktuelle Version des Konfig-Scriptes anlegen. Es wird im JavaScript-Adapter in einem Ordner mit dem Namen der Adapter-Instanz gespeichert. Der Dateiname gleicht dem Panelnamen. Die anderen Einstellungen werden im Kapitel [**Adapter Admin** / Maintain]() erläutert.  
+In der Seite `Maintain` das Panel auswählen und über den Button `Script` die aktuelle Version des Konfig-Scriptes anlegen. Es wird im JavaScript-Adapter in einem Ordner mit dem Namen der Adapter-Instanz gespeichert. Der Dateiname gleicht dem Panelnamen. Die anderen Einstellungen werden im Kapitel [**Adapter Admin** / Maintain](Maintain) erläutert.  
 
 <img alt= "Panel Schritt 5" src="Pictures/Installation/Installation_Panels_5.png" width="50%" height="100%"/>
 
