@@ -20,7 +20,7 @@ Es gibt in dem Script drei Bereiche:
 ```
   
 - Codebereich  
-Änderungen im Codebereich sind vom User nicht nötig. Sollten für das Script Updates zur Verfügung stehen, können diese über die [Maintain Seite](maintain) des Admin eingespielt werden.
+Änderungen im Codebereich sind vom User nicht nötig. Sollten für das Script Updates zur Verfügung stehen, können diese über die [Maintain Seite](Maintain) des Admin eingespielt werden.
 ```typescript
     /**
      ********************************************************************************
