@@ -1,7 +1,7 @@
 # Erläuterungen zum Konfig - Script für den Adapter
 
 Es gibt in dem Script drei Bereiche:  
-- Seiten-Konfiguration
+- [Seiten-Konfiguration](#seiten-konfiguration)
 ```typescript
         /***********************************************************************
          **                                                                   **
@@ -10,7 +10,7 @@ Es gibt in dem Script drei Bereiche:
          ***********************************************************************/
 ```  
   
-- Screensaver-Konfiguration
+- [Screensaver-Konfiguration](#screensaver)
 ``` typescript
         /***********************************************************************
          **                                                                   **
@@ -123,28 +123,32 @@ Es gibt vier Modis für die Button.
 - page -> navigiert zu einer Seite
 - switch -> toggelt einen Datenpunkt zwischen true/false
 - button -> setzt ein Button-Datenpunkt kurz auf true
+- null -> Button ohne Funktion
 
-```
-    /**
-     * Represents the configuration for a button function.
-     * This type can be one of the following modes:
-     * - 'page': Navigates to a specified page.
-     * - 'switch': Toggles the state of a datapoint.
-     * - 'button': Triggers a button datapoint with a true value.
-     * - null: Represents no configuration.
-     */
-        buttonLeft: ConfigButtonFunction;
-        /**
-     * Represents the configuration for a button function.
-     * This type can be one of the following modes:
-     * - 'page': Navigates to a specified page.
-     * - 'switch': Toggles the state of a datapoint.
-     * - 'button': Triggers a button datapoint with a true value.
-     * - null: Represents no configuration.
-     */
-        buttonRight: ConfigButtonFunction;
+Hier Beispiele mit dem linken Button, der rechte Button heißt `buttonRight`.  
+
+```typescript
+    buttonLeft: {
+    mode: 'page',
+    page: 'main' // uniqueName der Seite als String 
+    }
+
+    buttonLeft: {
+    mode: 'switch',
+    state: 'alias.0.Licht.switch' // Datenpunkt vom Type boolean z.B. ein Schalter 
+    }
+
+    buttonLeft: {
+    mode: 'button',
+    state: 'alias.0.Rollo.up' // Datenpunkt vom Type boolean und Rolle Button z.B. ein Taster vom Rollo  
+    }
+
+    buttonLeft: null
 ```  
 ---
+## Screensaver  
+  
+Beim Screensaver lassen sich mehere Layouts auswählen. Diese werden über die Serviceseiten aktiviert. Im Scrit, was vom Adapter automatisch angelegt wird, sind schon diverse Einträge für alle Layouts hinterlegt. Diese müssen nur etwas angepasst werden, gleichen aber im Großen und Ganzem dem Script. Weitere Details zum Screensaver in einem eigenen Kapitel.  
 
 Wir haben die Möglichkeit eingefügt, die Bildschirmschonerroation über States zu aktiviern.  
 `0=off`, `min=3s`, `max=3600s`   
