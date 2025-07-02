@@ -3,7 +3,7 @@ Im Tab `General` muss der MQTT eingestellt und die Pin für die Serviceseiten ve
 
   - Bei der Nutzung des internen MQTT Server, ist es möglich, über den Button die Daten automatisch ausfüllen zu lassen. Diese Funktion sucht auch einen freien Port, damit es nicht zu Problemen  mit anderen Adapter kommt. (z.B. Shelly, Sonoff)  
   <img alt= "Startbild" src="Pictures/Installation/Installation_Start.png" width="100%" height="100%"/>
-  - nach dem Speichern kann auf der Seite `Panel_Einstellungen` gewechselt werden. 
+  - nach dem Speichern kann auf der Seite `Panel Einstellungen` gewechselt werden. 
 
 ## Panel Einstellungen  
   
