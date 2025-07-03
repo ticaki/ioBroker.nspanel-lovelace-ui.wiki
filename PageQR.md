@@ -78,5 +78,5 @@ Unter pages bzw subPages wird der Name, der hinter `const` steht eingetragen.
         ],
 ```  
 
-[!Note]  
-Zuerst die Einstellungen im Admin durchführen und danach das Script anpassen und neu starten.
+> [!Note]  
+> Zuerst die Einstellungen im Admin durchführen und danach das Script anpassen und neu starten.
