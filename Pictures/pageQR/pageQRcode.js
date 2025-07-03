@@ -1,4 +1,4 @@
     const wlandaten: ScriptConfig.PageQR = {
-        uniqueName: 'wlandaten',
+        uniqueName: 'wlandaten', // muss mit dem Namen im Admin übereinstimmen
         type: 'cardQR'
     };
