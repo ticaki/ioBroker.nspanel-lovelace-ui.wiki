@@ -56,7 +56,7 @@ Als Hauptseite unter pages
     };
 ```  
 
-Als Subpage unter subpages  
+Als Subpage unter subPages  
 ```typescript
     const telefon: ScriptConfig.PageQR = {
         prev: 'uniqueName einer Seite',
@@ -65,7 +65,7 @@ Als Subpage unter subpages
         type: 'cardQR'
     };
 ```  
-Unter pages bzw subpages wird der Name hinter `const`eingetragen.  
+Unter pages bzw subPages wird der Name, der hinter `const` steht eingetragen.  
 ```typescript
         // Seiteneinteilung / Page division
         // Hauptseiten / Mainpages
