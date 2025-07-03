@@ -18,7 +18,7 @@ Beim Typ Wifi stehen folgende Felder zusätzlich zur Verfügung.
 - **WlanHidden** -> anhaken, wenn ihr ein verstecktes Wlan habt  
 - **WlanVerschlüsselung** -> ihr wählt die Verschlüsselung eures Wlan aus  
 - **Password** -> am Ende der Seite gibt es drei Password Felder, hier wählt ihr aus welches ihr nutzen wollt. 
-> [!Notify]  
+> [!Note]  
 >Das Password wird verschlüsselt im Adapter gespeichert
 
 
