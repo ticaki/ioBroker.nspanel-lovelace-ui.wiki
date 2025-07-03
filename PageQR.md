@@ -1,6 +1,14 @@
 # PageQR  
-Die PageQR erzeugt auf dem Panel ein QR-Code, der mit dem Handy zum Beispiel gescannt werden kann. Damit können Daten für das GästeWlan, eine Telefonnummer oder eine URL zu einer Website übermittelt werden.  
-  
+**Content**  
++ [Einstellungen im Admin](#einstellung-im-admin)  
+    + [Type Wifi](#wifi)  
+    + [Type Telefon](#telefon)  
+    + [Type URL](#url)  
++ [Verweis im Konifg Script](#verweis-im-konfig-script)  
+
+Die PageQR erzeugt auf dem Panel ein QR-Code, der mit dem Handy zum Beispiel gescannt werden kann. Damit können Daten für das GästeWlan, eine Telefonnummer oder eine URL zu einer Website übermittelt werden. Ihr könnt mehrere dieser Seiten anlegen. auf welchem Panel ihr diese dann nutzt entscheidet ihr im Konfig-Script vom jeweiligen Panel.  
+
+---  
 ## Einstellung im Admin
 <img alt= 'PageQR Free' src='Pictures/pageQR/pageQRFree.png'>  
   
@@ -17,8 +25,46 @@ Beim Typ Wifi stehen folgende Felder zusätzlich zur Verfügung.
 - **SSID - URL - TEL** -> Hier wird der Name des Wlan eingeben  
 - **WlanHidden** -> anhaken, wenn ihr ein verstecktes Wlan habt  
 - **WlanVerschlüsselung** -> ihr wählt die Verschlüsselung eures Wlan aus  
-- **Password** -> am Ende der Seite gibt es drei Password Felder, hier wählt ihr aus welches ihr nutzen wollt. 
+- **Password** -> am Ende der Seite gibt es drei Passwordfelder, hier wählt ihr aus welches ihr nutzen wollt. Wenn ihr keins auswählt, befindet sich auch kein Password im QR-Code.  
+
 > [!Note]  
->Das Password wird verschlüsselt im Adapter gespeichert
+>Das Password wird verschlüsselt im Adapter gespeichert  
+  
+- **Wlan Passwort verstecken** -> damit wird das Password auf der Seite im Panel ausgeblendet, befindet sich aber trozdem im QR Code  
+- **Schalter/State** -> hier kann ein Datenpunkt vom Typ boolean eingetragen werden bzw. mit den kleinen Button rechts ausgewählt werden.  
 
+> [!Note]  
+> Wenn der Datenpunkt hinterlegt ist, wird im Panel an der Stelle des Passwortes ein Schalter eingeblendet. Mit diesem wird dann der Datenpunkt auf true / fakse gesetzt.  
 
+### TELEFON  
+<img alt='PageQR TEL' src='Pictures/pageQR/pageQRTel.png'>  
+  
+Beim Type TEL kann eine Telefonnummer in den Code eingebettet werden. Nachdem scannen mit dem Handy, kann man diese direkt wählen. um International zu bleiben sollte die nummer mit der Ländervorwahl beginnen z.B. +49 für Deutschland.  
+
+### URL
+<img alt='PageQR URL' src='Pictures/pageQR/pageQRUrl.png'>  
+Hier bei handelt es sich um den klassischen QR-Code wie er in jeder Werbung zu finden ist. im Code verbirgt sich eine URL - die nach dem Scan aufgerufen werden kann. z.B. https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/PageQR  
+  
+---
+## Verweis im Konfig Script
+Im Konfig Script wird die Seite wie folgt eingebunden.  
+Als Hauptseite unter pages
+```typescript
+    const wlandaten: ScriptConfig.PageQR = {
+        uniqueName: 'seitenname', // muss mit dem Namen im Admin übereinstimmen
+        type: 'cardQR'
+    };
+```  
+
+Als Subpage unter subpages  
+```typescript
+    const wlandaten: ScriptConfig.PageQR = {
+        prev: 'uniqueName einer Seite',
+        home: 'main',
+        uniqueName: 'seitenname', // muss mit dem Namen im Admin übereinstimmen
+        type: 'cardQR'
+    };
+```  
+Unter pages bzw subpages wird der Name hinter `const`eingetragen.  
+[!Note]  
+Zuerst die Einstellungen im Admin durchführen und danach das Script anpassen und neu starten.
