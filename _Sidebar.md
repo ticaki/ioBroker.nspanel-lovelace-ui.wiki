@@ -17,27 +17,27 @@
 - [NSPanel Emulator](NSPanel-Nextion-Editor)  
 
 **Adapter Admin**
-- [General](General)  
-- [NSPanelsetting](NSPanelsetting)  
-- [Maintain](Maintain)  
-- [Navigation Overview](Navigation)  
-- [Developer](Developer)  
+- [General](General) iA  
+- [NSPanelsetting](NSPanelsetting) iA  
+- [Maintain](Maintain) iA  
+- [Navigation Overview](Navigation) iA  
+- [Developer](Developer) iA  
   
 **Konfiguratiosscript**
-- [Einleitung](ScriptConfig)
+- [Einleitung](ScriptConfig) iA
 - [Grundlagen Seitenerstellung](ScriptConfig#seiten-konfiguration)  
-- [PageItems erstellen](ScriptConfig#pageitems)  
-- [Screensaver](ScriptConfig#screensaver)  
+- [PageItems erstellen](ScriptConfig#pageitems) iA  
+- [Screensaver](ScriptConfig#screensaver) iA  
 
 **Screensaver**  
-- [Einleitung](Screensaver.md#einleitung)  
+- [Einleitung](Screensaver.md#einleitung) iA  
 
 **Standard Pages**  
 - [Einleitung](Pages)  
 - [Page QR](PageQR)  
-- [Page Power](PagePower)  
-- [Page Chart](PageChart)
-- [Page Alarm](PageAlarm)  
+- [Page Power](PagePower) iA  
+- [Page Chart](PageChart) iA
+- [Page Alarm](PageAlarm) iA  
   
 **Developer**  
 - [Developer Templates](Developer-Templates)  
