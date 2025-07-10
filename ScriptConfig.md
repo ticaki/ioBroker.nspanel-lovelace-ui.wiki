@@ -56,7 +56,7 @@ Die Konfiguration der Seiten gleich fast der wie im Panel-Script. Es gibt ein pa
 
 
 Hier ein Beispiel für eine Hauptseite   
-```
+```typescript
 const main: ScriptConfig.PageGrid = {
     type: 'cardGrid',
     uniqueName: 'main',
@@ -69,7 +69,7 @@ const main: ScriptConfig.PageGrid = {
 ```
   
 Hier eine Subpage  
-```
+```typescript
    const lichttest: ScriptConfig.PageEntities = {
         type: 'cardEntities',
         heading: 'Lichttest',
@@ -82,8 +82,8 @@ Hier eine Subpage
         ]
     };
 ```  
-Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm. Sie haben eine einfache Config, da sie in der WebUI des Adapter konfiguriert werden. Der `uniqueName` muss dabei dem in der Adapter-config entsprechen. Bei der PageChart muss zum `uniqueName` auch der card`type` passen.  Mehr zu diesen Thema in den [speziellen Wiki Seiten.]()
-```
+Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm. Sie haben eine einfache Config, da sie in der WebUI des Adapter konfiguriert werden. Der `uniqueName` muss dabei dem in der Adapter-config entsprechen. Bei der PageChart muss zum `uniqueName` auch der card`type` passen.  Mehr zu diesen Thema in den [speziellen Wiki Seiten.](Pages)
+```typescript
     const wlandaten: ScriptConfig.PageQR = {
         uniqueName: 'wlandaten',
         type: 'cardQR'
@@ -91,12 +91,12 @@ Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm
 
     const stromChart: ScriptConfig.PageChart = {
         uniqueName: 'strom',
-        type: 'cardChart'
+        type: 'cardChart' // Balkenchart
     };
 
     const temperatur: ScriptConfig.PageChart = {
         uniqueName: 'temperatur',
-        type: 'cardLChart'
+        type: 'cardLChart' // Linienchart
     };
 
     const powerGrid: ScriptConfig.PagePower ={
@@ -107,9 +107,9 @@ Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm
 
 ## PageItems    
 Die PageItems gleichen die vom Script, wobei der Adapter vieles aus den Objekten Channel und State auslesen kann. Deshalb reicht beim Adapter nur der Parameter `id` aus, um das pageItem zu erstellen. Vorausgesetzt der Channel und die States darunter sind richtig eingestellt, was die Rollen betrift bzw. min/max oder der Type (number/string/usw.).  
-Für ein pageItem, was als Navigation genutzt werden soll, muss zusätzlich die Parameter `navigate: true` sowie `targetPage: 'wohin'` angegeben werden.  
+Für ein pageItem, was als Navigation genutzt werden soll, muss zusätzlich die Parameter `navigate: true` sowie `targetPage: 'uniqueName der Seite wohin gesprungen wird'` angegeben werden.  
   
-```
+```typescript
         { id: 'alias.0.NSPanel.1.usr.Fenster.Obergeschoss.Wohnzimmer.room'},
         
         { navigate: true, icon:'home', name:'Haus', targetPage: 'MenuGrid'},
@@ -166,7 +166,7 @@ Der Adapter reagiert in **0_userdata.0** und **alias.0** auf jede Änderung (`ac
 - Innerhalb des Adapter namespace reagiert dieser Adapter auf `ack=false` und setzt Datenpunkte mit `ack=true`
 
 Beim Farbscalieren `colorScale` gibt es diese unteren Zusatzoptionen
-```(typescrpit)
+```typescript
 /**
 * The color mix mode. Default is 'mixed'.
 * ‘mixed’: the target colour is achieved by scaling between the two RGB colours.
