@@ -6,7 +6,7 @@
     + [Type URL](#url)  
 + [Verweis im Konifg Script](#verweis-im-konfig-script)  
 
-Die PageQR erzeugt auf dem Panel ein QR-Code, der mit dem Handy zum Beispiel gescannt werden kann. Damit können Daten für das GästeWlan, eine Telefonnummer oder eine URL zu einer Website übermittelt werden. Ihr könnt mehrere dieser Seiten anlegen. Auf welchem Panel ihr diese dann nutzt entscheidet ihr im Konfig-Script des jeweiligen Panels.  
+Die PageQR erzeugt auf dem Panel ein QR-Code, der mit dem Handy zum Beispiel gescannt werden kann. Damit können Daten für das GästeWlan, eine Telefonnummer oder eine URL zu einer Website übermittelt werden. Ihr könnt mehrere dieser Seiten anlegen. Auf welchem Panel ihr diese dann nutzt, entscheidet ihr im Konfig-Script des jeweiligen Panels.  
 
 ---  
 ## Einstellung im Admin
