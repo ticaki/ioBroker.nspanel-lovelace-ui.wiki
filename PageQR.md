@@ -36,16 +36,27 @@ Beim Typ Wifi stehen folgende Felder zusätzlich zur Verfügung.
 > [!Note]  
 > Wenn der Datenpunkt hinterlegt ist, wird im Panel an der Stelle des Passwortes ein Schalter eingeblendet. Mit diesem wird dann der Datenpunkt auf true / false gesetzt.  
 
+<img alt='panelWifi' src='Pictures/pageQR/panelPageQRWifiPW.png' height='250' ><img alt='panelWifi' src='Pictures/pageQR/panelPageQRWifiSwitch.png' height='250' >  
+
+---  
+
 ### TELEFON  
 <img alt='PageQR TEL' src='Pictures/pageQR/pageQRTel.png'>  
   
 Beim Type TEL kann eine Telefonnummer in den Code eingebettet werden. Nachdem scannen mit dem Handy, kann man diese direkt wählen. Um International zu bleiben, sollte die Nummer mit der Ländervorwahl beginnen z.B. +49 für Deutschland.  
 
+<img alt='panelWifi' src='Pictures/pageQR/panelPageQRTelefon.png' height='250' >  
+
+---  
+
 ### URL
 <img alt='PageQR URL' src='Pictures/pageQR/pageQRUrl.png'>  
 Hier bei handelt es sich um den klassischen QR-Code wie er in jeder Werbung zu finden ist. Im Code verbirgt sich eine URL - die nach dem Scan aufgerufen werden kann. z.B. https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/wiki/PageQR  
+
+<img alt='panelWifi' src='Pictures/pageQR/panelPageQRURL.png' height='250' >  
   
----
+---  
+
 ## Verweis im Konfig Script
 Im Konfig Script wird die Seite wie folgt eingebunden.  
 Als Hauptseite unter pages
