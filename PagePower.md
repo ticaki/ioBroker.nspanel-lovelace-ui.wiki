@@ -23,40 +23,40 @@
   
 <img alt='pagePowerItem' src='Pictures/pagePower/pagePowerItem.png'>  
 
-+ Icon -> über das Selctfeld kann ein Icon ausgewählt werden, dabei unterstütz euch die Selectivesuche und schlägt Varianten vor.  
-+ powerState -> den Datenpunkt auswählen, der die Leistung (Watt) enthält  
-+ more -> erweitert weitere Einstellmöglichkeiten  
++ **Icon** -> über das Selctfeld kann ein Icon ausgewählt werden, dabei unterstütz euch die Selectivesuche und schlägt Varianten vor.  
++ **powerState** -> den Datenpunkt auswählen, der die Leistung (Watt) enthält  
++ **more** -> erweitert weitere Einstellmöglichkeiten  
   
  <img alt='pagePowerItemMore' src='Pictures/pagePower/pagePowerItemMore.png'>  
    
- + valueDezimal -> anzahl der Komastellen die dargestellt werden sollen, unabhängig von der Anzahl im Datenpunkt  
- + valueUnit -> Einheit die angezeigt werden soll. Wenn im Datenpunkt eine Einheit definiert ist, ist diese führend und überschreibt diese hier.  
- + powerMaxValueForSpeed -> den maximalen Wert eintragen der vom Datenpunkt zu erwarten ist. Der max-Wert bedeutet 100% Geschwindigkeit der Anzeige für die Flußrichtung. Bei 0W bleibt der Punkt stehen und wird bei Erhöhung der Leistung prozentual dann schneller.  
- + powerDirectionReverse -> durch setzen des Haken kann die Flußrichtung umgekehrt werden. Alle Erzeuger sollten zur Mitte fließen und Verbraucher davon weg. Die Mitte der Seite spiegelt den Verteilerkasten wieder wo alle Verbraucher und Erzeuger zusammen kommen.  
- + selectColorForIcon -> mit dem ColorPicture kann die Farbe des Icon ausgewählt werden. Soll das Icon nach Höhe der Leistung seine Farbe ändern, dann aktiviert ist `useColorScale`.  
+ + **valueDezimal** -> Anzahl der Dezimalstellen, die dargestellt werden sollen, unabhängig von der Anzahl im Datenpunkt  
+ + **valueUnit** -> Einheit die angezeigt werden soll. Wenn im Datenpunkt eine Einheit definiert ist, ist diese führend und überschreibt diese hier.  
+ + **powerMaxValueForSpeed** -> den maximalen Wert eintragen der vom Datenpunkt zu erwarten ist. Der max-Wert bedeutet 100% Geschwindigkeit der Anzeige für die Flussrichtung. Bei 0W bleibt der Punkt stehen und wird bei Erhöhung der Leistung prozentual dann schneller.  
+ + **powerDirectionReverse** -> durch setzen des Haken kann die Flußrichtung umgekehrt werden. Alle Erzeuger sollten zur Mitte fließen und Verbraucher davon weg. Die Mitte der Seite spiegelt den Verteilerkasten wieder wo alle Verbraucher und Erzeuger zusammen kommen.  
+ + **selectColorForIcon** -> mit dem ColorPicture kann die Farbe des Icon ausgewählt werden. Soll das Icon nach Höhe der Leistung seine Farbe ändern, dann aktiviert ist `useColorScale`.  
    
  <img alt='' src='Pictures/pagePower/pagePowerItemUsecolor.png'>
 
-Mit den Werten `powerMinValueForColor`, `powerMaxValueForColor`, `powerBestValueForColor` wird der Farbverlauf von Grün nach Rot festgelegt. Es gibt mehrer Möglichkeiten den Verlauf einzustellen. Welcher Wert Grün ist entscheidet der Wert von `powerBestValueForColor`.
-+ Beispiel 1  
+Mit den Werten `powerMinValueForColor`, `powerMaxValueForColor`, `powerBestValueForColor` wird der Farbverlauf von Grün nach Rot festgelegt. Es gibt mehrere Möglichkeiten den Verlauf einzustellen. Welcher Wert Grün ist entscheidet der Wert von `powerBestValueForColor`.
++ **Beispiel 1**  
     0W soll grün sein und 100W Rot  
     + `powerMinValueForColor` = 0
     + `powerMaxValueForColor` = 100  
     + `powerBestValueForColor` = 0
   
- + Beispiel 2  
+ + **Beispiel 2**  
     0W soll Rot sein und 100W Grün  
     + `powerMinValueForColor` = 0
     + `powerMaxValueForColor` = 100  
     + `powerBestValueForColor` = 100
   
- + Beispiel 3  
+ + **Beispiel 3**  
     -50W soll Rot sein 0W ist Grün und 100W wieder Rot
     + `powerMinValueForColor` = -50
     + `powerMaxValueForColor` = 100  
     + `powerBestValueForColor` = 0  
   
-Mit der `entityHeadline` könnt ihr über der Flußanzeige einen Text einblenden z.B. welcher VErbraucher das ist.
+Mit der **entityHeadline** könnt ihr über der Flussanzeige einen Text einblenden z.B. welcher Verbraucher das ist.
 
 ---  
 ### Home  
