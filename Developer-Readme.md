@@ -33,7 +33,7 @@
 - [x] value.temperature
 - [x] value.humidity
 - [x] thermostat
-- [ ] warning
+- [x] warning
 - [ ] cie
 - [x] gate
 - [x] motion
@@ -42,9 +42,9 @@
 - [ ] value.time
 - [ ] level.timer
 - [ ] value.alarmtime
-- [ ] level.mode.fan
+- [x] level.mode.fan
 - [x] lock
-- [ ] slider
+- [x] slider
 - [ ] switch.mode.wlan
 - [ ] media
 - [x] timeTable
@@ -69,7 +69,7 @@
 - [x] value.temperature
 - [x] value.humidity
 - [x] thermostat
-- [ ] warning
+- [x] warning
 - [ ] cie
 - [x] gate
 - [x] motion
@@ -78,9 +78,9 @@
 - [ ] value.time
 - [ ] level.timer
 - [ ] value.alarmtime
-- [ ] level.mode.fan
+- [x] level.mode.fan
 - [x] lock
-- [ ] slider
+- [x] slider
 - [ ] switch.mode.wlan
 - [ ] media
 - [x] timeTable

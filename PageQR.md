@@ -16,7 +16,8 @@ Mit Auswahl des Tab `PageQR` kommt ihr an die Einstellungen. Um eine neue Page z
 1. Zuerst legt ihr den Seitennamen fest, dieser darf sich im gesamten Panel nicht wiederholen. Es ist die ID für diese Seite und ist identisch mit dem `uniqueName`. Der Name erscheint auch in dem grauen Balken, dadruch könnt ihr bei mehreren Seiten sie leicht unterscheiden.
 2. Die Überschrift auf der Seite festlegen.
 3. Wenn ihr den Haken bei `alwaysOnDisplay` setzt, bleibt die Seite permanent sichtbar und spring nicht automatisch in den Screensaver. Damit der Screensaver wieder aktiv wird, müsst ihr auf eine andere Seite springen.  
-4. Auswahl des QR-Typs. Es gibt aktuell drei Typen Wifi, Telefon und URL. 
+4. Option `Seite ausblenden` ermöglicht die Seite aus der Navigation zu entfernen, wenn in der Serviceseite `System`die Option `hide Page` aktiv ist.  
+5. Auswahl des QR-Typs. Es gibt aktuell drei Typen Wifi, Telefon und URL. 
   
 ### Wifi  
 <img alt='PageQR Wifi' src='Pictures/pageQR/pageQRWifi.png'>  
