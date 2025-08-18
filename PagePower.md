@@ -25,48 +25,48 @@
 <img alt='pagePowerItem' src='Pictures/pagePower/pagePowerItem.png'>  
 
 + **Icon** -> über das Selctfeld kann ein Icon ausgewählt werden, dabei unterstütz euch die Selectivesuche und schlägt Varianten vor.  
-+ **powerState** -> den Datenpunkt auswählen, der die Leistung (Watt) enthält  
-+ **more** -> erweitert weitere Einstellmöglichkeiten  
++ **Datenpunkt für Leistung** -> den Datenpunkt auswählen, der die Leistung (Watt) enthält   
   
  <img alt='pagePowerItemMore' src='Pictures/pagePower/pagePowerItemMore.png'>  
    
- + **valueDezimal** -> Anzahl der Dezimalstellen, die dargestellt werden sollen, unabhängig von der Anzahl im Datenpunkt  
- + **valueUnit** -> Einheit die angezeigt werden soll. Wenn im Datenpunkt eine Einheit definiert ist, ist diese führend und überschreibt diese hier.  
- + **powerMaxValueForSpeed** -> den maximalen Wert eintragen der vom Datenpunkt zu erwarten ist. Der max-Wert bedeutet 100% Geschwindigkeit der Anzeige für die Flussrichtung. Bei 0W bleibt der Punkt stehen und wird bei Erhöhung der Leistung prozentual dann schneller.  
- + **powerDirectionReverse** -> durch setzen des Haken kann die Flußrichtung umgekehrt werden. Alle Erzeuger sollten zur Mitte fließen und Verbraucher davon weg. Die Mitte der Seite spiegelt den Verteilerkasten wieder wo alle Verbraucher und Erzeuger zusammen kommen.  
- + **selectColorForIcon** -> mit dem ColorPicture kann die Farbe des Icon ausgewählt werden. Soll das Icon nach Höhe der Leistung seine Farbe ändern, dann aktiviert ist `useColorScale`.  
+ + **Anzahl der Dezimalstellen**, die dargestellt werden sollen, unabhängig von der Anzahl im Datenpunkt  
+ + **Einheit** Hiermit wird die kleinste darzustellende Einheit ausgewählt. Durch die AutoUnit-Funktion wird die Einheit erhöht, wenn die tausender Stelle überschritten wird. z.B 999W werden bei Erhöhung zu 1kW. Wenn im Datenpunkt eine Einheit definiert ist, ist diese führend und überschreibt diese hier im Admin.  
+ + **maximale Leistung** -> den maximalen Wert eintragen der vom Datenpunkt zu erwarten ist. Der max-Wert bedeutet 100% Geschwindigkeit der Anzeige für die Flussrichtung. Bei 0W bleibt der Punkt stehen und wird bei Erhöhung der Leistung prozentual dann schneller.  
+ + Durch setzen des Haken kann die **Flußrichtung umgekehrt** werden. Alle Erzeuger sollten zur Mitte fließen und Verbraucher davon weg. Die Mitte der Seite spiegelt den Verteilerkasten wieder, wo alle Verbraucher und Erzeuger zusammen kommen.  
+ + **Iconfarbe** -> mit dem ColorPicture kann die Farbe des Icon ausgewählt werden. Soll das Icon nach Höhe der Leistung seine Farbe ändern, dann aktiviert `Farbskale verwenden`.  
    
  <img alt='' src='Pictures/pagePower/pagePowerItemUsecolor.png'>
 
-Mit den Werten `powerMinValueForColor`, `powerMaxValueForColor`, `powerBestValueForColor` wird der Farbverlauf von Grün nach Rot festgelegt. Es gibt mehrere Möglichkeiten den Verlauf einzustellen. Welcher Wert Grün ist entscheidet der Wert von `powerBestValueForColor`.
+Mit den Werten `min Leistung`, `max Leistung`, `best Leistung` wird der Farbverlauf von Grün nach Rot festgelegt. Es gibt mehrere Möglichkeiten den Verlauf einzustellen. Welcher Wert Grün ist entscheidet der Wert von `best Leistung`.
 + **Beispiel 1**  
     0W soll grün sein und 100W Rot  
-    + `powerMinValueForColor` = 0
-    + `powerMaxValueForColor` = 100  
-    + `powerBestValueForColor` = 0
+    + `min Leistung` = 0
+    + `max Leistung` = 100  
+    + `best Leistung` = 0
   
  + **Beispiel 2**  
     0W soll Rot sein und 100W Grün  
-    + `powerMinValueForColor` = 0
-    + `powerMaxValueForColor` = 100  
-    + `powerBestValueForColor` = 100
+    + `min Leistung` = 0
+    + `max Leistung` = 100  
+    + `best Leistung` = 100
   
  + **Beispiel 3**  
     -50W soll Rot sein 0W ist Grün und 100W wieder Rot
-    + `powerMinValueForColor` = -50
-    + `powerMaxValueForColor` = 100  
-    + `powerBestValueForColor` = 0  
+    + `min Leistung` = -50
+    + `max Leistung` = 100  
+    + `best Leistung` = 0  
   
-Mit der **entityHeadline** könnt ihr über der Flussanzeige einen Text einblenden z.B. welcher Verbraucher das ist.
+Mit **Beschreibung/Titel** könnt ihr über der Flussanzeige einen Text einblenden z.B. welcher Verbraucher das ist.
 
 ---  
 ### Home  
 
 <img alt='pagePowerHome' src='Pictures/pagePower/pagePowerHome.png'>  
+  
 Home ist der mittlere Teil der Page, hier laufen alle Leistungen zusammen. Es ist der virtuelle Stromkasten mit seinem Zähler. Es gibt hier zwei Felder die Ihr nutzen könnt um Werte anzeigen zu lassen.  
 
-+ `powerHomeTop` ist der Wert über dem Haus-Symbol ihr legt den Datenpunkt fest den ihr anzeigen wollt und könnt über `more` zusätzlich noch Komastellen und Einheit auswählen.  
-+ `powerHomeBottom` hat zwei Funktionen. Wenn `internalCalculation` nicht aktiv ist, dann gleicht es dem Feld `powerHomeTop`. Bei Aktivierung könnt ihr über `labelPowerSupply` die Felder auswählen, die euer Smarthome versorgen (z.B. Stromnetz, Batterie, Solarpanel)  
++ `Haus oben` ist der Wert über dem Haus-Symbol. Ihr legt den Datenpunkt fest den ihr anzeigen wollt und könnt über `weitere Einstellungen` zusätzlich noch Dezimalstellen und Einheit auswählen. Hier gilt auch das der Admin die Einheit vom Datenpunkt überschreibt.  
++ `Haus unten` hat zwei Funktionen. Wenn `interne Berechnung` nicht aktiv ist, dann gleicht es dem Feld `Haus oben`. Bei Aktivierung könnt ihr über `Auswahl Stromeinseisungen` die Felder auswählen, die euer Smarthome versorgen (z.B. Stromnetz, Batterie, Solarpanel)  
 ---  
 ## Verweis im Konfig Script
 Im Konfig Script wird die Seite wie folgt eingebunden.  
