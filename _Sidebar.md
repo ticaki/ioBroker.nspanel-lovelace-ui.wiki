@@ -35,8 +35,8 @@
 **Standard Pages**  
 - [Einleitung](Pages)  
 - [Page QR](PageQR)  
-- [Page Power](PagePower) iA  
-- [Page Chart](PageChart) iA
+- [Page Power](PagePower)  
+- [Page Chart](PageChart)
 - [Page Alarm](PageAlarm) iA  
   
 **Developer**  
