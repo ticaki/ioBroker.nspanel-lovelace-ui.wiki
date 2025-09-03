@@ -39,6 +39,7 @@
 - [Page Chart](PageChart)
 - [Page Alarm](PageAlarm) iA  
 - [Page Media](PageMedia) iA  
+- [Page Thermo2](PageThermo2) iA  
   
 **Developer**  
 - [Developer Templates](Developer-Templates)  
