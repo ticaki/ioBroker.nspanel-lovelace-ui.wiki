@@ -1,21 +1,21 @@
-# Update auf Github für cardThermo2 freigegeben
-Beschreibung wurde angepasst an die jetzigen Gegebenheiten!
-Wenn ich `Skript` schreibe meine ich immer das Adapter-Skript - nicht das andere :D
+# Page Thermo2  
+  
+Die PageThermo hat ein neues Design bekommen und zusätzliche Funktionen. Sie kann jetzt mehrere Heizkreise verwalten und zusätzlich zu den Datenpunkten des Thermostats normale PageItems aufnehmen, damit ist sie in Ihrer Konfiguratiion offener.
 
-## Konfiguration der cardThermo2 im Adapter
+## Konfiguration der PageThermo2 im Adapter
 Diese unterscheitet sich von der Skriptkonfiguration, daher eine komplette Beschreibung.
 Struktur:
-- Aussehen
-- Feature
-- Probleme
-- Konfiguration
-    - Alias
-    - Direkt über Datenpunkte
-    - Gemeinsame Optionen
-- PageItemerweiterung 
+- [Aussehen](#aussehen)
+- [Feature](#feature)
+- [Probleme](#bekannte-probleme)
+- [Konfiguration](#konfiguration)
+    - [Alias](#alias)
+    - [Direkt über Datenpunkte](#direkt-über-datenpunkte)
+    - [Gemeinsame Optionen](#gemeinsame-eigenschaften)
+- [PageItemerweiterung](#pageitemerweiterung) 
 
 ### Aussehen: 
-![image.jpg](/assets/uploads/files/1756024139687-image-resized.jpg) 
+ ![Thermo2WithDP](Pictures/PageThermo2/Thermo2MitDatenpunkten.png)
 
 ### Feature:
 
