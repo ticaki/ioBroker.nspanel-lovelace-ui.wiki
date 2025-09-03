@@ -15,7 +15,7 @@ Struktur:
 - [PageItemerweiterung](#pageitemerweiterung) 
 
 ### Aussehen: 
- ![Thermo2WithDP](Pictures/PageThermo2/Thermo2MitDatenpunkten.png)
+ <img alt='Thermo2WithDP' src='Pictures/PageThermo2/Thermo2MitDatenpunkten.png'>
 
 ### Feature:
 
@@ -106,6 +106,9 @@ const Thermo2New: PageType = {
   - `modeId` Siehe beschreibung unten zu `modeList`
 
 #### Gemeinsame Eigenschaften
+
+<img alt='Thermo2_1' src='Pictures/PageThermo2/Thermo2_1.png'>
+<img alt='Thermo2_2' src='Pictures/PageThermo2/Thermo2_2.png'>
 
 Hier sind die Eigenschaften beschrieben die zusätzlich zu `name`, `id` bzw. `name`, `set` angegeben werden können und was sie bedeuten:
 
