@@ -38,6 +38,7 @@
 - [Page Power](PagePower)  
 - [Page Chart](PageChart)
 - [Page Alarm](PageAlarm) iA  
+- [Page Media](PageMedia) iA  
   
 **Developer**  
 - [Developer Templates](Developer-Templates)  
