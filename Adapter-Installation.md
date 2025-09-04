@@ -5,7 +5,7 @@ Im Tab `General` muss der MQTT eingestellt und die Pin für die Serviceseiten ve
   - Bei Nutzung eines externen MQTT-Servers (mosquitto oder MQTT-Adapter) sind die Felder unten entsprechend selbst auszufüllen.  
     - IP zum externen MQTT-Server -> Beim MQTT-Adapter ist die IP vom iobroker einzutragen.  
     - MQTT-Port -> es daruf zu achten, dass der Port nicht schon von einem anderen Adapter oder Dienst/Service genutzt wird.  
-    - Benutzername und Passwort -> mit wechlem sich Tasmota (Panel) beim Server anmelden muss.  
+    - Benutzername und Passwort -> mit welchem sich Tasmota (Panel) beim Server anmelden muss.  
 
   <img alt= "Startbild" src="Pictures/Installation/Installation_Start.png" width="100%" height="100%"/>
   - nach dem Speichern kann auf der Seite `Panel Einstellungen` gewechselt werden. 
