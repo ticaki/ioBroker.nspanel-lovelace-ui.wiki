@@ -50,7 +50,7 @@ Die Konfiguration der Seiten gleich fast der wie im Panel-Script. Es gibt ein pa
 - Die Hauptseite muß als `uniqueName` **main** haben  
 - `next`, `prev`, `home`, `parent` müssen Strings sein, die auf einen der `uniqueName` verweist.
 - Seiten die in `pages` eingetragen werden, werden im Kreis miteinander verlinkt, alle anderen Seiten die verwendet werden sollen müssen in `subPages` aufgeführt sein. 
-- `useValue` wird nicht mehr verwendet.  
+- `useColor` wird nicht mehr verwendet.  
 - Die erste Zeile hat sich auch etwas geändert. Aus `let main: Pagetype ={` wird `const main: ScriptConfig.PageGrid = {` Die Page hinter `ScriptConfig` gleicht dem type `cardxxx`. Hier im Beispiel PageGrid = cardGrid.  
 - `button1` und `button2` ***haben eine neue Konfiguration*** mehr dazu [hier](#hardwarebutton-config)
 
