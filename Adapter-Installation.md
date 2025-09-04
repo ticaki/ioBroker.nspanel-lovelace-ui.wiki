@@ -21,7 +21,7 @@ Im Tab `General` muss der MQTT eingestellt und die Pin für die Serviceseiten ve
 - Zeitzone auswählen  
 
 zum Schluss auf den Button `NSPanel-Initialisierung` klicken.  
-Es werden die MQTT-Daten und Tasmota-Einstellungen an das Panel gesendet und damit alle Einstellungen richtig gesetzt.  
+Es werden die MQTT-Daten und Tasmota-Einstellungen an das Panel gesendet und damit alle Einstellungen richtig gesetzt. Desweiteren wird der Berry-Treiber installiert, sowie die NSPanel Firmware installiert(ca. 10 Minuten).  
 Nach der Initialisierung wird das Panel in die Liste automatisch eingetragen.  
 
 <img alt= "Panel Schritt 2" src="Pictures/Installation/Installation_Panels_2.png" width="100%" height="100%"/>  
