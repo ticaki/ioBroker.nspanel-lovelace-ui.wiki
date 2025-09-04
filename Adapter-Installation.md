@@ -25,10 +25,10 @@ Es werden die MQTT-Daten und Tasmota-Einstellungen an das Panel gesendet und dam
 Nach der Initialisierung wird das Panel in die Liste automatisch eingetragen.  
 
 <img alt= "Panel Schritt 2" src="Pictures/Installation/Installation_Panels_2.png" width="100%" height="100%"/>  
-*Informationen nicht ausführen
+_Informationen nicht ausführen_
 Mit den Tasmota-Tools, diese sind haupsächlich zur Fehlerbehebung vorhanden, kann der Berry-Treiber und die TFT-Firmware installiert/neuinstalliert werden. Dazu wird die IP/Panel im Feld `IP des Panel` ausgewäht. Zusätlich besteht die Möglichkeit Tasmota neu zu starten und in die WebUI von Tasmota zu springen. (neues Fenster / Popup) 
 <img alt= "Panel Schritt 3" src="Pictures/Installation/Installation_Panels_3.png" width="100%" height="100%"/>
-ab hier wieder weiter*
+_ab hier wieder weiter_
 Im Anschuss die Einstellungen Speichern und den Admin einmal schliessen. Danach kann mit der [Maintain Seite](#maintain) weiter gemacht werden.
 
 ## Maintain  
