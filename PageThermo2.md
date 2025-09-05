@@ -32,7 +32,7 @@ Struktur:
 ### Konfiguration
 Eine komplette Seite sieht im Skript z.B. so aus 
 
-```(typescript)
+```typescript
     const ThermoNew: PageType = {
         type: 'cardThermo2',
         uniqueName:'main',
@@ -55,7 +55,7 @@ Eine komplette Seite sieht im Skript z.B. so aus
 
 #### Alias
 Wie gewohnt kann man Aliase (siehe [Tabelle](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/blob/main/ALIAS.md)) verwenden. Die Role **airCondition** erzeugt 2 Heizkreise. Die wird eingestellt durch `name2`, `iconHeatCycle2`, `iconHeatCycleOnColor2` und `iconHeatCycleOffColor2`. Viele der optionalen Datenpunkte sind drin und werden Heizkreis bezogen als Pageitems hinzugefügt. Fehlende bitte reklamieren.
-```
+```typescript
     const Thermo2New: PageType = {
         type: 'cardThermo2',
         uniqueName:'Seitenname für interne Verwendung - Pflicht',
@@ -81,7 +81,7 @@ Der Datenpunkt **MODE** hat sich verändert, daher bitte unten bei [modeList](#m
 
 #### Direkt über Datenpunkte
 Das ist mit Alias nicht mischbar, darf aber natürlich auf die Datenpunkte eines angelegten Channels verweisen. 
-```
+```typescript
 const Thermo2New: PageType = {
         type: 'cardThermo2',
         uniqueName:'Seitenname für interne Verwendung - Pflicht',
@@ -112,7 +112,7 @@ const Thermo2New: PageType = {
 
 Hier sind die Eigenschaften beschrieben die zusätzlich zu `name`, `id` bzw. `name`, `set` angegeben werden können und was sie bedeuten:
 
-```(typescript)
+```typescript
         icon?: AllIcons | '';
         icon2?: AllIcons | '';
         iconHeatCycle?: AllIcons | ''; 
@@ -156,14 +156,14 @@ Hier sind die Eigenschaften beschrieben die zusätzlich zu `name`, `id` bzw. `na
 `modeList` überschreibt `common.states` und diese überschreibt die `Standardmodelist`, die im Adapter hinterlegt ist:  
   
 Standard Modelist
-```
+```typescript
 ['OFF', 'AUTO', 'COOL', 'HEAT', 'ECO', 'FAN', 'DRY']
 ```
 Im Datenpunkt steht z.B. eine 0 dann wird `OFF` angezeigt, steht dort eine 3 wird `HEAT` angezeigt (die Texte werden übersetzt).  
 Wenn das in den `common.states` des Datenpunktes genauso steht, gilt dort das gleich. Ebenso in der modeList.  
 
 Im Skript sieht dass dann etwas regional angepasst so aus:
-```
+```typescript
 modeList: ["Aus'm", "Automat", "Kühl'n", "Heiz'n", "Sparn", "Puste", "Trockn"],
 ```
 
@@ -174,7 +174,7 @@ MODE: kann vom common.type = 'string' sein, dann wird einfach geschrieben was im
 
 ### PageItemerweiterung
 Für die Pageitems gibt es eine neue Eigenschaft die aktuell aber nur für die cardThermo2 von belang ist:
-```
+```typescript
 items:[
     {id: 'alias.0.Licht.lights.Gerät_1', filter: 0},
 ],
