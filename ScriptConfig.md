@@ -153,8 +153,160 @@ Beim Screensaver lassen sich mehere Layouts auswählen. Diese werden über die S
 ---
 
 ## Templates  
-  
-Templates sind ein Feature vom Adapter was die Config der Seiten oder pageItems vereinfachen soll. Dieses Feture steckt noch in den Kinderschuhen, wobei es schon kleine Erfolge gibt. Welche Templates es gibt seht ihr [hier](Developer-Templates). Im Laufe der Adapterentwicklung können diese aber nicht mehr funktionieren und müssen angepasst werden.  
+
+## Einleitung
+
+Templates bieten eine einfache Möglichkeit, häufig verwendete Anzeige- und Steuerungselemente in **PageItems** zu integrieren. 
+Ein Template wird als Objekt im `items`-Array einer Seite eingebunden und stellt automatisch die passende Visualisierung und Logik bereit.
+
+## Verwendung
+
+Ein Template wird über das Attribut `native.template` definiert. 
+Über `dpInit` wird die Datenpunkt-ID angegeben, an die das Template gebunden ist.
+
+Beispiel für eine Uhr (digitale Anzeige):
+
+```ts
+{ native: { template: 'text.clock', dpInit: '' } },
+```
+
+Beispiel für Batterieanzeige (niedriger Batteriestand, mit `indicator.lowbat`-Role):
+
+```ts
+{ native: { template: 'text.battery.low', dpInit: 'hm-rpc.1.0000DYXSDSDEF71111B7.0.LOW_BAT' } },
+```
+
+### Navigationserweiterung
+
+Alle Templates unterstützen zusätzlich die Attribute `navigate` und `targetpage`. Damit kann beim Auslösen eine andere Seite geöffnet werden.  
+Falls notwendig, muss `type: 'button'` ergänzt werden.
+
+```ts
+{
+  navigate: true,
+  targetpage: 'zielseite',
+  native: { template: 'text.battery.low', dpInit: '', type: 'button' },
+},
+```
+
+## Beispiele
+
+### Grid mit Template
+
+Templates können in **cardGrid**-Seiten genutzt werden:
+
+```ts
+const subgrid1: PageType = {
+  uniqueName: 'media2',
+  heading: 'Grid 1',
+  items: [
+    { native: { template: 'text.battery.low', dpInit: '0_userdata.0' } },
+  ],
+  type: 'cardGrid',
+  home: 'hidden',
+  parent: 'cardGrid1',
+  hiddenByTrigger: false,
+};
+```
+
+### Einschränkungen
+
+- Templates stehen in `cardMedia`-Seiten **nicht** zur Verfügung.  
+  Benutzerdefinierte PageItems können jedoch weiterhin genutzt werden.  
+  Bei `cardMedia` ist der Suchpfad für Datenpunkte fest vorgegeben und nicht veränderbar.
+
+- Bei Rollen muss die Schreibweise **exakt** stimmen (z. B. `indicator.lowbat`).
+
+## Verfügbare Templates
+
+Die folgende Übersicht zeigt gängige Templates und ihre Einsatzbereiche:
+
+| Template                  | Beschreibung                         |
+|----------------------------|-------------------------------------|
+| `text.clock`              | Digitale Uhr                        |
+| `text.battery.low`        | Batterieanzeige (niedrig)            |
+| `text.battery`            | Batterieanzeige allgemein            |
+| `text.window.isOpen`      | Fenster offen                       |
+| `text.window.isClose`     | Fenster geschlossen                 |
+| `text.temperature`        | Temperaturanzeige                   |
+| `text.door.isOpen`        | Tür offen                           |
+| `text.gate.isOpen`        | Tor offen                           |
+| `text.motion`             | Bewegungserkennung                  |
+| `text.info`               | Infotext                            |
+| `text.warning`            | Warnanzeige                         |
+| `text.wlan`               | WLAN-Status                         |
+| `text.shutter.navigation` | Rollladensteuerung (Navigation)      |
+| `text.lock`               | Schlosszustand                      |
+| `text.isOnline`           | Online-/Offline-Status              |
+
+Zusätzlich existieren Templates für spezielle **Anwendungsfälle** (z. B. `text.sainlogic.windarrow`, `text.custom.windarrow`, `text.hmip.windcombo`).
+
+Es gibt noch weitere Templates, die je nach **Anwendungsfall** genutzt werden können.  
+Die Benennung orientiert sich am vorgesehenen Einsatzgebiet (z. B. `button`, `light`, `shutter`).  
+
+Eine vollständige Übersicht kann bei Bedarf bereitgestellt werden.
+
+## Erweiterte Anpassungen (für Experten)
+
+Templates können vollständig angepasst werden – etwa Farbe, Icon oder auch die zugehörigen Datenpunkte.  
+Dies sollte jedoch **nur von erfahrenen Anwendern** und nach Rücksprache erfolgen, da solche Änderungen leicht zu Fehlern führen können.  
+
+Ein Beispiel: Änderung der Farbe der Uhr (`text.clock`) :
+
+```ts
+// Beispiel 1: Feste Farbe (const)
+native: {
+    template: 'text.clock',
+    dpInit: '',
+    data: {
+        icon: {
+            true: {
+                color: { type: 'const', constVal: Red },
+            },
+        },
+    },
+},
+```
+
+```ts
+// Beispiel 2: Dynamische Farbe aus einem State (RGB JSON-String)
+native: {
+    template: 'text.battery.low',
+    dpInit: 'hm-rpc.1.Battery-Device.0.LOW_BAT',
+    data: {
+        icon: {
+            true: {
+                color: { type: 'state', dp: '0_userdata.0.visuals.batteryColorRGB' },
+            },
+        },
+    },
+},
+```
+
+```ts
+// Beispiel 3: Dynamische Farbe per Trigger (RGB JSON-String)
+native: {
+    template: 'text.battery.low',
+    dpInit: 'hm-rpc.1.Battery-Device.0.LOW_BAT',
+    data: {
+        icon: {
+            true: {
+                color: { type: 'triggered', dp: '0_userdata.0.visuals.triggeredBatteryColor' },
+            },
+        },
+    },
+},
+```
+
+## Wichtige Hinweise zum Schluss
+
+1. Für den Block `native` existieren **keine Typdefinitionen** im Konfigurationsskript.  
+   Der Grund: Hier wird direkt die adapterinterne Konfiguration berührt, die aufwendig ist und sich teilweise noch ändern kann.  
+
+2. Alle beschriebenen Möglichkeiten funktionieren grundsätzlich.  
+   Es kann jedoch vorkommen, dass bestimmte Optionen noch nicht im Konfigurationsskript eingebaut sind.  
+   Das Hinzufügen ist meist in wenigen Minuten erledigt – bitte einfach Bescheid sagen, wenn etwas fehlt oder nicht wie erwartet funktioniert.
+
   
 ---
   
