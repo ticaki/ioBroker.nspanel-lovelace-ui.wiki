@@ -27,7 +27,7 @@ const pageMediaTest1: PageType = {
 - **mpd**: `mpd.0`
 - **sonos**: `sonos.0.root.192_168_178_209`
 
-> **Hinweis:** Gibst du nur den Adapternamen ohne Instanznummer an (z. B. `alexa2`), wird automatisch die **kleinste vorhandene Instanz** verwendet.
+> **Hinweis:** Gibst du nur den Adapternamen ohne Instanznummer an (z. B. `spotify`), wird automatisch die **kleinste vorhandene Instanz** verwendet.
 
 ---
 
