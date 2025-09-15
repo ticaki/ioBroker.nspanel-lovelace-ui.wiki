@@ -310,7 +310,7 @@ native: {
   
 ---
   
-**AB HIER NUR ABLAGE damit verloren geht :)**  
+**AB HIER NUR ABLAGE damit nichts verloren geht :)**  
   
 
 - Farbthemen hingefügt - werden immer weiter auf die Items verteilt - findet man im Admin 2. Seite unter der Tabelle
@@ -335,5 +335,199 @@ mode?: 'mixed' | 'hue' | 'cie';
 */
 log10?: 'max' | 'min';
 ```
+
+**aus dem Script WIKI**  
+
+# Seiten-Konfiguration:
+  
+## Basisseite
+Der Rahmen einer Seite  besteht aus einem Frame wie folgend:  
+```typescript  
+let NameDerSeite: PageType =
+{
+    'type': 'cardType',
+    'heading': 'Seiten Überschrift',
+    'useColor': true,
+    'items': []
+};  
+```  
+  
+* `let NameDerSeite:` -> Das Wort _NameDerSeite_ ist hier ein Platzhalter. Man gibt der Seite hier einen eindeutigen Namen, allerdings bitte ohne Leerzeichen bei mehreren Worten und vermeide Sonderzeichen. Dieser Name muss im weiteren Verlauf des Skriptes noch einmal aufgeführt werden (Wichtig für die Darstellung und Navigation).  
+* `PageType = ` -> Der Seitentyp wird durch die Types im Script automatisch gesetzt
+* `'type':` -> Der Typ der Seite, wie zuvor schon beschrieben. PageType und type haben immer den gleichen Postfix. Bei type ist es aber CardType statt PageType. Folglich haben wir hier in Hochkomma eingefasst 'cardEntities' oder 'cardGrid', etc.  
+* `'heading':` -> Der Seitenname oder auch Überschrift, der auf der Seite auf dem NSPanel oben in der Mitte dargestellt wird. Er ist in Hochkommas zu fassen.  
+* `'useColor':` -> Wird in der Regel mit `true` angegeben, sofern "useColor" durch in der gewünschten Seite unterstützt wird. 
+* `'items':` ->  Hier wird der eigentliche Inhalt der Seite eingetragen. Pro dazustellendem Element erfasst man hier ein sogenanntes `PageItem` welches dann die darzustellenden Parameter erhält.  
+  
+Bis hier her haben wir eine leere Seite erstellt. Wenn Page/Card Type festgelegt, der Seite einen Namen und eine Überschrift definiert ist, kann der erste Test durchgeführt werden.  
+Als Zwischen-Test kann man den definierten `NameDerSeite` im Skript unter **pages** hinzufügen,
+```typescript
+export const config: Config = {
+    // Seiteneinteilung / Page division
+    // Hauptseiten / Mainpages
+    pages: [
+      NameDerSeite, // hinter dem Doppelslash kannst Du noch eine interne Info eintragen
+      NSPanel_Service, //Auto-Alias Service Page
+    ],
+    // Unterseiten / Subpages
+    subPages: [
+// hier findet ihr die Serviceseiten wieder
+    ]
+    
+```
+das Skript neu starten und dann auf dem NSPanel schauen, ob die neue Seite (ohne Inhalt) schon angezeigt wird.  
+  
+## Optionale Parameter  
+Bevor wir aber zur Erstellung der **PageItem** kommen, noch optionale Parameter, die man hier setzen kann:  
+* `'subPage':` -> Wird, sofern man mit Unterseite arbeiten möchte, auf `true` gesetzt. Die Seite muss dann / nur im Bereich `subPages` eingetragen werden.    
+* `'parent':` -> Wird `'subPage': true` definiert, dann kann man mit **parent** den Namen der höher gelegenen Seite definieren. Dies hat Auswirkung auf die Steuerung und die Blätterpfeile oben auf der Seite.  
+* `'hiddenByTrigger':` -> Wird optional definiert um Top-Level-Seiten (Level 0) mit Hilfe des boolschen Datenpunktes (true/false) `0_userdata.0.NSPanel.X.Config.hiddenCards` zur Laufzeit auszublenden. Bei `subPage`-Seiten (Level 1-n) wird die Subpage zur Laufzeit nicht ausgeblendet, jedoch der Menüpunkt zum nächsthöheren Level deaktiviert.
+
+Es gibt noch weitere optionale Parameter, jedoch gehören die Alle zum Thema Navigation. Hierzu gibt es [hier](https://github.com/joBr99/nspanel-lovelace-ui/wiki/ioBroker-Navigation) in der Wiki eine Beschreibung, so dass wir an dieser Stelle nicht noch einmal darauf eingehen möchten.
+  
+## Seiteninhalt - PageItem - definieren  
+Das `PageItem` -  wenn man es mal frei übersetzt , das Seiten-Gegenstand definiert einen auf der Seite sichtbaren Wert / Schalter. Was ein **PageItem** relativ immer mit sich bringt, ist eine **ID**, ein **Name** und eine **Farbdefinition**.  
+```typescript  
+{ id: 'alias.0.NSPanel_1.Luftreiniger', name: 'Luftreiniger', icon: 'power', icon2: 'power',offColor: MSRed, onColor: MSGreen},
+```
+Das `PageItem` wird mit `{},` declariert. Innerhalb der geschweiften Klammern folgt die weitere Konfiguration:  
+ 
+### Mindestangaben:
+* `id` :  Pfad zum Alias, der verwendet wird, in Hochkomma eingefasst
+* `name` :  Text der als Label auf dem Display zu einem PageItem dargestellt wird, in Hochkomma eingefasst
+  
+> [!IMPORTANT]  
+> * `name` ist kein muss, wenn der Alias richtig konfiguriert ist. Dann wird der Name aus dem `common.name.de` gezogen.  
+> * Wie man Aliase definiert und welche Möglichkeiten es gibt, dafür haben wir hier in der Wiki seperate Kapitel, schaut da einfach mal rein
+  
+### **Optionale / spezifische Angaben**:  
+  
+#### Angaben für icon-Farbe:  
+* `offColor` :  Farbe für ausgeschaltet
+* `onColor` :  Farbe für eingeschaltet
+* `useColor` :  wird mit  `true` oder `false` angegeben und verwendet bei `true` die definierten Config-Parameter **defaultOnColor** und **defaultOffColor**, sofern keine `onColor` oder `offColor` im `<PageItem>` als Parameter definiert sind  
+* `colorScale` :  Colorscale ist ein Farbverlauf von Rot über Gelb nach Grün mit einem Bereich von 0 bis 10.
+  * `val_min` -> Rot
+  * `val_max` -> Grün
+  * in Verbindung mit `val_best`, ist `val_best` Grün und `val_min` und `val_max` Rot  
+  
+> [!IMPORTANT]  
+> Sofern keine icon-Farbe definiert wird, gibt es eine Default Farbkombination. Kann unter **defaultColor** (**defaultOnColor** & **defaultOffColor**) in der Konfiguration festgelegt werden.  
+  
+#### Angaben für Label:
+* `prefixName` : Erweiterung für `name`. Setzt einen Text als Prefix vor  `name`
+* `suffixName` : Erweiterung für `name`. Setzt einen Text als Postfix nach  `name` 
+* `buttonText` : ersetzt den Standard Text “PRESS” auf der cardEntities 
+* `fontSize` : Auf der **cardGrid(2)** kann man mit diesem Attribut die Schriftgröße auf  einen Wert zw. **0** und **5** gesetzt werden. Wird begleitet vom Attribut `useValue` mit dem Wert `true`:    
+  * **Font 0** - Default - Size 24 (No Icons, Support for various special chars from different langs)
+  * **Font 1** - Size 32 (Icons and limited chars)  
+  * **Font 2** - Size 32 (No Icons, Support for various special chars from different langs)  
+  * **Font 3** - Size 48 (Icons and limited chars)  
+  * **Font 4** - Size 80 (Icons and limited chars)  
+  * **Font 5** - Size 128 (ascii only)  
+  
+#### Definition Icons:
+* `icon` : Ein Icon für den An-Status
+* `icon2` : Ein Icon für den Aus-Status. `icon2` wird nicht bei allen Alias unterstützt
+ 
+> [!NOTE]  
+> Die Icon-Namen müssen aus der [Icondatei](https://htmlpreview.github.io/?https://github.com/jobr99/Generate-HASP-Fonts/blob/master/cheatsheet.html) stammen. `icon` bzw. `icon2` übersteuern ein Icon welches per Default vom Alias kommt. Bei vielen Alias ist es nicht notwendig ein `icon(2)` zu definieren. Die Option steht einem aber jederzeit zur Verfügung.  
+  
+#### Einheiten - Werte - Diverses:
+* `unit` :  in Hochkomma gesetzte Einheit (z.B. °C) gilt nicht für alle Alias Rollen
+* `useValue` :  muss auf `true`, wenn `fontSize` genutzt wird
+* `minValue` :  legt den Startwert für den Slider fest
+* `maxValue` :  legt den Endwert für den Slider fest
+* `modeList` :  Ermöglicht ein **InSelPopup** für die Auswahl weiterer Werte. Wird in `[``, ``, ``]` gefasst und enthält eine kommaseparierte Liste an Werten 
+* `inSel_ChoiceState` : definiert, ob ein ausgewählter Wert auf einem **InSelPopup** einen Fokus erhält. Wird mit `true` oder `false`angegeben
+* `monobutton` : wenn als Schalter ein echter Hardware-Taster verbaut ist, wird immer _true/false_ für einen Umschaltvorgang gesendet. In dem Fall wird ein Taster emuliert und es ist `true` zu setzen. Andernfalls wird ein Schalter emuliert nud es ist `false` zu setzen. 
+  
+#### Angaben für Licht:  
+* `interpolateColor` :  wird mit  `true` oder `false` angegeben und errechnet bei `true` die aktuelle Farbe des Leuchtmittels  
+* `colormode` :  wird bei ALIAS RBG verwendet, um XY-Farbwerte zu errechnen und zu benutzen. Wert ist per default “rgb” und bei Verwendung von XY Farbübersetzungen: “xy”
+  
+  #### Angaben für PopupLight  
+  * `minValueBrightness` :  legt den Startwert für den Slider Helligkeit fest
+  * `maxValueBrightness` :  legt den Endwert für den Slider Helligkeit fest
+  * `minValueColorTemp` :  legt den Startwert für den Slider Farbtemperatur fest
+  * `maxValueColorTemp` :  legt den Endwert für den Slider Farbtemperatur fest
+  
+#### Angabe für Rolladen (PopupShutter)
+* `secondRow` : gehört zur popupPage Shutter (Text für die zweite Zeile)  
+* `minValueLevel` : definiert die kleinste Position (Down)
+* `maxValueLevel` : definiert die größte Position (Up)
+* `minValueTilt` :  definiert die - kleinste Lamellenposition-Stellung
+* `maxValueTilt` :  definiert die - größte Lamellenposition-Stellung  
+  
+#### Angaben für Navigation und Subpages:  
+* `navigate` :  Ersetzt `id` und wird mit `true` gesetzt und benötigt den Parameter **targetPage**. Öffnet eine Subpage
+* `targetPage` :  Zielseite die geöffnet wird, wenn man eine in navigate definierte SubPage öffnen will  
+  
+#### **CardChart** spezifische Angabe:  
+* `yAxis` :  name der y-Achse
+* `yAxisTicks` :  Werte-Skala der yAchse Wird in `[``, ``, ``]` gefasst und enthält eine kommaseparierte Liste an Werten
+* `onColor` : Farbe der Balken
+  
+#### **CardAlarm** spezifische Angabe:  
+* `autoCreateALias` :  NSPanel-Script erstellt die Datenpunkte unter 0_userdata.0 und alias.0 automatisch, wenn Wert = `true`
+  
+#### **CardUnlock** spezifische Angabe:  
+* `autoCreateALias` :  NSPanel-Script erstellt die Datenpunkte unter 0_userdata.0 und alias.0 automatisch, wenn Wert = `true`
+  
+#### **CardQR** spezifische Angabe:  
+* `hidePassword` :  versteckt das WLAN Passwort auf der **PageQR**
+* `autoCreateALias` :  NSPanel-Script erstellt die Datenpunkte unter 0_userdata.0 und alias.0 automatisch, wenn Wert = `true`
+  
+#### **CardMedia** spezifische Konfiguration:
+* `adapterPlayerInstance` :  legt die Adapter-Instanz für die Adapter alexa2, spotify-premium, sonos, squeezeboxrpc, chromecast oder volumio fest
+* `mediaDevice` :  bei alexa2 die Seriennummer des Echos, bei sonos die IP, bei squeezeboxrpc der erstellte Devicename
+* `speakerList` :  bei alexa2 schaltbare Device-Namen, bei spotify-premium auswählbare Device-Namen
+* `playList` :  nur für alexa2 und spotify-premium
+* `equalizerList` :  kann verwendet werden, wenn Das Device (z.B. Amazon Echo oder Sonos HTTP API) und der Adapter des Devices eine Equalizer-Funktionalität bereit stellt
+* `repeatList` : `['off','context','track']` bei spotify-premium Instanz
+* `colorMediaIcon` :  Farbe für Player-Icon
+* `colorMediaArtist` :  Farbe für Song-Interpreten
+* `colorMediaTitle` :  Farbe für Song-Titel (Track)
+* `crossfade` : Ersetzt die Seek-Funktion im Logo des Sonos-Players
+* `alwaysOnDisplay` : Lässt den Media-Player geöffnet, bis eine weitere Seite navigiert wird
+* `autoCreateALias` :  NSPanel-Script erstellt den Alias automatisch unter **alias.0** , wenn Wert = `true`
+  
+#### **CardThermo** spezifische Konfiguration:  
+* `stepValue` :  Schrittweite für die Veränderung der Solltemperatur. Wird mit zusätzlich `minValue` und `maxValue` konfiguriert
+* `iconArray` :  Wenn die Standard Icon im unteren Teil der PageThermo ersetzt werden sollen. Schreibweise wie bei `modeList`  
+  
+  #### Angaben für PopupThermo  
+   * `popupThermoMode1` :  Popup, falls definiert, wird mit Hilfe der 3 Punkte unter der Setpoint-Temperaturein Popup (oberste Zeile) eingeblendet, welches Werte zur Steuerung von zusätzlichen Zuständen annehmen kann
+   * `popupThermoMode2` : Popup, falls definiert, wird mit Hilfe der 3 Punkte unter der Setpoint-Temperaturein Popup (mittlere Zeile) eingeblendet, welches Werte zur Steuerung von zusätzlichen Zuständen annehmen kann 
+   * `popupThermoMode3` :  Popup, falls definiert, wird mit Hilfe der 3 Punkte unter der Setpoint-Temperaturein Popup (unterste Zeile) eingeblendet, welches Werte zur Steuerung von zusätzlichen Zuständen annehmen kann
+   * `popUpThermoName` :  Überschriften-Liste (Array) der in dem cardThermo
+   * `setThermoAlias` :  ALIAS Liste (Array) welches die gewählten Zustände zurückgibt (numerisch)
+  
+* `icon` : definiert das Icon des Popup-Fensters
+* `setThermoDestTemp2` : mit einem zusätzlichen ALIAS-Datenpunkt (ACTUAL2) kann eine 2. Setpoint-Temperatur visualisiert werden.  
+  
+## Basisseite mit PageItem
+  
+Wenn man nun ein oder je nach gewähltem Page Type mehrere `PageItems` aufgebaut hat und diese dem Punkte `items : []` hinzugefügt hat, erhält man eine Seite mit - nennen wir es etwas sichtbares.  
+```typescript  
+let name: PageType =  
+{
+    'type': 'cardType',
+    'heading': 'Seiten Überschrift',
+    'useColor': true,
+    'items': [
+        { id: 'alias.0.NSPanel_1.Luftreiniger', name: 'Luftreiniger', icon: 'power', icon2: 'power',offColor: MSRed, onColor: MSGreen},
+    ]
+}; 
+```  
+Wir haben weiter oben ja den Test mit der Basisseite gemacht, welche uns eine leere Seite auf dem NSPanel dargestellt hat. Nun, mit einem `PageItem` erhält man eine Anzeige.  
+  
+> Testet Eure `PageItems` Eintrag für Eintrag. Dies macht es bei der eventuellen Fehlersuche einfacher.
+  
+Bedient Euch gerne an den nachfolgend aufgelisteten Beispielen aus unserer Entwicklung. Mit den vorgefertigten `PageItem` aus den Beispielen habt Ihr es mit unter einfacher eure eigenen Seiten zu bauen. Mit der Zeit wird es dann immer mehr an eigenem, was man den Pages des NSPanels hinzufügt.
+  
+***  
+  
+
 
 ---
