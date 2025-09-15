@@ -48,7 +48,7 @@ Es gibt in dem Script drei Bereiche:
 Die Konfiguration der Seiten gleich fast der wie im Panel-Script. Es gibt ein paar wichtige Punkte die sich von dem Panel_Script unterscheiden.  
 - Jede Seite braucht die Eigenschaft `uniqueName` -> Das ist ein eindeutiger Name für die Seite.   
 - Die Hauptseite muß als `uniqueName` **main** haben  
-- `next`, `prev`, `home`, `parent` müssen Strings sein, die auf einen der `uniqueName` verweist.
+- `next`, `prev`, `home`, `parent` müssen **Strings** sein, die auf einen der `uniqueName` verweist.
 - Seiten die in `pages` eingetragen werden, werden im Kreis miteinander verlinkt, alle anderen Seiten die verwendet werden sollen müssen in `subPages` aufgeführt sein. 
 - Die erste Zeile hat sich auch etwas geändert. Aus `let main: Pagetype ={` wird `const main: ScriptConfig.PageGrid = {` Die Page hinter `ScriptConfig` gleicht dem type `cardxxx`. Hier im Beispiel PageGrid = cardGrid.  
 - `button1` und `button2` ***haben eine neue Konfiguration*** mehr dazu [hier](#hardwarebutton-config)
@@ -81,6 +81,51 @@ Hier eine Subpage
         ]
     };
 ```  
+  
+* `const NameDerSeite:` -> Das Wort _NameDerSeite_ ist hier ein Platzhalter. Man gibt der Seite hier einen eindeutigen Namen, allerdings bitte ohne Leerzeichen bei mehreren Worten und vermeide Sonderzeichen.  
+* `'type':` -> Der Typ der Seite, wie zuvor schon beschrieben. PageType und type haben immer den gleichen Postfix. Bei type ist es aber CardType statt PageType. Folglich haben wir hier in Hochkomma eingefasst 'cardEntities' oder 'cardGrid', etc.  
+* `'heading':` -> Der Seitenname oder auch Überschrift, der auf der Seite auf dem NSPanel oben in der Mitte dargestellt wird. Er ist in Hochkommas zu fassen.   
+* `'items':` ->  Hier wird der eigentliche Inhalt der Seite eingetragen. Pro dazustellendem Element erfasst man hier ein sogenanntes `PageItem` welches dann die darzustellenden Parameter erhält.  
+
+---  
+## Optionale Parameter  
+
+        useColor?: boolean;
+        subPage?: boolean;
+        parent?: string;
+        parentIcon?: string;
+        parentIconColor?: RGB;
+        prev?: string;
+        prevIcon?: string;
+        prevIconColor?: RGB;
+        next?: string;
+        nextIcon?: string;
+        nextIconColor?: RGB;
+        home?: string;
+        homeIcon?: string;
+        homeIconColor?: RGB;
+        hiddenByTrigger?: boolean;
+        alwaysOnDisplay?: boolean;
+
+Bevor wir aber zur Erstellung der **PageItem** kommen, noch optionale Parameter, die man hier setzen kann:  
+* `'subPage':` -> Wird, sofern man mit Unterseite arbeiten möchte, auf `true` gesetzt. Die Seite muss dann / nur im Bereich `subPages` eingetragen werden.    
+* `next, prev, home, parent:` -> Wird `'subPage': true` definiert, dann kann man mit **next, prev, home, parent, parent** den Namen der der Seite definieren für die Navigation. Dies hat Auswirkung auf die Steuerung und die Blätterpfeile oben auf der Seite.  
+* `nexticon, nexticoncolor, usw.` -> damit könnne die Icon für die Navigation bzw die Farbe der Icon angepasst werden. Standard sind sie Weiss und Pfeile, `home` zeigt ein Haus als Iocn.
+* `'hiddenByTrigger':` -> Wird optional definiert um Top-Level-Seiten (Level 0) mit Hilfe des boolschen Datenpunktes (true/false) `nspanel-lovelace-ui.0.panels.XX_XX_XX_XX_XX.cmd.hideCards` zur Laufzeit auszublenden. Bei `subPage`-Seiten (Level 1-n) wird die Subpage zur Laufzeit nicht ausgeblendet, jedoch der Menüpunkt zum nächsthöheren Level deaktiviert. HideCards können auch über die Serviceseiten im Panel aktiviert werden.
+* `alwaysOnDisplay` -> Damit bleibt die Seite permanent sichtbar und springt nicht in den Screensaver zurück. Um in den Screensaver zu kommen muss man eine Seite wählen, die diesen Parameter nicht besitzt.   
+
+## weitere Parameter für die Navigation auf der Seite  
+
+Wenn mehr PageItems auf der Seite definiert sind als angezeigt werden können, kann man durch die Seite blättern. Dafür gibt es mehere Optionen und Einschränkungen. 
+* **in den Seiten der Entities** -> cardEntities und cardSchedule erfolgt das Blättern über den rechten oberen Pfeil, der solange nach unten zeigt, wie es Einträge gibt. Auf der letzten Seite wechselt der Pfeil in die Richtung `rechts`.  
+* **bei Seiten mit Griditems** -> alle cardGrid, cradThermo2, cardMedia welche selbstdefinierte PageItems aufnehmen können. Für diese Seiten gibt es den Paramter `scrollPresentation` **classic** oder **arrow**  
+    * **classic** blättert die Seiten genau so wie bei den Entities mit dem Pfeil rechts oben.
+    * **arrow** erzeugt in der Seite auf dem letzten Platz einen Pfeil, durch klick auf diesem wird geblättert. Der Pfeil oben rechts für die Navigation bleibt in seiner Funktion bestehen, womit man damit ohne durch die ganze Seite zu blätten auf die nächste Seite kommt.  
+  
+Zusätzlich gibt es das **automatische Blättern**. Dabei muss der Parameter `scrollPresentation` auf **auto** gesetzt werden und der Parameter `srollAutoTiming` kann mit einen Wert in Sekunden angegeben werden, Standard sind 15sek.  
+
+---  
+
 Dann gibt es noch die Standard Seiten PageQR, PageChart, PagePower und PageAlarm. Sie haben eine einfache Config, da sie in der WebUI des Adapter konfiguriert werden. Der `uniqueName` muss dabei dem in der Adapter-config entsprechen. Bei der PageChart muss zum `uniqueName` auch der card`type` passen.  Mehr zu diesen Thema in den [speziellen Wiki Seiten.](Pages)
 ```typescript
     const wlandaten: ScriptConfig.PageQR = {
@@ -378,6 +423,70 @@ export const config: Config = {
 das Skript neu starten und dann auf dem NSPanel schauen, ob die neue Seite (ohne Inhalt) schon angezeigt wird.  
   
 ## Optionale Parameter  
+```typescript
+        uniqueName: string;
+        heading: string;
+        items: PageItem[];
+        useColor?: boolean;
+        subPage?: boolean;
+        parent?: string;
+        parentIcon?: string;
+        parentIconColor?: RGB;
+        prev?: string;
+        prevIcon?: string;
+        prevIconColor?: RGB;
+        next?: string;
+        nextIcon?: string;
+        nextIconColor?: RGB;
+        home?: string;
+        homeIcon?: string;
+        homeIconColor?: RGB;
+        hiddenByTrigger?: boolean;
+        alwaysOnDisplay?: boolean;
+
+type PageMenuBaseConfig = {
+        /**
+         * Defines how many items are scrolled at once.
+         * - `"page"`: Scroll by a full page (all visible items).
+         * - `"half"`: Scroll by half a page (only supported by certain card types).
+         */
+        scrollType?: 'page' | 'half';
+
+        /**
+         * Filters which items are shown.
+         * - `"true"`: Show only items whose primary entity resolves to `true`.
+         * - `"false"`: Show only items whose primary entity resolves to `false`.
+         * - `number`: Show only items matching the given numeric filter value.
+         */
+        filterType?: 'true' | 'false' | number;
+    } & (
+            /**
+             * Standard scroll presentations.
+             * - `"classic"`: Windowed paging with optional `"half"`/`"page"` stride.
+             * - `"arrow"`: Fixed number of slots, last slot can show a paging arrow.
+             * Defaults to `"classic"`.
+             */
+            {scrollPresentation?: 'classic' | 'arrow'}
+
+            | {
+                /**
+                 * Special mode that behaves like `"classic"`,
+                 * including `"half"`/`"page"` support.  
+                 * Pages automatically advance after a fixed interval.
+                 */
+                scrollPresentation: 'auto';
+
+                /**
+                 * Interval (in seconds) to automatically advance to the next page.  
+                 * Always required in `"auto"` mode.  
+                 * Defaults to `15` seconds if not specified.
+                 */
+                scrollAutoTiming: number;
+            }
+        );
+```
+  
+
 Bevor wir aber zur Erstellung der **PageItem** kommen, noch optionale Parameter, die man hier setzen kann:  
 * `'subPage':` -> Wird, sofern man mit Unterseite arbeiten möchte, auf `true` gesetzt. Die Seite muss dann / nur im Bereich `subPages` eingetragen werden.    
 * `'parent':` -> Wird `'subPage': true` definiert, dann kann man mit **parent** den Namen der höher gelegenen Seite definieren. Dies hat Auswirkung auf die Steuerung und die Blätterpfeile oben auf der Seite.  
