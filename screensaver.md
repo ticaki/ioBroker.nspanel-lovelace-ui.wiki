@@ -31,6 +31,7 @@ Der Screensaver ist die Ansicht, die auf dem NSPanel angezeigt wird, wenn es nic
   - [leftScreensaverEntity](#leftscreensaverentity)
   - [alternateScreensaverEntity](#alternatescreensaverentity)
   - [mrIcon1/2ScreensaverEntity](#mricon1screensaverentity--mricon2screensaverentity)
+  - [Screensaver-Notifications](#screensaver-notifications)
 
 </td>
 <td width="50%">
@@ -440,6 +441,106 @@ mrIcon2ScreensaverEntity: {
 }
 ```
 
+### Screensaver-Notifications
+
+#### Überblick
+Es gibt verschiedene Möglichkeiten, auf dem Screensaver eine Überschrift mit Text anzuzeigen.  
+Die folgenden beiden Varianten sind **gleichwertig** und überschreiben sich gegenseitig.  
+Zusätzlich überschreiben sie auch die weiter unten beschriebene neue Möglichkeit.
+
+Beispielfoto unten
+
+---
+
+#### Variante 1: Über Datenpunkte
+
+**Verwendete Datenpunkte:**
+
+```ts
+.cmd.screenSaver.headingNotification
+.cmd.screenSaver.textNotification
+.cmd.screenSaver.activateNotification
+```
+
+- `heading`: Überschrift  
+- `text`: Text darunter  
+- `activate`: Anzeige ein- oder ausschalten  
+
+Die Notification wird so lange eingeblendet, wie `activate = true` ist.
+
+---
+
+#### Variante 2: Über den Skriptadapter
+
+Notifications können auch per `sendTo()` an den Screensaver gesendet werden.  
+Wichtig: Der Parameter **panel** wurde in **topic** umbenannt (Breaking Change).
+
+```ts
+sendTo('nspanel-lovelace-ui.0', 'screensaverNotify', {
+    topic: 'nspanel/ns_panel6', // vorher 'panel'
+    heading: 'Testüberschrift',
+    text: 'Testtext Testtext Testtext Testtext',
+    enabled: false,
+})
+```
+
+- `enabled` entspricht `activate`:  
+  - `true` → Anzeige aktiv  
+  - `false` → Anzeige deaktiviert  
+
+---
+
+#### Neue Möglichkeit: Mehrere Notifications mit Bedingungen
+
+Neu hinzugekommen ist die Option, mehrere Notifications zu definieren und diese abhängig von Bedingungen anzuzeigen.  
+Dazu wird im Skript ein Array angelegt:
+
+```ts
+notifyScreensaverEntity: [],
+```
+
+##### Beispiel
+
+```ts
+notifyScreensaverEntity: [
+    { // sichtbar, wenn State true ist (überschreibt vorherige)
+        type: 'script',
+        Enabled: '0_userdata.0.NotityficationTest',
+        Headline: 'test2',
+        Text: 'text2',
+        Priority: 2
+    },
+    { // sichtbar, wenn Zahl > 9 (überschreibt alle vorherigen)
+        type: 'script',
+        HeadlinePrefix: 'Hohe Zahl: ',
+        Headline: '0_userdata.0.number',
+        TextPrefix: 'Im Datenpunkt steht die Zahl ',
+        Text: '0_userdata.0.number',
+        TextSuffix: '. Bis dahin kannst du nicht zählen. Frag deine Mama!',
+        Enabled: '0_userdata.0.number',
+        VisibleCondition: 'val > 9',
+        Priority: 1
+    }
+],
+```
+
+---
+
+#### Hinweise
+
+- Alle Eigenschaften wie **Headline** und **Text** können Datenpunkte sein.  
+- **Enabled**: Datenpunkt, der auf `true` oder `false` geprüft wird. Es können auch mehrere Datenpunkte als Array [string,string,...] angegeben werden. 
+- **VisibleCondition**: Ermöglicht direkte Bedingungen, ohne extra Alias erstellen zu müssen.  
+- **HeadlineIcon**: Fügt ein Icon vor dem Headline-Text ein und kann als Datenpunkt übergeben werden.
+
+---
+
+#### Beispielanzeige
+
+So sieht es aus, wenn die Zahl **10** ist:  
+  
+ <img alt='screensaverNotify' src='./Pictures/screensaver/screensaverNotify.png' width='50%'> 
+  
 ## Script-Konfiguration Parameter
 
 ### Basis-Parameter
