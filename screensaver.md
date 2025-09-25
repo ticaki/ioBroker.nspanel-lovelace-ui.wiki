@@ -73,7 +73,7 @@ Der Screensaver hat verschiedene Modi mit unterschiedlichen Layouts:
 
 ## 1 Advanced Mode Standard  
   
-<img alt='screensaverAdv' src='../Pictures/screensaver/screensaverAdv.png'>  
+<img alt='screensaverAdv' src='./Pictures/screensaver/screensaverAdv.png'>  
 
 - **Favorit-Bereich** (1 Element): Hauptbereich für wichtige Informationen (meist Wetter)
 - **Left-Bereich** (3 Elemente): Linker Bereich für detaillierte Informationen
@@ -83,7 +83,7 @@ Der Screensaver hat verschiedene Modi mit unterschiedlichen Layouts:
 
 ## 2 Alternate Mode  
   
-<img alt='screensaverAlt' src='../Pictures/screensaver/screensaverAlt.png'>  
+<img alt='screensaverAlt' src='./Pictures/screensaver/screensaverAlt.png'>  
     
 - **Favorit-Bereich** (1 Element): Hauptbereich für wichtige Informationen
 - **Alternate-Bereich** (1 Element): Alternative Ansicht für den Hauptbereich
@@ -92,7 +92,7 @@ Der Screensaver hat verschiedene Modi mit unterschiedlichen Layouts:
 
 ## 3 Standard Mode  
   
-<img alt='screensaverStd' src='../Pictures/screensaver/screensaverStd.png'>  
+<img alt='screensaverStd' src='./Pictures/screensaver/screensaverStd.png'>  
     
 - **Favorit-Bereich** (1 Element): Hauptbereich für wichtige Informationen  
 - **Bottom-Bereich** (4 Elemente): Erweiterte untere Informationsleiste
@@ -100,7 +100,7 @@ Der Screensaver hat verschiedene Modi mit unterschiedlichen Layouts:
 
 ## 4. Easy View Mode  
   
-<img alt='screensaverEsay' src='../Pictures/screensaver/screensaverEasy.png' width='70%'>  
+<img alt='screensaverEsay' src='./Pictures/screensaver/screensaverEasy.png' width='70%'>  
   
 - **Bottom-Bereich** (3 Elemente): Extra große Schrift für bessere Lesbarkeit
 - **Keine Icons oder Texte**: Vereinfachte Darstellung ohne komplexe Elemente
