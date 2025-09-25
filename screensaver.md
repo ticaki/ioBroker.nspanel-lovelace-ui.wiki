@@ -109,57 +109,6 @@ Der Screensaver hat verschiedene Modi mit unterschiedlichen Layouts:
 
 ## Bereiche im Detail
 
-## MR-Icons (Relay-Symbole)
-
-Die MR-Icons sind **ausschließlich Anzeigeelemente** im oberen Bereich des Screensavers zur Visualisierung von Status-Informationen. Sie sind in allen Screensaver-Modi außer Easy View verfügbar.
-
-### Eigenschaften der MR-Icons:
-- **Reine Statusanzeige**: Icons zeigen nur den aktuellen Zustand an und haben **keine steuernde Funktion**
-- **Hardware-Tasten**: Die physischen Tasten unterhalb des Displays können unabhängig konfiguriert werden
-- **Visueller Status**: Farbwechsel basierend auf Ein/Aus-Zustand der verknüpften States
-- **Flexible Anbindung**: Können mit beliebigen ioBroker-States verbunden werden (nicht nur NSPanel-Relays)
-- **Konfigurierbare Icons**: Verschiedene Symbole je nach Anwendung (Licht, Steckdose, etc.)
-- **Erweiterte Darstellung**: Zusätzlicher Wert für Statusanzeigen möglich
-- **Detach-Funktion**: Icons können vollständig unabhängig von den Hardware-Tasten konfiguriert werden
-
-### Funktionsweise:
-- **Anzeige**: Die Icons im oberen Displaybereich zeigen nur den aktuellen Status der verknüpften States
-- **Hardware-Tasten**: Die Tasten unterhalb des Displays sind separate Steuerelemente
-- **Konfiguration**: Die Icon-Konfiguration betrifft nur die visuelle Darstellung, nicht die Tastenfunktion
-
-### MR-Icon Bereiche:
-- **mrIcon1ScreensaverEntity**: Linkes Relay-Symbol
-- **mrIcon2ScreensaverEntity**: Rechtes Relay-Symbol
-
-### Beispiel-Konfiguration für MR-Icons:
-
-```typescript
-// Direkte Relay-Steuerung
-mrIcon1ScreensaverEntity: {
-    type: 'script',
-    ScreensaverEntity: 'Relay.1',
-    ScreensaverEntityIconOn: 'lightbulb-on',
-    ScreensaverEntityIconOff: 'lightbulb-off',
-    ScreensaverEntityText: 'Licht',
-    ScreensaverEntityIconColor: {
-        val_min: 0,
-        val_max: 1,
-        val_best: 1
-    }
-}
-
-// Externe Geräte-Steuerung mit Statuswert
-mrIcon2ScreensaverEntity: {
-    type: 'script',
-    ScreensaverEntity: 'hue.0.Wohnzimmer.Lampe.on',
-    ScreensaverEntityValue: 'hue.0.Wohnzimmer.Lampe.level',
-    ScreensaverEntityIconOn: 'ceiling-light',
-    ScreensaverEntityIconOff: 'ceiling-light-outline',
-    ScreensaverEntityText: 'Dimmer',
-    ScreensaverEntityUnitText: '%'
-}
-```
-
 ## Wisch-Gesten (Swipe)
 
 **Wichtiger Hinweis**: Wisch-Gesten (Swipe) wechseln NICHT zwischen verschiedenen Ansichten, sondern geben die Gestenerkennung in einen Datenpunkt aus. Dies ermöglicht es, benutzerdefinierte Aktionen auf Wischbewegungen zu programmieren.
@@ -417,38 +366,66 @@ leftScreensaverEntity: [
 
 **Typ**: Objekt (nicht Array)
 
-**Beispiele**:
+### Beispiel-Konfiguration für MR-Icons:
 
 ```typescript
+// Direkte Relay-Verküpfung
 mrIcon1ScreensaverEntity: {
     type: 'script',
     ScreensaverEntity: 'Relay.1',
-    ScreensaverEntityIconOn: 'lightbulb',
-    ScreensaverEntityIconOff: 'lightbulb-outline',
-    ScreensaverEntityOnColor: On,      // Empfohlene gelbe An-Farbe (siehe Abschnitt [Farbkonstanten](#farbkonstanten) für Definition)
-    ScreensaverEntityOffColor: HMIOff  // Blaue Aus-Farbe
-},
+    ScreensaverEntityIconOn: 'lightbulb-on',
+    ScreensaverEntityIconOff: 'lightbulb-off',
+    ScreensaverEntityText: 'Licht',
+    ScreensaverEntityIconColor: {
+        val_min: 0,
+        val_max: 1,
+        val_best: 1
+    }
+}
 
+// Externe Geräte-Steuerung mit Statuswert
 mrIcon2ScreensaverEntity: {
     type: 'script',
-    ScreensaverEntity: 'alias.0.Beleuchtung.Flur',
+    ScreensaverEntity: 'hue.0.Wohnzimmer.Lampe.on',
+    ScreensaverEntityValue: 'hue.0.Wohnzimmer.Lampe.level',
     ScreensaverEntityIconOn: 'ceiling-light',
-    ScreensaverEntityValue: 'alias.0.Beleuchtung.Flur.Helligkeit',
-    ScreensaverEntityValueUnit: '%',
-    ScreensaverEntityValueDecimalPlace: 0,
-    ScreensaverEntityOnColor: Yellow,  // Gelbe Farbe für helle Beleuchtung
-    ScreensaverEntityOffColor: HMIOff  // Standard Aus-Farbe
+    ScreensaverEntityIconOff: 'ceiling-light-outline',
+    ScreensaverEntityText: 'Dimmer',
+    ScreensaverEntityUnitText: '%'
 }
 ```
 
-### Screensaver-Notifications
 
-#### Überblick
+Die MR-Icons sind **ausschließlich Anzeigeelemente** im oberen / unteren Bereich des Screensavers zur Visualisierung von Status-Informationen. Sie sind in allen Screensaver-Modi außer Easy View verfügbar.
+
+### Eigenschaften der MR-Icons:
+- **Reine Statusanzeige**: Icons zeigen nur den aktuellen Zustand an und haben **keine steuernde Funktion**
+- **Hardware-Tasten**: Die physischen Tasten unterhalb des Displays können unabhängig konfiguriert werden, dazu hier mehr
+- **Visueller Status**: Farbwechsel basierend auf Ein/Aus-Zustand der verknüpften States
+- **Flexible Anbindung**: Können mit beliebigen ioBroker-States verbunden werden (nicht nur NSPanel-Relays)
+- **Konfigurierbare Icons**: Verschiedene Symbole je nach Anwendung (Licht, Steckdose, etc.)
+- **Erweiterte Darstellung**: Zusätzlicher Wert für Statusanzeigen möglich
+- **Detach-Funktion**: Icons können vollständig unabhängig von den Hardware-Tasten konfiguriert werden
+
+### Funktionsweise:
+- **Anzeige**: Die Icons zeigen nur den aktuellen Status der verknüpften States
+- **Hardware-Tasten**: Die Tasten unterhalb des Displays sind separate Steuerelemente
+- **Konfiguration**: Die Icon-Konfiguration betrifft nur die visuelle Darstellung, nicht die Tastenfunktion
+
+### MR-Icon Bereiche:
+- **mrIcon1ScreensaverEntity**: Linkes Symbol
+- **mrIcon2ScreensaverEntity**: Rechtes Symbol
+---
+
+
+## Screensaver-Notifications
+
+### Überblick
 Es gibt verschiedene Möglichkeiten, auf dem Screensaver eine Überschrift mit Text anzuzeigen.  
 Die folgenden beiden Varianten sind **gleichwertig** und überschreiben sich gegenseitig.  
 Zusätzlich überschreiben sie auch die weiter unten beschriebene neue Möglichkeit.
 
-Beispielfoto unten
+[Beispielfoto unten](#beispielanzeige)
 
 ---
 
@@ -490,7 +467,7 @@ sendTo('nspanel-lovelace-ui.0', 'screensaverNotify', {
 
 ---
 
-#### Neue Möglichkeit: Mehrere Notifications mit Bedingungen
+### Neue Möglichkeit: Mehrere Notifications mit Bedingungen
 
 Neu hinzugekommen ist die Option, mehrere Notifications zu definieren und diese abhängig von Bedingungen anzuzeigen.  
 Dazu wird im Skript ein Array angelegt:
@@ -526,7 +503,7 @@ notifyScreensaverEntity: [
 
 ---
 
-#### Hinweise
+### Hinweise
 
 - Alle Eigenschaften wie **Headline** und **Text** können Datenpunkte sein.  
 - **Enabled**: Datenpunkt, der auf `true` oder `false` geprüft wird. Es können auch mehrere Datenpunkte als Array [string,string,...] angegeben werden. 
@@ -539,7 +516,10 @@ notifyScreensaverEntity: [
 
 So sieht es aus, wenn die Zahl **10** ist:  
   
- <img alt='screensaverNotify' src='./Pictures/screensaver/screensaverNotify.png' width='50%'> 
+ <img alt='screensaverNotify' src='./Pictures/screensaver/screensaverNotify.png' width='50%'>  
+ 
+ ---
+
   
 ## Script-Konfiguration Parameter
 
