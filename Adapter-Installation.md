@@ -1,6 +1,7 @@
 ## Grundeinstellung (MQTT)
 Im Tab `General` muss der MQTT eingestellt und die Pin für die Serviceseiten vergeben werden.  
 
+  - **WICHTIG** sollte das Panel schon einmal mit einem anderen Host verbunden gewesen sein, müsst ihr auf der Tasmotakonsole `reset 4` eingeben, damit die alte Verbindung vergessen wird. Sonst gibt es Probleme mit der Kopplung.  
   - Bei der Nutzung des internen MQTT Server (**vom Adapter**), ist es möglich, über den Button die Daten automatisch ausfüllen zu lassen. Diese Funktion sucht auch einen freien Port, damit es nicht zu Problemen  mit anderen Adapter kommt. (z.B. Shelly, Sonoff). Es werden **alle** MQTT-Einstellungen in Tasmota überschrieben und an den **Adater-MQTT-Server** angepasst.  
   - Bei Nutzung eines externen MQTT-Servers (mosquitto oder MQTT-Adapter) sind die Felder unten entsprechend selbst auszufüllen.  
     - IP zum externen MQTT-Server -> Beim MQTT-Adapter ist die IP vom iobroker einzutragen.  
