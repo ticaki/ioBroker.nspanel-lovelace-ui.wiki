@@ -1,11 +1,11 @@
-![Panel eu_us mit logo](<Pictures/Panel eu_us mit logo.png>)  
-![SOnOFFLogo](Pictures/SOnOffLogo.png)   
+![Panel eu_us mit logo](<../Pictures/Panel eu_us mit logo.png>)  
+![SOnOFFLogo](../Pictures/SOnOffLogo.png)   
 # [Adapter - Home](Home)  
 ## TFT Release: v5.0.0  
 [![tftrelase](https://img.shields.io/github/release/ticaki/iobroker.nspanel-lovelace-ui.svg)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/tree/main/HMI)  Link funktioniert -> logo falsch
 ---
 ## Adapter Version  
-[![npm](https://img.shields.io/npm/v/iobroker.nspanel-lovelace-ui.svg)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/releases) ![Number of Installations](https://iobroker.live/badges/nspanel-lovelace-ui-installed.svg) ![Current version in stable repository](https://iobroker.live/badges/nspanel-lovelace-ui-stable.svg)  
+[![npm](https://img.shields.io/npm/v/iobroker.nspanel-lovelace-ui.svg)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/releases) ![Number of Installations](https://iobroker.live/badges/nspanel-lovelace-ui-installed.svg)
   
   
 **Einleitung**  
@@ -26,18 +26,19 @@
 **Konfiguratiosscript**
 - [Einleitung](ScriptConfig) iA
 - [Grundlagen Seitenerstellung](ScriptConfig#seiten-konfiguration)  
+- [Global Pages & Global Link](GlobalPages)
 - [PageItems erstellen](ScriptConfig#pageitems) iA  
 - [Screensaver](ScriptConfig#screensaver) iA  
 
 **Screensaver**  
-- [Einleitung](screensaver)  
+- [Einleitung](screensaver)   
 
 **Standard Pages**  
 - [Einleitung](Pages)  
 - [Page QR](PageQR)  
 - [Page Power](PagePower)  
 - [Page Chart](PageChart)
-- [Page Alarm](PageAlarm) iA  
+- [Page Alarm](PageAlarm) iA
 - [Page Media](PageMedia)   
 - [Page Thermo2](PageThermo2) 
   
@@ -45,10 +46,10 @@
 - [Developer Templates](Developer-Templates)  
 - [Developer News (Latest)](Developer-News-(Latest))
 - [Developer Readme](Developer-Readme)
-- [Alias Table](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/blob/main/ALIAS.md)
+- [Alias Table](ALIAS)
   
 **FAQ**  
 
 **Finde uns**  
-[![iobrokerLogo](Pictures/iobrokerLogo.png)](https://forum.iobroker.net/topic/80055/alphatest-nspanel-lovelace-ui-v0-1-1)  
+[![iobrokerLogo](../Pictures/iobrokerLogo.png)](https://forum.iobroker.net/topic/80055/alphatest-nspanel-lovelace-ui-v0-1-1)  
  
