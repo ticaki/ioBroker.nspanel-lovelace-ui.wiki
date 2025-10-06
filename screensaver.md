@@ -30,7 +30,7 @@ Der Screensaver ist die Ansicht, die auf dem NSPanel angezeigt wird, wenn es nic
   - [indicatorScreensaverEntity](#indicatorscreensaverentity)
   - [leftScreensaverEntity](#leftscreensaverentity)
   - [alternateScreensaverEntity](#alternatescreensaverentity)
-  - [mrIcon1/2ScreensaverEntity](#mricon1screensaverentity--mricon2screensaverentity)
+  - [mrIcon1/2ScreensaverEntity](#mricon1screensaverentity-und-mricon2screensaverentity)
   - [Screensaver-Notifications](#screensaver-notifications)
 
 </td>
@@ -396,7 +396,11 @@ mrIcon2ScreensaverEntity: {
 ```
 
 
-Die MR-Icons sind **ausschließlich Anzeigeelemente** im oberen / unteren Bereich des Screensavers zur Visualisierung von Status-Informationen. Sie sind in allen Screensaver-Modi außer Easy View verfügbar.
+Die MR-Icons sind **ausschließlich Anzeigeelemente** im oberen / unteren Bereich des Screensavers zur Visualisierung von Status-Informationen. Sie sind in allen Screensaver-Modi außer Easy View verfügbar. Zum ausblenden muss das jeweilige Icon auf null gesetzt werden.  
+```typescript
+mrIcon1ScreensaverEntity: null
+```  
+    
 
 ### Eigenschaften der MR-Icons:
 - **Reine Statusanzeige**: Icons zeigen nur den aktuellen Zustand an und haben **keine steuernde Funktion**
