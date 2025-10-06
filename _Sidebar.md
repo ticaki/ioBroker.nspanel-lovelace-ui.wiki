@@ -22,7 +22,7 @@
 - [Maintain](Maintain) iA  
 - [Navigation Overview](Navigation) iA  
 - [Developer](Developer) iA  
-- [User Farbthema](ColorTheme)
+- [User Farbthema](ColorThemes)
   
 **Konfiguratiosscript**
 - [Einleitung](ScriptConfig) iA
