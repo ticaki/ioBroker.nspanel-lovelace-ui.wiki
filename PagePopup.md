@@ -9,13 +9,15 @@ Es werden immer alle Datenpunkte übertragen:
 
 Erklärung zu den States ist unten zu finden - einzig `global` bedeutet an alle Panels senden
 
-`buttonLeft` hat `nächstes` als Standardfunktion (unendlicher Kreisverkehr) - wird automatische eingeblendet bei Bedarf
-`buttonMid` schließt nur die pagePopup.
-`buttonRight` hat `löschen` als Standardfunktion.
+- `buttonLeft` hat `nächstes` als Standardfunktion (unendlicher Kreisverkehr) - wird automatische eingeblendet bei Bedarf
+- `buttonMid` schließt nur die pagePopup.
+- `buttonRight` hat `löschen` als Standardfunktion.
 
-`buttonLeft` die `nächste` Funktion schließt global/lokal auch ein überblättertes information Popup
-`X` schließt auf dem Panel, wo es gedrückt wird, das Popup. Ein information Popup wird dabei entfernt. Ein acknowledge Popup wird nach 5 Minuten wieder eingeblendet.
-`buttonRight` schließt/löscht/bestätigt bei einem globalen Popup dieses für alle Panels.
+Wegen Übersicht geteilt
+
+-`buttonLeft` die `nächste` Funktion schließt global/lokal auch ein überblättertes information Popup
+- `X` schließt auf dem Panel, wo es gedrückt wird, das Popup. Ein information Popup wird dabei entfernt. Ein acknowledge Popup wird nach 5 Minuten wieder eingeblendet.
+-`buttonRight` schließt/löscht/bestätigt bei einem globalen Popup dieses für alle Panels.
 
 Buttonrückgabe States:
 Findet man nicht unter cmd :)
