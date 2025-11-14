@@ -1,7 +1,7 @@
 ![Panel eu_us mit logo](<../Pictures/Panel eu_us mit logo.png>)  
 ![SOnOFFLogo](../Pictures/SOnOffLogo.png)   
 # [Adapter - Home](Home)  
-## TFT Release: v5.0.0  
+## TFT Release: v5.0.2  
 [![tftrelase](https://img.shields.io/github/release/ticaki/iobroker.nspanel-lovelace-ui.svg)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/tree/main/HMI)  Link funktioniert -> logo falsch
 ---
 ## Adapter Version  
@@ -36,12 +36,14 @@
 
 **Standard Pages**  
 - [Einleitung](Pages)  
+- [Page Config](PageConfig)   
 - [Page QR](PageQR)  
 - [Page Power](PagePower)  
 - [Page Chart](PageChart)
-- [Page Alarm](PageAlarm) iA
+- [Page Alarm](PageAlarm)  
 - [Page Media](PageMedia)   
 - [Page Thermo2](PageThermo2) 
+- [Page PopupNotify](PagePopup)  
   
 **Developer**  
 - [Developer Templates](Developer-Templates)  
