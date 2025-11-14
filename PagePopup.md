@@ -48,7 +48,7 @@ type PagePopupDataDetails = {
              icon?: string;
              iconColor?: {r:number,g:number,b:number};
              alwaysOn?: boolean;
-             buzzer: boolean | string
+             buzzer?: boolean | string
          };
 
 const message: PagePopupDataDetails = {
