@@ -15,9 +15,9 @@ Erklärung zu den States ist unten zu finden - einzig `global` bedeutet an alle 
 
 Wegen Übersicht geteilt
 
--`buttonLeft` die `nächste` Funktion schließt global/lokal auch ein überblättertes information Popup
+- `buttonLeft` die `nächste` Funktion schließt global/lokal auch ein überblättertes information Popup
 - `X` schließt auf dem Panel, wo es gedrückt wird, das Popup. Ein information Popup wird dabei entfernt. Ein acknowledge Popup wird nach 5 Minuten wieder eingeblendet.
--`buttonRight` schließt/löscht/bestätigt bei einem globalen Popup dieses für alle Panels.
+- `buttonRight` schließt/löscht/bestätigt bei einem globalen Popup dieses für alle Panels.
 
 Buttonrückgabe States:
 Findet man nicht unter cmd :)
