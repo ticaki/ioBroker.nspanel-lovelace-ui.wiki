@@ -1,6 +1,7 @@
 
 Ab Adapter Version v0.8.0
 
+<img alt='pagePopup_cmd' src='Pictures/PagePopup/pagePopup_cmd.png'>  
 
 Es werden immer alle Datenpunkte übertragen:
 
@@ -18,6 +19,8 @@ Erklärung zu den States ist unten zu finden - einzig `global` bedeutet an alle 
 
 Buttonrückgabe States:
 Findet man nicht unter cmd :)
+<img alt='pagePopup_state' src='Pictures/PagePopup/pagePopup_state.png'>  
+
 Dort wird beim Drücken eines Buttons der entsprechende button mit der ID aktualisiert. Bei globalen Popups auch auf der globalen Ebene
 
 
