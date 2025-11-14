@@ -67,25 +67,25 @@ sendTo('nspanel-lovelace-ui.0', 'setPopupNotification', message)
 Popups sind grundsätzlich erstmal dauerhaft 
 buttonLeft - buttonMid - buttonRight wurde ja oben schon erklärt
 
-Global: Wenn kein Panel angegeben ist gilt alles als global auch das löschen.
+Global: Wenn kein Panel angegeben ist, gilt alles als global auch das löschen.
 
-**id**: zur Wiedererkennung - beliebige Zeichenkette - wenn leer werden alle gespeicherten Popups gelöscht
-**type**: information - wenn aufs X gedrückt wird oder auf den `buttonRight`/`buttonLeft` wird das gelöscht / acknowledge - drücken auf X startet wiedervorlage Timer (5 Minuten) drücken auf `buttonRight` löscht es.
-**priority**: 1: höchste Prio |  <= 0 löscht das popup mit der **id** <= -100 löscht die Popups die mit der **id** anfangen
-**panel**: leer oder nicht da -> popup ist global | mit Angabe nur das benannte Panel
-**alwaysOn**: das gleiche wie bei Seiten
+**id**: zur Wiedererkennung - beliebige Zeichenkette - wenn leer, werden alle gespeicherten Popups gelöscht
+**type**: 'information' - wenn aufs 'X' gedrückt wird oder auf den `buttonRight`/`buttonLeft` wird das Popup gelöscht / 'acknowledge' - drücken auf 'X' startet den Wiedervorlagetimer (5 Minuten), drücken auf `buttonRight` löscht es.
+**priority**: 1: höchste Prio oder  <= 0 löscht das Popup mit der **id** <= -100 löscht die Popups die mit der **id** anfangen
+**panel**: leer oder nicht da -> Popup ist global oder mit Angabe nur das benannte Panel
+**alwaysOn**: das gleiche Effekt wie bei Seiten
 **textSize**: unterschiedliche Textgrößen 0-5
 **buzzer**: true/false oder ein Tasmota Buzzer string. Wird 1 mal beim anzeigen ausgelöst.
 
-**text** - **headline** muß angegeben sein sonst steht im Panel **missing text/headline**
+**text** - **headline** muß angegeben sein, sonst steht im Panel **missing text/headline**
 
-**acknowledge** ohne Angabe von buttonRight bekommt nen 'Ok' button
+**acknowledge** ohne Angabe von buttonRight, wird ein 'Ok' Button eingeblendet
 
 ### Auswertungsstates für die Popups
 
 <img alt='pagePopup_state' src='Pictures/PagePopup/pagePopup_state.png'>  
 
-in **id** steht die ID die du hingeschickt ist - auf globaler ebene steht noch das panel davor also panel.id
+in **id** steht die ID der Medlung - auf globaler Ebene steht noch das Panel davor also panel.id
 lokal im panel steht nur die ID
 
 **global** wird nur von globalen popups beschrieben. lokal von allen die auf dem panel angezeigt werden.
