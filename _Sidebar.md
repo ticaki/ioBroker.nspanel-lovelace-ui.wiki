@@ -1,5 +1,6 @@
 <img alt='Panel eu_us mit logo' src='Pictures/Panel_mit_logo.png'>  
 <img alt='SonoffLogo' src='Pictures/SOnOffLogo.png'>  
+
 # [Adapter - Home](Home)  
 ## TFT Release: v5.0.2  
 [![tftrelase](https://img.shields.io/github/release/ticaki/iobroker.nspanel-lovelace-ui.svg)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/tree/main/HMI)  Link funktioniert -> logo falsch
