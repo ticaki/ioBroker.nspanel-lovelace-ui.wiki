@@ -14,12 +14,11 @@ Erklärung zu den States ist unten zu finden - einzig `global` bedeutet an alle 
 `buttonRight` hat `löschen` als Standardfunktion
 
 `buttonLeft` die `nächste` Funktion schließt global/lokal auch ein überblättertes information Popup
-`X` schließt auf dem Panel wo es gedrückt wird das popup. Ein information Popup wird dabei entfernt.
+`X` schließt auf dem Panel, wo es gedrückt wird, das Popup. Ein information Popup wird dabei entfernt. Ein acknowledge Popup wird nach 5 Minuten wieder eingeblendet.
 `buttonRight` schließt/löscht/bestätigt bei einem globalen Popup dieses für alle Panels.
 
 Buttonrückgabe States:
 Findet man nicht unter cmd :)
-<img alt='pagePopup_state' src='Pictures/PagePopup/pagePopup_state.png'>  
 
 Dort wird beim Drücken eines Buttons der entsprechende button mit der ID aktualisiert. Bei globalen Popups auch auf der globalen Ebene
 
@@ -73,26 +72,27 @@ sendTo('nspanel-lovelace-ui.0', 'setPopupNotification', message)
 Popups sind grundsätzlich erstmal dauerhaft 
 buttonLeft - buttonMid - buttonRight wurde ja oben schon erklärt
 
-Global: Wenn kein Panel angegeben ist gilt alles als global auch das löschen.
+Global: Wenn kein Panel angegeben ist gilt alles als global auch das löschen.s
 
 **id**: zur Wiedererkennung - beliebige Zeichenkette - wenn leer werden alle gespeicherten Popups gelöscht
-**type**: information - wenn aufs X gedrückt wird oder auf den `buttonRight`/`buttonLeft` wird das gelöscht / acknowledge - drücken auf X startet wiedervorlage Timer (5 Minuten) drücken auf `buttonRight` löscht es.
-**priority**: 1: höchste Prio |  <= 0 löscht das popup mit der **id** <= -100 löscht die Popups die mit der **id** anfangen
-**panel**: leer oder nicht da -> popup ist global | mit Angabe nur das benannte Panel
-**alwaysOn**: das gleiche wie bei Seiten
+**type**: information - wenn aufs 'X' gedrückt wird oder auf den `buttonRight`/`buttonLeft` wird das gelöscht / acknowledge - drücken auf 'X' startet die Wiedervorlage in 5 Minuten. Drücken auf `buttonRight` löscht es.
+**priority**: 1: höchste Prio |  <= 0 löscht das Popup mit der **id** <= -100 löscht die Popups die mit der **id** anfangen
+**panel**: leer oder nicht da -> Popup ist global | mit Angabe nur das benannte Panel
+**alwaysOn**: das gleiche wie bei Seiten, bei 'false' schlägt der Sceensavertimer zu
 **textSize**: unterschiedliche Textgrößen 0-5
 **buzzer**: true/false oder ein Tasmota Buzzer string. Wird 1 mal beim anzeigen ausgelöst.
 
 **text** - **headline** muß angegeben sein sonst steht im Panel **missing text/headline**
 
-**acknowledge** ohne Angabe von buttonRight wird umgetypt in **information**
+**acknowledge** ohne Angabe von buttonRight wird umgeschrieben in **information**
 
-das sind auswertungsstates für die popups
+das sind Auswertungsstates für die Popups
+
+<img alt='pagePopup_state' src='Pictures/PagePopup/pagePopup_state.png'>  
 
 
-
-in **id** steht die ID die du hingeschickt ist - auf globaler ebene steht noch das panel davor also panel.id
-lokal im panel steht nur die ID
+in **id** steht die ID die der Meldung - auf globaler Ebene steht noch das Panel davor, also panel.id
+lokal im Panel steht nur die ID der Meldung
 wenn yes oder no angeklickt wird, wird der entsprechende State mit der ID aktualisiert.
 
-**global** wird nur von globalen popups beschrieben. lokal von allen die auf dem panel angezeigt werden.
+**global** wird nur von globalen Popups beschrieben. lokal von allen die auf dem Panel angezeigt werden.
