@@ -69,17 +69,17 @@ buttonLeft - buttonMid - buttonRight wurde ja oben schon erklärt
 
 Global: Wenn kein Panel angegeben ist, gilt alles als global auch das löschen.
 
-**id**: zur Wiedererkennung - beliebige Zeichenkette - wenn leer, werden alle gespeicherten Popups gelöscht
-**type**: 'information' - wenn aufs 'X' gedrückt wird oder auf den `buttonRight`/`buttonLeft` wird das Popup gelöscht / 'acknowledge' - drücken auf 'X' startet den Wiedervorlagetimer (5 Minuten), drücken auf `buttonRight` löscht es.
-**priority**: 1: höchste Prio oder  <= 0 löscht das Popup mit der **id** <= -100 löscht die Popups die mit der **id** anfangen
-**panel**: leer oder nicht da -> Popup ist global oder mit Angabe nur das benannte Panel
-**alwaysOn**: das gleiche Effekt wie bei Seiten
-**textSize**: unterschiedliche Textgrößen 0-5
-**buzzer**: true/false oder ein Tasmota Buzzer string. Wird 1 mal beim anzeigen ausgelöst.
+- **id**: zur Wiedererkennung - beliebige Zeichenkette - wenn leer, werden alle gespeicherten Popups gelöscht
+- **type**: 'information' - wenn aufs 'X' gedrückt wird oder auf den `buttonRight`/`buttonLeft` wird das Popup gelöscht / 'acknowledge' - drücken auf 'X' startet den Wiedervorlagetimer (5 Minuten), drücken auf `buttonRight` löscht es.
+- **priority**: 1: höchste Prio oder  <= 0 löscht das Popup mit der **id** <= -100 löscht die Popups die mit der **id** anfangen
+- **panel**: leer oder nicht da -> Popup ist global oder mit Angabe nur das benannte Panel
+- **alwaysOn**: das gleiche Effekt wie bei Seiten
+- **textSize**: unterschiedliche Textgrößen 0-5
+- **buzzer**: true/false oder ein Tasmota Buzzer string. Wird 1 mal beim anzeigen ausgelöst.
 
-**text** - **headline** muß angegeben sein, sonst steht im Panel **missing text/headline**
+- **text** - **headline** muß angegeben sein, sonst steht im Panel **missing text/headline**
 
-**acknowledge** ohne Angabe von buttonRight, wird ein 'Ok' Button eingeblendet
+- **acknowledge** ohne Angabe von buttonRight, wird ein 'Ok' Button eingeblendet
 
 ### Auswertungsstates für die Popups
 
