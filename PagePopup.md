@@ -33,7 +33,7 @@ type PagePopupDataDetails = {
              id?: string;
              headline: string;
              text: string;
-             panel?: string;
+             panel?: string[];
              priority?: number;
              type?: 'information' | 'acknowledge';
              colorHeadline?: {r:number,g:number,b:number} | string;
@@ -67,12 +67,11 @@ sendTo('nspanel-lovelace-ui.0', 'setPopupNotification', message)
 Popups sind grundsätzlich erstmal dauerhaft 
 buttonLeft - buttonMid - buttonRight wurde ja oben schon erklärt
 
-Global: Wenn kein Panel angegeben ist, gilt alles als global auch das löschen.
-
 - **id**: zur Wiedererkennung - beliebige Zeichenkette - wenn leer, werden alle gespeicherten Popups gelöscht
 - **type**: 'information' - wenn aufs 'X' gedrückt wird oder auf den `buttonRight`/`buttonLeft` wird das Popup gelöscht / 'acknowledge' - drücken auf 'X' startet den Wiedervorlagetimer (5 Minuten), drücken auf `buttonRight` löscht es.
 - **priority**: 1: höchste Prio oder  <= 0 löscht das Popup mit der **id** <= -100 löscht die Popups die mit der **id** anfangen
-- **panel**: leer oder nicht da -> Popup ist global oder mit Angabe nur das benannte Panel
+- **panel**: leer oder nicht da -> Popup wird an alle Panel gesendet oder mit Angabe nur die benannten Panel
+- **global**: true -> Popup wird auf allen Panel gleich behandelt, false -> jedes Panel bearbeitet die Popup selbst  
 - **alwaysOn**: das gleiche Effekt wie bei Seiten
 - **textSize**: unterschiedliche Textgrößen 0-5
 - **buzzer**: true/false oder ein Tasmota Buzzer string. Wird 1 mal beim anzeigen ausgelöst.
@@ -85,10 +84,10 @@ Global: Wenn kein Panel angegeben ist, gilt alles als global auch das löschen.
 
 <img alt='pagePopup_state' src='Pictures/PagePopup/pagePopup_state.png'>  
 
-in **id** steht die ID der Medlung - auf globaler Ebene steht noch das Panel davor also panel.id
+in **id** steht die ID der Meldung - auf globaler Ebene steht noch das Panel davor also panel.id
 lokal im panel steht nur die ID
 
-**global** wird nur von globalen popups beschrieben. lokal von allen die auf dem panel angezeigt werden.
+**global** wird nur von globalen Popups beschrieben. lokal von allen die auf dem panel angezeigt werden.
 
 Beim Drücken eines Buttons wird der entsprechende Button mit der ID aktualisiert. Bei globalen Popups auch auf der globalen Ebene
 
