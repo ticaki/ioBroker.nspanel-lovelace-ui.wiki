@@ -39,7 +39,7 @@ Der Screensaver ist die Ansicht, die auf dem NSPanel angezeigt wird, wenn es nic
 **Erweiterte Konfiguration**
 - [Script-Konfiguration Parameter](#script-konfiguration-parameter)
 - [Verwendung von Farbkonstanten](#verwendung-von-farbkonstanten)
-- [IconScaleElement - Erweiterte Icon-Skalierung](#iconscaleelement---erweiterte-icon-skalierung)
+- [colorScale - Erweiterte Icon-Skalierung](#colorScale---erweiterte-icon-skalierung)
 
 **Templates und Text-Elemente**
 - [Template-Konfiguration](#template-konfiguration)
@@ -663,15 +663,15 @@ mrIcon1ScreensaverEntity: {
 
 Die Farbkonstanten werden am Ende des Beispielskripts definiert und sind in allen Konfigurationsbereichen verfügbar.
 
-## IconScaleElement - Erweiterte Icon-Skalierung
+## colorScale - Erweiterte Icon-Skalierung
 
-Das `iconScaleElement` ermöglicht eine erweiterte Konfiguration der Icon-Farbgebung mit verschiedenen Modi und Optionen:
+Das `colorScale` ermöglicht eine erweiterte Konfiguration der Icon-Farbgebung mit verschiedenen Modi und Optionen:
 
 #### Verfügbare Modi:
 
 **1. Standard-Modus (ohne mode-Parameter)**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 0,
     val_max: 100,
     val_best: 50    // Optional: Optimalwert für spezielle Hervorhebung
@@ -682,7 +682,7 @@ iconScaleElement: {
 
 **2. TriGrad-Modus (Dreifarbiger Farbverlauf)**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 0,
     val_max: 100,
     mode: 'triGrad'
@@ -697,7 +697,7 @@ iconScaleElement: {
 
 **Besonderheit mit val_best:**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 0,
     val_max: 100,
     val_best: 50,
@@ -712,7 +712,7 @@ iconScaleElement: {
 
 **3. TriGradAnchor-Modus (Dreifarbiger Farbverlauf mit Ankerpunkt)**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 0,
     val_max: 100,
     val_best: 50,
@@ -728,7 +728,7 @@ iconScaleElement: {
 
 **4. QuadriGradAnchor-Modus (Vierfarbiger Farbverlauf mit Ankerpunkt)**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: -10,
     val_max: 40,
     val_best: 22,
@@ -746,7 +746,7 @@ iconScaleElement: {
 
 **5. Mixed-Modus**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 0,
     val_max: 100,
     mode: 'mixed'
@@ -757,7 +757,7 @@ iconScaleElement: {
 
 **6. Hue-Modus**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 0,
     val_max: 360,
     mode: 'hue'
@@ -768,7 +768,7 @@ iconScaleElement: {
 
 **7. CIE-Modus**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 0,
     val_max: 1,
     mode: 'cie'
@@ -780,7 +780,7 @@ iconScaleElement: {
 #### Logarithmische Skalierung:
 
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 1,
     val_max: 1000,
     log10: 'max'    // 'min', 'max', oder 'center'
@@ -796,7 +796,7 @@ iconScaleElement: {
 
 **Temperatur-Anzeige:**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: -10,
     val_max: 35,
     val_best: 22,
@@ -806,7 +806,7 @@ iconScaleElement: {
 
 **Wind-Geschwindigkeit:**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 0,
     val_max: 120,
     mode: 'triGrad',
@@ -816,7 +816,7 @@ iconScaleElement: {
 
 **Batterie-Level:**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 10,
     val_max: 100,
     val_best: 80,
@@ -828,7 +828,7 @@ iconScaleElement: {
 
 **Luftfeuchtigkeit mit Optimalbereich (40-60%):**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 0,
     val_max: 100,
     val_best: 50,        // Optimum bei 50%
@@ -839,7 +839,7 @@ iconScaleElement: {
 
 **Stromverbrauch mit logarithmischer Skalierung:**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 1,
     val_max: 5000,
     mode: 'triGrad',
@@ -849,7 +849,7 @@ iconScaleElement: {
 
 **Komplexer Temperaturbereich mit präziser Gradation:**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: -20,
     val_max: 45,
     val_best: 21,        // Ideale Raumtemperatur
@@ -860,7 +860,7 @@ iconScaleElement: {
 
 **Internet-Geschwindigkeit mit Hue-Farbverlauf:**
 ```typescript
-iconScaleElement: {
+colorScale: {
     val_min: 0,
     val_max: 100,        // 100 Mbit/s
     mode: 'hue',         // Farbkreis-Verlauf von Rot bis Grün
