@@ -22,7 +22,7 @@
 - [Global Setting](globelSettings) iA  
 - [MQTT-Server Einstellungen](General)  
 - [NSPanel-Setting](NSPanelsetting)  
-- [Tasmota Tools](tamotatools)  
+- [Tasmota Tools](tasmotatools)  
 - [Symbolübersicht](symbolOverview) iA  
 - [Navigation Overview](Navigation) iA  
 - [Navigations Flow](naviFlow) iA  
