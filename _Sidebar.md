@@ -18,10 +18,14 @@
 - [NSPanel Emulator](NSPanel-Nextion-Editor)  
 
 **Adapter Admin**
+- [Maintain](Maintain)  
+- [Global Setting](globelSettings) iA  
 - [MQTT-Server Einstellungen](General)  
-- [NSPanel-Setting](NSPanelsetting) iA  
-- [Maintain](Maintain) iA  
+- [NSPanel-Setting](NSPanelsetting)  
+- [Tasmota Tools](tamotatools)  
+- [Symbolübersicht](symbolOverview) iA  
 - [Navigation Overview](Navigation) iA  
+- [Navigations Flow](naviFlow) iA  
 - [Developer](Developer) iA  
 - [User Farbthema](ColorThemes)
   
