@@ -1,4 +1,4 @@
-# General  
+# MQTT-Server-Einstellungen  
   
 Im Tab `MQTT-Server-Einstellungen` werden die Daten für die MQTT-Verbindung einmalig eingetragen. Wenn die Verbindung steht muss hier nichts mehr geändert werden.   
 
