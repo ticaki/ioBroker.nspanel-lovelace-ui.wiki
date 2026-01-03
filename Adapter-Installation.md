@@ -1,5 +1,5 @@
 ## Grundeinstellung (MQTT)
-Im Tab `General` muss der MQTT eingestellt und die Pin für die Serviceseiten vergeben werden.  
+Im Tab `MQTT-Server-Einstellungen` muss die MQTT Verbindung eingestellt werden   
 
   - **WICHTIG** sollte das Panel schon einmal mit einem anderen Host verbunden gewesen sein, müsst ihr auf der Tasmotakonsole `reset 4` eingeben, damit die alte Verbindung vergessen wird. 
   Spielt ihr ein Backup von Iobroker ein, müsst ihr die Panels aus der Config löschen und neu anlegen, weil die TSL Zertifikate neu erstellt werden müssen. Sonst gibt es Probleme mit der Kopplung.  
@@ -9,7 +9,7 @@ Im Tab `General` muss der MQTT eingestellt und die Pin für die Serviceseiten ve
     - MQTT-Port -> es daruf zu achten, dass der Port nicht schon von einem anderen Adapter oder Dienst/Service genutzt wird.  
     - Benutzername und Passwort -> mit welchem sich Tasmota (Panel) beim Server anmelden muss.  
 
-  <img alt= "Startbild" src="Pictures/Installation/Installation_Start.png" width="100%" height="100%"/>
+  <img alt= "Startbild" src="Pictures/general/MQTT-Setting.png" width="100%" height="100%"/>
   - nach dem Speichern kann auf der Seite `Panel Einstellungen` gewechselt werden. 
 
 ## Panel Einstellungen  

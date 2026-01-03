@@ -18,8 +18,8 @@
 - [NSPanel Emulator](NSPanel-Nextion-Editor)  
 
 **Adapter Admin**
-- [General](General) iA  
-- [NSPanelsetting](NSPanelsetting) iA  
+- [MQTT-Server Einstellungen](General)  
+- [NSPanel-Setting](NSPanelsetting) iA  
 - [Maintain](Maintain) iA  
 - [Navigation Overview](Navigation) iA  
 - [Developer](Developer) iA  
