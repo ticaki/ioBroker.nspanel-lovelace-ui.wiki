@@ -224,7 +224,25 @@ favoritScreensaverEntity: [
 - `text.pirate-weather.favorit`
 - `text.openweathermap.favorit`
 - `text.accuweather.favorit`
-- `text.brightsky.favorit`
+- `text.brightsky.favorit`  
+  
+**Für eigene Elemente nutze die Script Konfig**  
+
+```typescript
+favoritScreensaverEntity: [
+    // Temperatur
+    {
+        type: 'script',
+        ScreensaverEntity: 'alias.0.Wetterstation.temperatur',
+        ScreensaverEntityFactor: 1,
+        ScreensaverEntityDecimalPlaces: 1,
+        ScreensaverEntityIconOn: 'thermometer',
+        ScreensaverEntityText: 'Temperatur',
+        ScreensaverEntityUnitText: '°C',
+        ScreensaverEntityIconColor: {val_min: 0, val_max: 35, val_best: 22}
+    }
+]
+```   
 
 ### bottomScreensaverEntity
 
