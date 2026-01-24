@@ -3,7 +3,7 @@
 **Content**  
 + [Allegemeine Infos](#allgemeine-infos)  
 + [Übersicht](#übersicht)
-    +[Neue Seite](#neue-seite-hinzufügen)
+    + [Neue Seite](#neue-seite-hinzufügen)
 + [Konfiguration](#seiten-konfiguration)  
 + [Naviagtion und Standardeigenschaften](#navigation--standardeigenschaften)  
 
