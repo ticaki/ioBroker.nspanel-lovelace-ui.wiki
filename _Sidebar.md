@@ -48,7 +48,8 @@
 - [Page Alarm](PageAlarm)  
 - [Page Media](PageMedia)   
 - [Page Thermo2](PageThermo2) 
-- [Page PopupNotify](PagePopup)  
+- [Page PopupNotify](PagePopup)
+- [Page Trash](PageTrash)  
   
 **Developer**  
 - [Developer Templates](Developer-Templates)  

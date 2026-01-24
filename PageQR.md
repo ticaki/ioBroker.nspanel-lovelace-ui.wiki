@@ -65,7 +65,7 @@ Hier bei handelt es sich um den klassischen QR-Code wie er in jeder Werbung zu f
 ---
   
 ## Navigation / Panel  
-Zum Schluss wird die Navigation und allgemeine Seiteneinstllungen durchgefürht  
+Zum Schluss wird die Navigation und allgemeine Seiteneinstellungen durchgefürht  
 
 Auf der linken Seite in dem eingeblendeten Fenster **"Navigation/Panel"** stellt man unter dem Reiter **"Navigation"** den Platz in der Seitenhierachie. Zuerst wird das Panel bzw. "alle" ausgewählt. Dann wählt man vor bzw. hinter welcher Seite die pageQR liegen soll.  
 > [NOTE]
