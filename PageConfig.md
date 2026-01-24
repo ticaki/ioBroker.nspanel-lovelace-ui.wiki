@@ -10,13 +10,13 @@
 <img alt='pageConfig' src='Pictures/pageConfig/pageQR_config.png'>  
   
 ## Allgemeine Infos
-Im PageConfig Tab werden die Seiten direkt im Admin erstellt und stehen somit allen Panels zur Verfügung. Es wird keine Config im Script dafür angelegt. Hier wird die Konfiguration der Seite festgelegt und auch die Navigation.  
+Im PageConfig Tab werden die Seiten direkt im Admin erstellt und stehen somit allen Panels zur Verfügung. Es wird keine Config im Script dafür angelegt. Hier wird die Konfiguration der Seite und für die Navigation festgelegt.  
 
-Der Tab ist in drei Bereiche eingeteilt. Rechst befindet sich die [Übersicht](#übersicht) der Seiten, in der Mitte ist die [Konfiguration](#seiten-konfiguration) der Seite und links ( das Feld kann man ein- und ausblenden ) wird die [Naviagtion und Standardeigenschaften](#navigation--standardeigenschaften) der Seite festgelegt.  
+Der Tab ist in drei Bereiche eingeteilt. Rechts befindet sich die [Übersicht](#übersicht) der Seiten, in der Mitte ist die [Konfiguration](#seiten-konfiguration) der Seite und links ( das Feld kann man ein- und ausblenden ) wird die [Naviagtion und Standardeigenschaften](#navigation--standardeigenschaften) der Seite eingestellt.  
   
 ## Übersicht  
 
-In der Übersicht werden alle Seiten die im Admin erstellt wurden angezeigt. Über den Seiten Typ kann eine Selektion durchgefürt werden. Wenn eine Seite ausgewählt ist, kann über den Link "Dokumentation" dirkt ins Wiki gesprungen werden für weitere Infos.  
+In der Übersicht werden alle Seiten die im Admin erstellt wurden angezeigt. Über den Seiten Typ kann eine Selektion durchgeführt werden. Wenn eine Seite ausgewählt ist, kann über den Link "Dokumentation" direkt ins Wiki gesprungen werden für weitere Infos.  
 
 <img alt='pageConfig' src='Pictures/pageConfig/ansicht_pages.png' width="40%" height="40%">  
   
@@ -32,7 +32,7 @@ In der Übersicht werden alle Seiten die im Admin erstellt wurden angezeigt. Üb
   
 ## Seiten-Konfiguration  
   
-Die Seitenkonfiguration wird für jede Seite seperat neoch einmal beschrieben. Zu den Seiten kann über das Menu gesprungen werden oder von hier aus.  
+Die Seitenkonfiguration wird für jede Seite separat noch einmal beschrieben. Zu den Seiten kann über das Menu gesprungen werden oder von hier aus.  
   
 + [pageQR](PageQR)  
 + [pageAlarm / pageUnlock](PageAlarm)
@@ -44,11 +44,11 @@ Die Seitenkonfiguration wird für jede Seite seperat neoch einmal beschrieben. Z
 
 Im linken Fenster **"Navigation/Panel"** stellt man unter dem Reiter **"Navigation"** den Platz in der Seitenhierachie ein. Zuerst wird das Panel bzw. "alle" ausgewählt. Dann wählt man vor bzw. hinter welcher Seite die aktuelle Seite liegen soll.  
 > [NOTE]
-> nur eines der Felder Prev oder Next auswählen. bei der Feldern home und parent wird das Haussymbol bzw. Pfeil nachoben eingeblendet und als Ziel die ausgewählte Seite definiert.  
+> nur eines der Felder **Prev** oder **Next** auswählen. bei der Feldern Home und Parent wird das Haussymbol bzw. Pfeil nachoben eingeblendet und als Ziel die ausgewählte Seite definiert.  
   
 <img alt='pageConfig' src='Pictures/pageConfig/standardSetting_pages.png' width="40%" height="40%"> 
   
-Im Reiter **"Pagedetails"** kann festgelegt werden, ob die Seite versteckt wird beim sezten des Datenpunktes **nspanel-lovelace-ui.0.panels.C0_49_XX_XX_XX_XX.cmd.hideCards** auf true.  
+Im Reiter **"Pagedetails"** kann festgelegt werden, ob die Seite versteckt wird beim setzen des Datenpunktes **nspanel-lovelace-ui.0.panels.C0_49_XX_XX_XX_XX.cmd.hideCards** auf true.  
 Des Weiteren kann das Verhalten des Screensaver eingestellt werden für diese Seite.  
 + **Standard-Timeout** -> Screensaver blendet sich nach x Sekunden ein.  
 + **niemals aktivieren** -> Seite bleibt solange sichtbar bis manuell zur nächtes Seite gesprungen wird.  
