@@ -17,6 +17,7 @@ Der Tab ist in drei Bereiche eingeteilt. Rechst befindet sich die [Übersicht](#
 ## Übersicht  
 
 In der Übersicht werden alle Seiten die im Admin erstellt wurden angezeigt. Über den Seiten Typ kann eine Selektion durchgefürt werden. Wenn eine Seite ausgewählt ist, kann über den Link "Dokumentation" dirkt ins Wiki gesprungen werden für weitere Infos.  
+
 <img alt='pageConfig' src='Pictures/pageConfig/ansicht_pages.png' width="40%" height="40%">  
   
 ---  
