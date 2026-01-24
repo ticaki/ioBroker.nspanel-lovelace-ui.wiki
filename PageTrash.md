@@ -23,7 +23,7 @@ Abfallart
 "_end":"2026-02-03T23:00:00.000Z", ...
 }
 ````
-Um dieses Eventzu finden muss als Suchtext **Papier** eingetragen werden. Beachtet das bei der Suche die Groß/Kleinschreibung beachtet wird.  
+Um dieses Event zu finden muss als Suchtext **Papier** eingetragen werden. Beachtet das bei der Suche die Groß/Kleinschreibung beachtet wird.  
   
 eigene Bezeichnung  
 => hier kann ein eigner Text eingetragen werden der angezeigt werden soll. z.B. Papiertonne an statt Papier. 
