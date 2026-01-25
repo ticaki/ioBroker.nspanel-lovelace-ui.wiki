@@ -1,5 +1,7 @@
 # PageTrash  
   
+<img alt='pageConfig' src='Pictures/pageTrash/panel-ansicht.png' width="40%">  
+  
 Die PageTrash ersetzt das externe Script von tt-tom und die Seiten-Konfiguration im Script als cardEntities bzw. cardSchedule.  
 Genutzt wird hier weiterhin der Datenpunkt **table** vom iCal-Adapter.  
   
