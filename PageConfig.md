@@ -34,9 +34,9 @@ In der Übersicht werden alle Seiten die im Admin erstellt wurden angezeigt. Üb
   
 Die Seitenkonfiguration wird für jede Seite separat noch einmal beschrieben. Zu den Seiten kann über das Menu gesprungen werden oder von hier aus.  
   
-+ [pageQR](PageQR)  
-+ [pageAlarm / pageUnlock](PageAlarm)
-+ [pageTrash](PageTrash)  
++ [pageQR](cardQR)  
++ [pageAlarm / pageUnlock](cardAlarm)
++ [pageTrash](cardTrash)  
     
 ## Navigation / Standardeigenschaften  
   

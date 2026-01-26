@@ -42,14 +42,14 @@
 **Standard Pages**  
 - [Einleitung](Pages)  
 - [Page Config](PageConfig)   
-- [Page QR](PageQR)  
+- [Page QR](cardQR)  
 - [Page Power](PagePower)  
 - [Page Chart](PageChart)
-- [Page Alarm](PageAlarm)  
+- [Page Alarm](cardAlarm)  
 - [Page Media](PageMedia)   
 - [Page Thermo2](PageThermo2) 
 - [Page PopupNotify](PagePopup)
-- [Page Trash](PageTrash)  
+- [Page Trash](cardTrash)  
   
 **Developer**  
 - [Developer Templates](Developer-Templates)  
