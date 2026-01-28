@@ -1,6 +1,6 @@
 # PageTrash  
   
-<img alt='pageConfig' src='Pictures/pageTrash/panel-ansicht.png' width="40%">  
+<img alt='panel-Ansicht-4' src='Pictures/pageTrash/panel-ansicht-4.png' width="40%"><img alt='panel-Ansicht-6' src='Pictures/pageTrash/panel-ansicht-6.png' width="40%">  
   
 Die PageTrash ersetzt das [externe Script](https://github.com/tt-tom17/MyScripts/blob/main/Sonoff_NSPanel/Abfall_to%20NSPanel.ts) von tt-tom(tt-tom17) und die Seiten-Konfiguration im Script als cardEntities bzw. cardSchedule.  
 in der Konfiguration kann die Termindatei (ics-Format) vom Entsorger direkt in den Adapter geladen bzw. auch weiterhin der Datenpunkt **table** vom iCal-Adapter geutzt werden.  
