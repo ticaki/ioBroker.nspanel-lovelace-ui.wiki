@@ -7,7 +7,8 @@ in der Konfiguration kann die Termindatei (ics-Format) vom Entsorger direkt in d
   
 <img alt='pageConfigiCal' src='Pictures/pageTrash/config_ical.png' width="45%">
 <img alt='pageConfig' src='Pictures/pageTrash/config.png' width="45%">  
-
+  
+---
 ### Beschreibung der Felder 
 #### Überschrift  
 => sollte klar sein ;)  
@@ -18,16 +19,28 @@ in der Konfiguration kann die Termindatei (ics-Format) vom Entsorger direkt in d
 #### Importtype  
 => hier wird entschieden, ob der Datenpunkt vom iCal - Adapter geutzt wird oder die .ics-Datei direkt gelesen werden soll  
 
-#### JSON State - Button "..."  
-=> Über den Button wird der Datenpunkt vom iCal-Adapter ausgewählt, der die Abfalltermine enthält. z.B. ical.0.data.table  
-es kann auch der Datenpunkt direkt eingetragen werden.  
-
-#### .ics-Datei inkl. Pfad  
-=> wenn die Datei schon auf dem ioBroker liegt, muss hier der direkte Pfad angegeben werden  
+<table>
+<thead>
+<tr>
+<th>iCal-Adapter</th>
+<th>ics Datei</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><b>JSON State - Button "..."</b><br/><br/>=> Über den Button wird der Datenpunkt vom iCal-Adapter ausgewählt, der die Abfalltermine enthält. z.B. ical.0.data.table<br/><br/><b>Button "Ereignisse suchen"</b><br/><br/>Wenn der State ausgewählt ist, den Button klicken, um die Ergebnisse aus dem iCal-Adapter zusehen. </td>
+<td><b>.ics-Datei inkl. Pfad</b><br/><br/>=> wenn die Datei schon auf dem ioBroker liegt, muss hier der direkte Pfad angegeben werden<br/><br/><b>Button "Datei hochladen"</b><br/><br/>Mit klick auf den Button öffnet sich ein Fenster zur Auswahl der .ics-Datei. Nachdem Hochladen wird der Pfad automatisch in das Textfeld eingetragen und die Ergebnisse angezeigt.</td>
+</tr>
+<tr>
+<td colspan="2"><b>Gefundene Ergebnisse</b><br/><br/>Die gewünschten Abfallarten auswählen und Übernehmen. Die Daten werden unten in den Abfallarten automaisch eingetragen.</td>
+</tr>
+</tbody>
+</table>  
   
-#### Button "Datei hochladen"  
-=> mit klick auf den Button öffnet sich ein Fenster zur Auswahl der .ics-Datei. nahc dem Hochladen wird der Pfad automatisch in das Textfeld eingetragen.  
 
+<img alt='trash_select' src='Pictures/pageTrash/trash_select.png'>  
+  
+---
 #### Farbfeld  
 => Auswahl der Iconfarbe   
 
@@ -41,5 +54,7 @@ es kann auch der Datenpunkt direkt eingetragen werden.
 ````
 Um dieses Event zu finden muss als Suchtext **Papier** eingetragen werden. Beachtet das bei der Suche die Groß/Kleinschreibung beachtet wird.  
   
-#### eigene Bezeichnung  
-=> hier kann ein eigner Text eingetragen werden der angezeigt werden soll. z.B. Papiertonne an statt Papier. 
+#### Optional eigene Bezeichnung  
+=> hier kann ein eigner Text eingetragen werden der angezeigt werden soll. z.B. Papiertonne an statt Papier.  
+  
+<img alt='trash_layout' src='Pictures/pageTrash/trash_layout.png'>  
