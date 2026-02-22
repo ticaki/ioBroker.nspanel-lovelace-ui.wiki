@@ -26,21 +26,24 @@ zum Schluss auf den Button `NSPanel-Initialisierung` klicken.
 Es werden die MQTT-Daten und Tasmota-Einstellungen an das Panel gesendet und damit alle Einstellungen richtig gesetzt. Desweiteren wird der Berry-Treiber installiert, sowie die NSPanel Firmware installiert(ca. 10 Minuten).  
 Nach der Initialisierung wird das Panel in die Liste automatisch eingetragen.  
 
-Im Anschuss die Einstellungen Speichern und den Admin einmal schliessen. Danach kann mit der [Maintain Seite](#maintain) weiter gemacht werden.
+Im log kann man verfolgen, 
+- der Berry-Treiber installiert wird
+- die TFT Firmware installiert wird
+- die beiden Script (Panel und Global) angelegt werden
+- die Script gestartet werden
+- der Adapter neu startet und das Panel aktiviert
+  
+Jetzt sollte auf dem Panel ein Screensaver zu sehen sein.  
+ 
 
-## Maintain  
-
-<img alt= "Panel Schritt 4" src="Pictures/maintain/maintainAllg.png" width="100%" height="100%"/>  
-
-In der Seite `Maintain` das Panel auswählen und über den Button `Script` die aktuelle Version des Konfig-Scriptes anlegen. Es wird im JavaScript-Adapter in einem Ordner mit dem Namen der Adapter-Instanz gespeichert. Der Dateiname gleicht dem Panelnamen. Die anderen Einstellungen werden im Kapitel [**Adapter Admin** / Maintain](Maintain) erläutert.  
-
+Wenn das Panel mit der Grundconfig läuft, kann mit dem Script begonnen werden.  
+   
 <img alt= "Panel Schritt 5" src="Pictures/Installation/Installation_Panels_5.png" width="50%" height="100%"/>
 
 - das Konfig-Script 
 
 [Beispiel Konfigurationsskript](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/blob/main/script/example_sendTo_script_iobroker.ts)
-  
-Jetzt das Script einmal starten (es beendet sich selbst wieder) und die Instanz neu starten. Wenn alles richtig gemacht wurde, sollte jetzt die Serviceseite auf dem Panel erscheinen.  
+    
 Weitere Erläuterungen zu diesem Script erhaltet ihr hier. [**Konfiguratiosscript** / Einleitung](ScriptConfig)  
 
 Bei Fragen fragen - Discord, Frum, hier, Telegram, Teams alles vorhanden :)
