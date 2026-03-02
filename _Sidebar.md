@@ -2,8 +2,8 @@
 <img alt='SonoffLogo' src='Pictures/SOnOffLogo.png'>  
 
 # [Adapter - Home](Home)  
-## TFT Release: v5.0.2  
-[![tftrelase](https://img.shields.io/github/release/ticaki/iobroker.nspanel-lovelace-ui.svg)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/tree/main/HMI)  Link funktioniert -> logo falsch
+## TFT Release:   
+[v5.1.1](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/tree/main/HMI)
 ---
 ## Adapter Version  
 [![npm](https://img.shields.io/npm/v/iobroker.nspanel-lovelace-ui.svg)](https://github.com/ticaki/ioBroker.nspanel-lovelace-ui/releases) ![Number of Installations](https://iobroker.live/badges/nspanel-lovelace-ui-installed.svg)
