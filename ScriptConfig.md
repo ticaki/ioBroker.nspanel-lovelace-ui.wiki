@@ -162,7 +162,8 @@ Dabei bedeutet die Phrase: `not implemented yet!` das wir es noch nicht eingebau
 Es gibt vier Modis für die Button. 
 - page -> navigiert zu einer Seite
 - switch -> toggelt einen Datenpunkt zwischen true/false
-- button -> setzt ein Button-Datenpunkt kurz auf true
+- button -> setzt ein Button-Datenpunkt kurz auf true und bleibt auch true, es ändert sich nur der Zeitstempel
+- buttonBackFlip -> setzt den Datenpunkt kurz auf true und gleich wieder auf false, damit wird eine Flanke erzeugt.   
 - null -> Button ohne Funktion
 
 Hier Beispiele mit dem linken Button, der rechte Button heißt `buttonRight`.  
@@ -181,6 +182,11 @@ Hier Beispiele mit dem linken Button, der rechte Button heißt `buttonRight`.
     buttonLeft: {
     mode: 'button',
     state: 'alias.0.Rollo.up' // Datenpunkt vom Type boolean und Rolle Button z.B. ein Taster vom Rollo  
+    }
+
+    buttonLeft: {
+    mode: 'buttonBackFlip',
+    state: 'alias.0.relais' // Datenpunkt vom Type boolean und Rolle Button z.B. ein Taster vom Rollo  
     }
 
     buttonLeft: null
