@@ -163,7 +163,17 @@ Es gibt vier Modis für die Button.
 - page -> navigiert zu einer Seite
 - switch -> toggelt einen Datenpunkt zwischen true/false
 - button -> setzt ein Button-Datenpunkt kurz auf true und bleibt auch true, es ändert sich nur der Zeitstempel
-- buttonBackFlip -> setzt den Datenpunkt kurz auf true und gleich wieder auf false, damit wird eine Flanke erzeugt.   
+- buttonOnDelayOff, buttonOffDelayOn, buttonDelayOn, buttonDelayOff
+
+    - buttonOnDelayOff: sofort State auf true setzen, nach Ablauf der Zeitspanne (delay) zurück auf false
+    - buttonOffDelayOn: sofort State auf false setzen, nach Ablauf der Zeitspanne (delay) zurück auf true
+    - buttonDelayOn: nach Ablauf der Zeitspanne (delay) auf true
+    - buttonDelayOff: nach Ablauf der Zeitspanne (delay) auf false
+
+* Verzögerung in Sekunden für die zeitgesteuerte Zustandsänderung:
+    * Standard ist 0,25s, muss zwischen 0,001 und 2147483 (~24 Tage) liegen
+          delay?: number;
+
 - null -> Button ohne Funktion
 
 Hier Beispiele mit dem linken Button, der rechte Button heißt `buttonRight`.  
@@ -185,8 +195,15 @@ Hier Beispiele mit dem linken Button, der rechte Button heißt `buttonRight`.
     }
 
     buttonLeft: {
-    mode: 'buttonBackFlip',
-    state: 'alias.0.relais' // Datenpunkt vom Type boolean und Rolle Button z.B. ein Taster vom Rollo  
+    mode: 'buttonOnDelayOff',
+    delay: 30,
+    state: 'alias.0.relais' 
+    }
+
+    buttonLeft: {
+    mode: 'buttonDelayOff',
+    delay: 600,
+    state: 'alias.0.relais' 
     }
 
     buttonLeft: null
