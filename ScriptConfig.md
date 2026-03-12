@@ -159,7 +159,7 @@ Wenn alles eingestellt ist, Skript starten und auf die Rückmeldung warten, das 
 Dabei bedeutet die Phrase: `not implemented yet!` das wir es noch nicht eingebaut haben und `not supported` das wir das auch nicht werden ;)
 
 ## Hardwarebutton Config  
-Es gibt vier Modis für die Button. 
+Es gibt diese Modi für die Button. 
 - page -> navigiert zu einer Seite
 - switch -> toggelt einen Datenpunkt zwischen true/false
 - button -> setzt ein Button-Datenpunkt kurz auf true und bleibt auch true, es ändert sich nur der Zeitstempel
