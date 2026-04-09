@@ -42,7 +42,7 @@ Die Seitenkonfiguration wird für jede Seite separat noch einmal beschrieben. Zu
   
 <img alt='pageConfig' src='Pictures/pageConfig/navigation_Panels.png' width="40%" height="40%">  
 
-Im linken Fenster **"Navigation/Panel"** stellt man unter dem Reiter **"Navigation"** den Platz in der Seitenhierachie ein. Zuerst wird das Panel bzw. "alle" ausgewählt. Dann wählt man vor bzw. hinter welcher Seite die aktuelle Seite liegen soll.  
+Im linken Fenster **"Navigation/Panel"** stellt man unter dem Reiter **"Navigation"** den Platz in der Seitenhierarchie ein. Zuerst wird das Panel bzw. "alle" ausgewählt. Dann wählt man vor bzw. hinter welcher Seite die aktuelle Seite liegen soll.  
 > [NOTE]
 > nur eines der Felder **Prev** oder **Next** auswählen. bei der Feldern Home und Parent wird das Haussymbol bzw. Pfeil nachoben eingeblendet und als Ziel die ausgewählte Seite definiert.  
   

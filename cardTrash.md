@@ -14,7 +14,7 @@ in der Konfiguration kann die Termindatei (ics-Format) vom Entsorger direkt in d
 => sollte klar sein ;)  
   
 #### Layout  
-=> bestimmt wieviele Termine eingelesen werden und welche Card dafür genutzt wird. siehe oben  
+=> bestimmt wie viele Termine eingelesen werden und welche Card dafür genutzt wird. siehe oben  
   
 #### Importtype  
 => hier wird entschieden, ob der Datenpunkt vom iCal - Adapter geutzt wird oder die .ics-Datei direkt gelesen werden soll  
@@ -32,7 +32,7 @@ in der Konfiguration kann die Termindatei (ics-Format) vom Entsorger direkt in d
 <td><b>.ics-Datei inkl. Pfad</b><br/><br/>=> wenn die Datei schon auf dem ioBroker liegt, muss hier der direkte Pfad angegeben werden<br/><br/><b>Button "Datei hochladen"</b><br/><br/>Mit klick auf den Button öffnet sich ein Fenster zur Auswahl der .ics-Datei. Nachdem Hochladen wird der Pfad automatisch in das Textfeld eingetragen und die Ergebnisse angezeigt.</td>
 </tr>
 <tr>
-<td colspan="2"><b>Gefundene Ergebnisse</b><br/><br/>Die gewünschten Abfallarten auswählen und Übernehmen. Die Daten werden unten in den Abfallarten automaisch eingetragen.</td>
+<td colspan="2"><b>Gefundene Ergebnisse</b><br/><br/>Die gewünschten Abfallarten auswählen und Übernehmen. Die Daten werden unten in den Abfallarten automatisch eingetragen.</td>
 </tr>
 </tbody>
 </table>  
@@ -55,6 +55,6 @@ in der Konfiguration kann die Termindatei (ics-Format) vom Entsorger direkt in d
 Um dieses Event zu finden muss als Suchtext **Papier** eingetragen werden. Beachtet das bei der Suche die Groß/Kleinschreibung beachtet wird.  
   
 #### Optional eigene Bezeichnung  
-=> hier kann ein eigner Text eingetragen werden der angezeigt werden soll. z.B. Papiertonne an statt Papier.  
+=> hier kann ein eigener Text eingetragen werden der angezeigt werden soll. z.B. Papiertonne an statt Papier.  
   
 <img alt='trash_layout' src='Pictures/pageTrash/trash_layout.png'>  
