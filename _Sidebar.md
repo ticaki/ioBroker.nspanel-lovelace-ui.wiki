@@ -42,6 +42,7 @@
 **Standard Pages**  
 - [Einleitung](Pages)  
 - [Page Config](PageConfig)   
+- [Page Menue](cardGrid)
 - [Page QR](cardQR)  
 - [Page Power](PagePower)  
 - [Page Chart](PageChart)
